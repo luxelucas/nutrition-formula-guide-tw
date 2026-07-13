@@ -25,8 +25,28 @@ test("server-renders the nutrition product explorer", async () => {
   assert.match(html, /367/);
   assert.match(html, /產品查詢/);
   assert.match(html, /完整成分/);
+  assert.match(html, /重要營養數值/);
+  assert.match(html, /25/);
   assert.match(html, /多選採「全部符合」/);
   assert.doesNotMatch(html, /Your site is taking shape|codex-preview/);
+});
+
+test("ships verified per-serving nutrient values with traceable sources", async () => {
+  const productSource = await readFile(new URL("../app/data/products.json", import.meta.url), "utf8");
+  const products = JSON.parse(productSource.replace(/^\uFEFF/, ""));
+  const permits = new Set(products.map((item) => item.permit_no));
+  const nutrientSource = await readFile(new URL("../app/data/nutrients.json", import.meta.url), "utf8");
+  const nutrientData = JSON.parse(nutrientSource);
+  const records = Object.entries(nutrientData.records);
+
+  assert.equal(records.length, 25);
+  assert.ok(records.every(([permit]) => permits.has(permit)));
+  assert.ok(records.every(([, record]) => record.serving.amount > 0 && record.serving.unit));
+  assert.ok(records.every(([, record]) => Number.isFinite(record.per_serving.energy_kcal)));
+  assert.ok(records.every(([, record]) => Number.isFinite(record.per_serving.protein_g)));
+  assert.ok(records.every(([, record]) => record.source.url.startsWith("https://") && record.source.page > 0));
+  assert.equal(nutrientData.records["1106001055"].per_serving.energy_kcal, 475);
+  assert.equal(nutrientData.records["1110700566"].per_serving.protein_g, 10);
 });
 
 test("ships the complete TFDA dataset with traceable source fields", async () => {

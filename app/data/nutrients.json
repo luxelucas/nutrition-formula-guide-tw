@@ -1,0 +1,168 @@
+{
+  "checked_at": "2026-07-13",
+  "records": {
+    "1120717829": {
+      "serving": { "amount": 237, "unit": "mL" },
+      "per_serving": { "energy_kcal": 320, "protein_g": 16.8, "fat_g": 9, "saturated_fat_g": 1.6, "carbohydrate_g": 44.2, "sugar_g": 8, "lactose_g": 0, "fiber_g": 2.5, "epa_g": 1.1 },
+      "per_100": { "energy_kcal": 135, "protein_g": 7.1, "fat_g": 3.8, "saturated_fat_g": 0.7, "carbohydrate_g": 18.6, "sugar_g": 3.4, "lactose_g": 0, "fiber_g": 1 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 3 }
+    },
+    "1086000889": {
+      "serving": { "amount": 237, "unit": "mL" },
+      "per_serving": { "energy_kcal": 372, "protein_g": 21.6, "fat_g": 10.4, "saturated_fat_g": 2.8, "carbohydrate_g": 49.5, "sugar_g": 7.2, "fiber_g": 3.1, "sodium_mg": 244, "lactose_g": 0 },
+      "per_100": { "energy_kcal": 157, "protein_g": 9.1, "fat_g": 4.4, "saturated_fat_g": 1.2, "carbohydrate_g": 20.9, "sugar_g": 3, "fiber_g": 1.3, "sodium_mg": 103 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 4 }
+    },
+    "1119022623": {
+      "serving": { "amount": 237, "unit": "mL" },
+      "per_serving": { "energy_kcal": 372, "protein_g": 21.6, "fat_g": 10.4, "saturated_fat_g": 2.8, "carbohydrate_g": 49.5, "sugar_g": 7.2, "fiber_g": 3.1, "sodium_mg": 244, "lactose_g": 0 },
+      "per_100": { "energy_kcal": 157, "protein_g": 9.1, "fat_g": 4.4, "saturated_fat_g": 1.2, "carbohydrate_g": 20.9, "sugar_g": 3, "fiber_g": 1.3, "sodium_mg": 103 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 4 }
+    },
+    "1046056137": {
+      "serving": { "amount": 220, "unit": "mL" },
+      "per_serving": { "energy_kcal": 280, "protein_g": 14.6, "fat_g": 5.6, "carbohydrate_g": 44.9, "sugar_g": 14, "lactose_g": 0, "fiber_g": 4.6 },
+      "per_100": { "energy_kcal": 127, "protein_g": 6.6, "fat_g": 2.6, "carbohydrate_g": 20.4, "sugar_g": 6.5, "lactose_g": 0, "fiber_g": 2.1 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 5 }
+    },
+    "1106030754": {
+      "serving": { "amount": 220, "unit": "mL" },
+      "per_serving": { "energy_kcal": 280, "protein_g": 14.6, "fat_g": 5.6, "carbohydrate_g": 44.9, "sugar_g": 14, "lactose_g": 0, "fiber_g": 4.6 },
+      "per_100": { "energy_kcal": 127, "protein_g": 6.6, "fat_g": 2.6, "carbohydrate_g": 20.4, "sugar_g": 6.5, "lactose_g": 0, "fiber_g": 2.1 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 5 }
+    },
+    "1026012775": {
+      "serving": { "amount": 200, "unit": "mL" },
+      "per_serving": { "energy_kcal": 300, "protein_g": 20, "fat_g": 13.4, "carbohydrate_g": 26.2, "epa_g": 1 },
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 6 }
+    },
+    "1046055495": {
+      "serving": { "amount": 200, "unit": "mL" },
+      "per_serving": { "energy_kcal": 300, "protein_g": 20, "fat_g": 13.4, "carbohydrate_g": 26.2, "epa_g": 1 },
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 6 }
+    },
+    "1046055556": {
+      "serving": { "amount": 200, "unit": "mL" },
+      "per_serving": { "energy_kcal": 300, "protein_g": 20, "fat_g": 13.4, "carbohydrate_g": 26.2, "epa_g": 1 },
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 6 }
+    },
+    "1139059573": {
+      "serving": { "amount": 237, "unit": "mL" },
+      "per_serving": { "energy_kcal": 355, "protein_g": 22.3, "fat_g": 15.6, "carbohydrate_g": 32.7, "sugar_g": 1.3, "fiber_g": 2.7 },
+      "per_100": { "energy_kcal": 150, "protein_g": 9.4, "fat_g": 6.6, "carbohydrate_g": 13.8, "sugar_g": 0.5, "fiber_g": 1.1 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 7 }
+    },
+    "1106001055": {
+      "serving": { "amount": 237, "unit": "mL" },
+      "per_serving": { "energy_kcal": 475, "protein_g": 21.4, "fat_g": 23.8, "saturated_fat_g": 5, "carbohydrate_g": 45.8, "sugar_g": 6.3, "lactose_g": 0, "fiber_g": 4, "sodium_mg": 200 },
+      "per_100": { "energy_kcal": 200, "protein_g": 9, "fat_g": 10, "saturated_fat_g": 2.1, "carbohydrate_g": 19.3, "sugar_g": 2.7, "lactose_g": 0, "fiber_g": 1.7, "sodium_mg": 84 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 9 }
+    },
+    "1110700566": {
+      "serving": { "amount": 237, "unit": "mL" },
+      "per_serving": { "energy_kcal": 425, "protein_g": 10, "fat_g": 21.6, "saturated_fat_g": 3, "carbohydrate_g": 49.7, "sugar_g": 1.2, "lactose_g": 0, "fiber_g": 4, "sodium_mg": 180 },
+      "per_100": { "energy_kcal": 179, "protein_g": 4.2, "fat_g": 9.1, "saturated_fat_g": 1.3, "carbohydrate_g": 21, "sugar_g": 0.5, "lactose_g": 0, "fiber_g": 1.7, "sodium_mg": 76 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 10 }
+    },
+    "1129036838": {
+      "serving": { "amount": 200, "unit": "mL" },
+      "per_serving": { "energy_kcal": 400, "protein_g": 20, "fat_g": 15.6 },
+      "per_100": { "energy_kcal": 200, "protein_g": 10, "fat_g": 7.8 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 12 }
+    },
+    "1149075178": {
+      "serving": { "amount": 200, "unit": "mL" },
+      "per_serving": { "energy_kcal": 400, "protein_g": 20, "fat_g": 15.6 },
+      "per_100": { "energy_kcal": 200, "protein_g": 10, "fat_g": 7.8 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 12 }
+    },
+    "1149071434": {
+      "serving": { "amount": 237, "unit": "mL" },
+      "per_serving": { "energy_kcal": 365, "protein_g": 20.1, "fat_g": 12.3, "saturated_fat_g": 2.6, "carbohydrate_g": 44.8, "sugar_g": 1.9, "fiber_g": 3.1 },
+      "per_100": { "energy_kcal": 154, "protein_g": 8.5, "fat_g": 5.2, "saturated_fat_g": 1.1, "carbohydrate_g": 18.9, "sugar_g": 0.8, "fiber_g": 1.3 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 14 }
+    },
+    "1120708363": {
+      "serving": { "amount": 250, "unit": "mL" },
+      "per_serving": { "energy_kcal": 250, "protein_g": 12.9, "fat_g": 13.4, "saturated_fat_g": 1.4, "carbohydrate_g": 21.5, "sugar_g": 0, "lactose_g": 0, "fiber_g": 4 },
+      "per_100": { "energy_kcal": 100, "protein_g": 5.2, "fat_g": 5.4, "saturated_fat_g": 0.6, "carbohydrate_g": 8.6, "sugar_g": 0, "lactose_g": 0, "fiber_g": 1.6 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 16 }
+    },
+    "1046022585": {
+      "serving": { "amount": 237, "unit": "mL" },
+      "per_serving": { "energy_kcal": 235, "protein_g": 12, "fat_g": 9, "saturated_fat_g": 1.7, "carbohydrate_g": 29, "sugar_g": 0, "fiber_g": 5, "lactose_g": 0 },
+      "per_100": { "energy_kcal": 100, "protein_g": 5, "fat_g": 4, "saturated_fat_g": 0.7, "carbohydrate_g": 12, "sugar_g": 0, "fiber_g": 2 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 17 }
+    },
+    "1149053700": {
+      "serving": { "amount": 200, "unit": "mL" },
+      "per_serving": { "energy_kcal": 298, "protein_g": 15, "fat_g": 14, "saturated_fat_g": 3.4, "carbohydrate_g": 30.6, "sugar_g": 4, "lactose_g": 0, "fiber_g": 5.4 },
+      "per_100": { "energy_kcal": 149, "protein_g": 7.5, "fat_g": 7, "saturated_fat_g": 1.7, "carbohydrate_g": 15.3, "sugar_g": 2, "lactose_g": 0, "fiber_g": 2.7 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 18 }
+    },
+    "1129052769": {
+      "serving": { "amount": 200, "unit": "mL" },
+      "per_serving": { "energy_kcal": 298, "protein_g": 15, "fat_g": 14, "saturated_fat_g": 3.4, "carbohydrate_g": 30.6, "sugar_g": 4, "lactose_g": 0, "fiber_g": 5.4 },
+      "per_100": { "energy_kcal": 149, "protein_g": 7.5, "fat_g": 7, "saturated_fat_g": 1.7, "carbohydrate_g": 15.3, "sugar_g": 2, "lactose_g": 0, "fiber_g": 2.7 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 18 }
+    },
+    "1086028629": {
+      "serving": { "amount": 250, "unit": "mL" },
+      "per_serving": { "energy_kcal": 250, "protein_g": 10, "fat_g": 7.8, "saturated_fat_g": 1.8, "carbohydrate_g": 35, "sugar_g": 0, "lactose_g": 0, "fiber_g": 0 },
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 25 }
+    },
+    "1139020617": {
+      "serving": { "amount": 237, "unit": "mL" },
+      "per_serving": { "energy_kcal": 252, "protein_g": 10.7, "fat_g": 8.8, "saturated_fat_g": 2.1, "carbohydrate_g": 34.6, "sugar_g": 0, "fiber_g": 4, "lactose_g": 0 },
+      "per_100": { "energy_kcal": 106, "protein_g": 4.5, "fat_g": 3.7, "saturated_fat_g": 0.9, "carbohydrate_g": 14.6, "sugar_g": 0, "fiber_g": 1.7 },
+      "per_100_unit": "mL",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 28 }
+    },
+    "1036067453": {
+      "serving": { "amount": 60, "unit": "g" },
+      "per_serving": { "energy_kcal": 251, "protein_g": 9.7, "fat_g": 7.6, "saturated_fat_g": 1, "carbohydrate_g": 38.1, "sugar_g": 6.6, "fiber_g": 4.1, "sodium_mg": 177, "lactose_g": 0 },
+      "per_100": { "energy_kcal": 419, "protein_g": 16.2, "fat_g": 12.6, "saturated_fat_g": 1.6, "carbohydrate_g": 63.5, "sugar_g": 11, "fiber_g": 6.8, "sodium_mg": 295 },
+      "per_100_unit": "g",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 30 }
+    },
+    "1129023460": {
+      "serving": { "amount": 62, "unit": "g" },
+      "per_serving": { "energy_kcal": 250, "protein_g": 13.6, "fat_g": 6.8, "saturated_fat_g": 0.8, "carbohydrate_g": 36.1, "sugar_g": 3, "fiber_g": 4.8, "sodium_mg": 100, "lactose_g": 0.7 },
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 32 }
+    },
+    "0980404168": {
+      "serving": { "amount": 57, "unit": "g" },
+      "per_serving": { "energy_kcal": 254, "protein_g": 10.7, "fat_g": 9.9, "saturated_fat_g": 1.9, "carbohydrate_g": 32.8, "sugar_g": 2.3, "fiber_g": 4.6 },
+      "per_100": { "energy_kcal": 445, "protein_g": 18.7, "fat_g": 17.3, "saturated_fat_g": 3.4, "carbohydrate_g": 57.5, "sugar_g": 4, "fiber_g": 8 },
+      "per_100_unit": "g",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 33 }
+    },
+    "1026004353": {
+      "serving": { "amount": 56, "unit": "g" },
+      "per_serving": { "energy_kcal": 249, "protein_g": 10.1, "fat_g": 9.2, "saturated_fat_g": 1.8, "carbohydrate_g": 32.3, "sugar_g": 3.7, "fiber_g": 2 },
+      "per_100": { "energy_kcal": 444, "protein_g": 18.1, "fat_g": 16.4, "saturated_fat_g": 3.3, "carbohydrate_g": 57.7, "sugar_g": 6.6, "fiber_g": 3.6 },
+      "per_100_unit": "g",
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 34 }
+    },
+    "1046060116": {
+      "serving": { "amount": 24, "unit": "g" },
+      "per_serving": { "energy_kcal": 82, "protein_g": 14, "fat_g": 0, "carbohydrate_g": 7.9, "sugar_g": 1.2, "sodium_mg": 3.6 },
+      "source": { "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新", "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf", "page": 42 }
+    }
+  }
+}
