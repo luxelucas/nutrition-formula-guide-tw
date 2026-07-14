@@ -47,6 +47,13 @@ test("ships nutrient values for all 367 products", async () => {
   assert.ok(nutrientData.records.every((item) => item.per_serving));
   assert.equal(nutrientData.records.filter((item) => item.per_100).length, 346);
   assert.ok(nutrientData.records.every((item) => item.features && item.applicable_population));
+  assert.ok(nutrientData.records.every((item) => item.applicable_population_tags?.length > 0));
+  assert.ok(nutrientData.records.every((item) => item.applicable_population_source?.title));
+  assert.ok(nutrientData.records.every((item) => item.applicable_population_verification));
+  assert.ok(nutrientData.records.every((item) => Object.hasOwn(item, "osmolality")));
+  assert.ok(nutrientData.records.every((item) => Array.isArray(item.highlighted_nutrients)));
+  assert.equal(nutrientData.records.filter((item) => item.osmolality).length, 227);
+  assert.equal(nutrientData.records.filter((item) => item.highlighted_nutrients.length).length, 30);
   assert.ok(nutrientData.records.every((item) => Number.isFinite(item.numeric_value_count)));
   assert.ok(nutrientData.records.every((item) => item.source && item.coverage && item.verification));
 
@@ -65,6 +72,29 @@ test("ships nutrient values for all 367 products", async () => {
         Number.isFinite(item.energy_distribution.carbohydrate_pct),
     ),
   );
+});
+
+test("uses the requested main nutrient fields and isolates label-emphasized nutrients", async () => {
+  const source = await readFile(new URL("../app/NutritionExplorer.tsx", import.meta.url), "utf8");
+  const rows = source.match(/const nutrientRows:[\s\S]*?\n\];/)?.[0] ?? "";
+
+  for (const key of [
+    "protein_g",
+    "fat_g",
+    "carbohydrate_g",
+    "energy_kcal",
+    "sodium_mg",
+    "potassium_mg",
+    "phosphorus_mg",
+    "fiber_g",
+  ]) {
+    assert.match(rows, new RegExp(`key: "${key}"`));
+  }
+  for (const key of ["saturated_fat_g", "trans_fat_g", "sugar_g", "calcium_mg", "magnesium_mg"]) {
+    assert.doesNotMatch(rows, new RegExp(`key: "${key}"`));
+  }
+  assert.match(source, /<th>滲透壓<\/th>/);
+  assert.match(source, /<th>其他營養素<\/th>/);
 });
 
 test("ships the complete TFDA product catalogue with traceable links", async () => {
