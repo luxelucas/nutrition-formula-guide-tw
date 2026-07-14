@@ -210,8 +210,6 @@ const products: Product[] = (rawProducts as RawProduct[]).map((raw) => {
 
 const categoryOptions = Array.from(new Set(products.map((product) => product.category))).sort();
 const dosageOptions = Array.from(new Set(products.map((product) => product.dosage_form || "未標示"))).sort();
-const companyCount = new Set(products.map((product) => product.company).filter(Boolean)).size;
-const distributionCount = products.filter((product) => product.nutrition.energy_distribution?.protein_pct != null).length;
 
 function shortCategory(category: string) {
   return category
@@ -375,12 +373,6 @@ export default function NutritionExplorer() {
             <a href="#products">查看結果</a>
           </div>
           <p className="hero-note">篩選結果是資料整理工具，不取代醫師或營養師的個別建議。</p>
-        </div>
-        <div className="hero-summary" aria-label="資料摘要">
-          <div className="summary-main"><strong>{products.length}</strong><span>項產品均有定量紀錄</span></div>
-          <div><strong>{distributionCount}</strong><span>項具熱量分布</span></div>
-          <div><strong>{companyCount}</strong><span>家申請廠商</span></div>
-          <p>資料整理日期<br /><b>2026.07.14</b></p>
         </div>
       </section>
 

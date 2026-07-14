@@ -120,16 +120,14 @@ a { color: inherit; text-decoration: none; }
     radial-gradient(circle at 83% 15%, rgba(15, 118, 110, .13), transparent 30%),
     radial-gradient(circle at 15% 90%, rgba(220, 118, 95, .1), transparent 27%),
     var(--cream);
-  display: grid;
-  gap: 7vw;
-  grid-template-columns: minmax(0, 1.25fr) minmax(360px, .75fr);
-  min-height: 540px;
+  display: block;
+  min-height: 0;
   overflow: hidden;
-  padding: 80px max(7vw, 40px);
+  padding: 72px max(7vw, 40px) 66px;
   position: relative;
 }
 
-.hero-copy { max-width: 760px; }
+.hero-copy { margin: 0 auto; max-width: 1480px; }
 
 .hero h1 {
   font-family: "Noto Serif TC", "PMingLiU", serif;
@@ -175,29 +173,6 @@ a { color: inherit; text-decoration: none; }
 .hero-search input { font-size: 14px; padding: 18px 13px; }
 .hero-search a { background: var(--teal); color: white; font-size: 12px; font-weight: 900; padding: 20px 24px; white-space: nowrap; }
 .hero-note { color: #718480; font-size: 11px; margin: 13px 0 0; }
-
-.hero-summary {
-  background: var(--ink);
-  border-radius: 28px;
-  box-shadow: 0 28px 80px rgba(17, 52, 55, .24);
-  color: white;
-  display: grid;
-  gap: 1px;
-  grid-template-columns: 1fr 1fr;
-  overflow: hidden;
-  padding: 1px;
-  position: relative;
-  transform: rotate(1.5deg);
-}
-
-.hero-summary > div,
-.hero-summary > p { background: rgba(255,255,255,.05); margin: 0; padding: 26px; }
-.hero-summary .summary-main { grid-column: 1 / -1; padding: 36px 30px; }
-.hero-summary strong { display: block; font-family: Georgia, serif; font-size: 39px; font-weight: 500; }
-.hero-summary .summary-main strong { color: #8de0d0; font-size: 78px; line-height: .9; }
-.hero-summary span { color: #c5d5d5; display: block; font-size: 11px; margin-top: 8px; }
-.hero-summary > p { color: #a9bec0; font-size: 10px; grid-column: 1 / -1; line-height: 1.6; text-align: right; }
-.hero-summary > p b { color: white; font-family: Georgia, serif; font-size: 14px; }
 
 .filter-workspace { background: var(--paper); padding: 68px max(6vw, 32px) 22px; }
 
@@ -554,8 +529,6 @@ footer p { margin: 0; max-width: 420px; }
 }
 
 @media (max-width: 920px) {
-  .hero { grid-template-columns: 1fr; }
-  .hero-summary { max-width: 520px; transform: none; }
   .disease-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
   .disease-heading > p { text-align: left; }
   .disease-tabs { display: flex; margin-left: 0; margin-right: -32px; overflow-x: auto; padding-bottom: 7px; scroll-snap-type: x proximity; }
@@ -574,12 +547,11 @@ footer p { margin: 0; max-width: 420px; }
   .nav-compare { font-size: 0; padding: 9px; }
   .nav-compare::before { content: "⇄"; font-size: 18px; }
   .nav-compare span { font-size: 9px; }
-  .hero { min-height: 0; padding: 55px 19px 62px; }
+  .hero { min-height: 0; padding: 46px 19px 42px; }
   .hero h1 { font-size: clamp(38px, 11vw, 54px); }
   .hero-lead { font-size: 14px; }
   .hero-search a { padding-left: 15px; padding-right: 15px; }
-  .hero-summary .summary-main strong { font-size: 60px; }
-  .filter-workspace { padding: 50px 16px 18px; }
+  .filter-workspace { padding: 42px 16px 18px; }
   .disease-tabs { margin-right: -16px; }
   .filter-toolbar { grid-template-columns: 1fr; }
   .toolbar-search { max-width: none; }
