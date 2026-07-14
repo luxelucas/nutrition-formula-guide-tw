@@ -45,7 +45,7 @@ test("ships nutrient values for all 367 products", async () => {
   assert.equal(new Set(nutrientData.records.map((item) => item.permit_no)).size, 367);
   assert.ok(nutrientData.records.every((item) => permits.has(item.permit_no)));
   assert.ok(nutrientData.records.every((item) => item.per_serving));
-  assert.equal(nutrientData.records.filter((item) => item.per_100).length, 346);
+  assert.equal(nutrientData.records.filter((item) => item.per_100).length, 350);
   assert.ok(nutrientData.records.every((item) => item.features && item.applicable_population));
   assert.ok(nutrientData.records.every((item) => item.applicable_population_tags?.length > 0));
   assert.ok(nutrientData.records.every((item) => item.applicable_population_source?.title));
@@ -56,6 +56,28 @@ test("ships nutrient values for all 367 products", async () => {
   assert.equal(nutrientData.records.filter((item) => item.highlighted_nutrients.length).length, 30);
   assert.ok(nutrientData.records.every((item) => Number.isFinite(item.numeric_value_count)));
   assert.ok(nutrientData.records.every((item) => item.source && item.coverage && item.verification));
+
+  const electrolyteCoverage = Object.fromEntries(
+    ["sodium_mg", "potassium_mg", "phosphorus_mg"].map((key) => [
+      key,
+      nutrientData.records.filter(
+        (item) => Number.isFinite(item.per_serving?.[key]) || Number.isFinite(item.per_100?.[key]),
+      ).length,
+    ]),
+  );
+  assert.ok(electrolyteCoverage.sodium_mg >= 213);
+  assert.ok(electrolyteCoverage.potassium_mg >= 139);
+  assert.ok(electrolyteCoverage.phosphorus_mg >= 192);
+
+  const verifiedQuaker = nutrientData.records.find((item) => item.permit_no === "1140731702");
+  assert.deepEqual(
+    {
+      sodium_mg: verifiedQuaker?.per_serving?.sodium_mg,
+      potassium_mg: verifiedQuaker?.per_serving?.potassium_mg,
+      phosphorus_mg: verifiedQuaker?.per_serving?.phosphorus_mg,
+    },
+    { sodium_mg: 205, potassium_mg: 200, phosphorus_mg: 250 },
+  );
 
   const withDistribution = nutrientData.records.filter(
     (item) =>
