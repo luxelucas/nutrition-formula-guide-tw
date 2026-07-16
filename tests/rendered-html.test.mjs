@@ -79,7 +79,7 @@ test("ships nutrient values for all 367 products", async () => {
       potassium_mg: verifiedQuaker?.per_serving?.potassium_mg,
       phosphorus_mg: verifiedQuaker?.per_serving?.phosphorus_mg,
     },
-    { sodium_mg: 205, potassium_mg: 200, phosphorus_mg: 250 },
+    { sodium_mg: 205, potassium_mg: 270, phosphorus_mg: 200 },
   );
 
   const withDistribution = nutrientData.records.filter(
@@ -88,7 +88,7 @@ test("ships nutrient values for all 367 products", async () => {
       Number.isFinite(item.energy_distribution?.fat_pct) &&
       Number.isFinite(item.energy_distribution?.carbohydrate_pct),
   );
-  assert.equal(withDistribution.length, 318);
+  assert.equal(withDistribution.length, 320);
   assert.ok(
     withDistribution.every(
       (item) =>

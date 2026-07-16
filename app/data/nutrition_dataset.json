@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-07-16",
-  "method": "優先採用 TFDA 核准標示與可核實的公開產品標示；每份與每100數值需通過欄位及換算核對。缺值不等於零。",
+  "method": "主要營養數值以 TFDA 核准產品標示為第一順位；只有 TFDA 核准附件未列該欄位時，才採正式次要來源並逐欄標註。不得以簡報或次要資料覆蓋 TFDA 已列數值。",
   "total_products": 367,
   "records": [
     {
@@ -18,29 +18,29 @@
         "sugar_g": 2.7,
         "fiber_g": 5.2,
         "sodium_mg": 205,
-        "potassium_mg": 200,
-        "phosphorus_mg": 250
+        "potassium_mg": 270,
+        "phosphorus_mg": 200
       },
       "source": {
         "title": "TFDA 核准產品標示",
         "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1140731702",
         "page": 1
       },
-      "coverage": "完整核心營養素",
-      "verification": "人工核對",
-      "notes": "人工逐欄核對公開營養標示。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "TFDA 核准標示每份 250 mL；鉀 270 mg、磷 200 mg。",
       "per_100": {
         "energy_kcal": 100,
-        "protein_g": 4.5,
-        "fat_g": 3.8,
-        "saturated_fat_g": 0.6,
+        "protein_g": 4.52,
+        "fat_g": 3.76,
+        "saturated_fat_g": 0.64,
         "trans_fat_g": 0,
-        "carbohydrate_g": 13.1,
-        "sugar_g": 1.1,
-        "fiber_g": 2.1,
+        "carbohydrate_g": 13.08,
+        "sugar_g": 1.08,
+        "fiber_g": 2.08,
         "sodium_mg": 82,
-        "potassium_mg": 80,
-        "phosphorus_mg": 100
+        "potassium_mg": 108,
+        "phosphorus_mg": 80
       },
       "per_100_unit": "mL",
       "item": "1",
@@ -50,17 +50,17 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "250毫升/馬口鐵罐",
-      "record_origin": "人工核對公開標示",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 11.3 g、膳食纖維 5.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal；蛋白質 11.3 g",
       "energy_distribution": {
         "protein_pct": 17.3,
         "fat_pct": 32.5,
         "carbohydrate_pct": 50.2,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
       "numeric_value_count": 11,
       "applicable_population_raw": "品名：桂格完膳警警案糖尿病適用低糖配方；本產品專糖尿病病患所设计；完整管警配方低糖少甜且低；重優宝蛋白質及BCAA（支键胺基酸）",
@@ -73,8 +73,8 @@
       "osmolality": {
         "value": 300,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -100,48 +100,48 @@
           "method": "人工逐欄核對營養標示"
         }
       },
-      "osmolality_status": "已核對（TFDA 標籤人工／跨 標示資料核對）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
-        "amount": 44.5,
+        "amount": 55.6,
         "unit": "g"
       },
       "per_serving": {
-        "energy_kcal": 200,
-        "protein_g": 7,
-        "fat_g": 7.5,
-        "saturated_fat_g": 1.3,
+        "energy_kcal": 250,
+        "protein_g": 8.8,
+        "fat_g": 9.4,
+        "saturated_fat_g": 1.6,
         "trans_fat_g": 0,
-        "carbohydrate_g": 26.1,
-        "sugar_g": 1.9,
-        "lactose_g": 0.6,
-        "fiber_g": 0.2,
-        "phosphorus_mg": 153,
-        "potassium_mg": 229,
-        "sodium_mg": 160
+        "carbohydrate_g": 32.6,
+        "sugar_g": 2.3,
+        "lactose_g": 0.8,
+        "fiber_g": 0.3,
+        "sodium_mg": 200,
+        "potassium_mg": 286,
+        "phosphorus_mg": 192
       },
       "source": {
-        "title": "TFDA 核准產品標示（人工逐欄核對）",
+        "title": "TFDA 核准產品標示",
         "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1159012173",
-        "page": 1
+        "page": 3
       },
-      "coverage": "完整核心營養素",
-      "verification": "人工核對",
-      "notes": "依 TFDA 核准標示影像人工逐欄抄錄；未能清楚確認之欄位留白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "TFDA 核准標示含多種包裝份量；網站採 250 kcal／55.6 g 版本。",
       "per_100": {
-        "energy_kcal": 449,
-        "protein_g": 15.8,
-        "fat_g": 16.9,
-        "saturated_fat_g": 2.9,
+        "energy_kcal": 449.64,
+        "protein_g": 15.827,
+        "fat_g": 16.906,
+        "saturated_fat_g": 2.878,
         "trans_fat_g": 0,
-        "carbohydrate_g": 58.7,
-        "sugar_g": 4.2,
-        "lactose_g": 1.4,
-        "fiber_g": 0.5,
-        "phosphorus_mg": 345,
-        "potassium_mg": 515,
-        "sodium_mg": 360
+        "carbohydrate_g": 58.633,
+        "sugar_g": 4.137,
+        "lactose_g": 1.439,
+        "fiber_g": 0.54,
+        "sodium_mg": 359.712,
+        "potassium_mg": 514.388,
+        "phosphorus_mg": 345.324
       },
       "per_100_unit": "g",
       "item": "2",
@@ -151,15 +151,15 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "粉劑",
       "package_spec": "22.5公克/鋁箔袋、44.5公克/鋁箔袋、55.6公克/鋁箔袋、67公克/鋁箔袋、1030公克/鋁箔袋、3000公克/鋁箔袋、780公克/鐵罐",
-      "record_origin": "人工核對公開標示",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "病後調養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低渣配方；每份 200 kcal、蛋白質 7 g、膳食纖維 0.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低渣配方；每份 250 kcal；蛋白質 8.8 g",
       "energy_distribution": {
-        "protein_pct": 14,
+        "protein_pct": 14.1,
         "fat_pct": 33.8,
-        "carbohydrate_pct": 52.2,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "carbohydrate_pct": 52.1,
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
       "numeric_value_count": 12,
       "applicable_population_raw": "病後!營養不/用法用量/",
@@ -172,8 +172,8 @@
       "osmolality": {
         "value": 300,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -187,7 +187,7 @@
           "method": "標籤營養表座標核對（每份／每 100 g 或 mL 比例驗證）"
         }
       },
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -198,18 +198,18 @@
         "energy_kcal": 82,
         "protein_g": 14,
         "fat_g": 0,
-        "carbohydrate_g": 7.9,
+        "carbohydrate_g": 2.3,
         "sugar_g": 1.2,
         "sodium_mg": 3.6
       },
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 42
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1046060116",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。 TFDA 標籤僅列熱量、三大營養素與三種胺基酸；此品為特殊單素胺基酸配方，標籤未列示鉀與磷。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "TFDA 核准標示每份 24 g；標示未列鉀、磷與膳食纖維，故保留空白。",
       "item": "3",
       "permit_no": "1046060116",
       "name_zh": "基速得三合一胺基酸營養品",
@@ -217,15 +217,15 @@
       "category": "特定疾病配方食品(特殊單素配方食品)",
       "dosage_form": "粉劑",
       "package_spec": "24公克/鋁箔紙、720公克(24公克/鋁箔紙×30包)/紙盒",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "糖尿病或血糖代謝異常者；需管灌飲食者；手術前後、傷口或肌肉營養支持需求者",
-      "features": "粉劑沖調；TFDA 分類：特殊單一營養素配方；每份 82 kcal、蛋白質 14 g",
+      "features": "粉劑沖調；TFDA 分類：特殊單一營養素配方；每份 82 kcal；蛋白質 14 g",
       "energy_distribution": {
-        "protein_pct": 63.9,
+        "protein_pct": 85.9,
         "fat_pct": 0,
-        "carbohydrate_pct": 36.1,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "carbohydrate_pct": 14.1,
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
       "numeric_value_count": 6,
       "applicable_population_raw": "股渣、黏膜清痛；糖尿病病人楼福集口管理；放射或化学治引起的口腔與智膜破播；肌肉質量耗描之睡瘤病人；手術、长期信口罚题病人；②本品可直接口教或當作管灌使用；以口数福充餐時，可空瘦使",
@@ -238,8 +238,8 @@
       "osmolality": {
         "value": 461,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -248,6 +248,11 @@
         "手術前後、傷口或肌肉營養支持需求者"
       ],
       "per_100": {
+        "energy_kcal": 341.667,
+        "protein_g": 58.333,
+        "fat_g": 0,
+        "carbohydrate_g": 9.583,
+        "sugar_g": 5,
         "sodium_mg": 15
       },
       "electrolyte_sources": {
@@ -259,7 +264,7 @@
         }
       },
       "per_100_unit": "g",
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -983,35 +988,39 @@
         "energy_kcal": 280,
         "protein_g": 14.6,
         "fat_g": 5.6,
+        "saturated_fat_g": 1.5,
+        "trans_fat_g": 0,
         "carbohydrate_g": 44.9,
         "sugar_g": 14,
         "lactose_g": 0,
         "fiber_g": 4.6,
         "sodium_mg": 253,
-        "potassium_mg": 1072,
-        "phosphorus_mg": 1043
+        "potassium_mg": 385,
+        "phosphorus_mg": 176
       },
       "per_100": {
-        "energy_kcal": 127,
-        "protein_g": 6.6,
-        "fat_g": 2.6,
-        "carbohydrate_g": 20.4,
-        "sugar_g": 6.5,
+        "energy_kcal": 127.273,
+        "protein_g": 6.636,
+        "fat_g": 2.545,
+        "saturated_fat_g": 0.682,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 20.409,
+        "sugar_g": 6.364,
         "lactose_g": 0,
-        "fiber_g": 2.1,
+        "fiber_g": 2.091,
         "sodium_mg": 115,
-        "potassium_mg": 487,
-        "phosphorus_mg": 474
+        "potassium_mg": 175,
+        "phosphorus_mg": 80
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 5
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1046056137",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "12",
       "permit_no": "1046056137",
       "name_zh": "倍力素癌症專用液體營養品",
@@ -1019,19 +1028,19 @@
       "category": "特定疾病配方食品(營養調整補充配方食品)",
       "dosage_form": "液劑",
       "package_spec": "220毫升/塑膠瓶",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 280 kcal、蛋白質 14.6 g、膳食纖維 4.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 280 kcal；蛋白質 14.6 g",
       "energy_distribution": {
         "protein_pct": 20.2,
         "fat_pct": 17.5,
         "carbohydrate_pct": 62.3,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 10,
+      "numeric_value_count": 12,
       "applicable_population_raw": "化學療的病人,代導體下或人【使用明l.在有效期用",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（全頁分區）",
@@ -1042,8 +1051,8 @@
       "osmolality": {
         "value": 753,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -1057,7 +1066,7 @@
           "method": "同一營養表逐列確認，並以核心營養素及每份／每 100 比例交叉核對"
         }
       },
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -1207,38 +1216,42 @@
         "unit": "mL"
       },
       "per_serving": {
-        "energy_kcal": 365,
+        "energy_kcal": 375,
         "protein_g": 20.1,
-        "fat_g": 12.3,
+        "fat_g": 12.6,
         "saturated_fat_g": 2.6,
-        "carbohydrate_g": 44.8,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 46.9,
         "sugar_g": 1.9,
+        "lactose_g": 0,
         "fiber_g": 3.1,
-        "phosphorus_mg": 215,
+        "sodium_mg": 301,
         "potassium_mg": 405,
-        "sodium_mg": 301
+        "phosphorus_mg": 215
       },
       "per_100": {
-        "energy_kcal": 154,
-        "protein_g": 8.5,
-        "fat_g": 5.2,
-        "saturated_fat_g": 1.1,
-        "carbohydrate_g": 18.9,
-        "sugar_g": 0.8,
-        "fiber_g": 1.3,
-        "phosphorus_mg": 90.9,
-        "potassium_mg": 171,
-        "sodium_mg": 127
+        "energy_kcal": 158.228,
+        "protein_g": 8.481,
+        "fat_g": 5.316,
+        "saturated_fat_g": 1.097,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 19.789,
+        "sugar_g": 0.802,
+        "lactose_g": 0,
+        "fiber_g": 1.308,
+        "sodium_mg": 127.004,
+        "potassium_mg": 170.886,
+        "phosphorus_mg": 90.717
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 14
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1149071434",
+        "page": 2
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "15",
       "permit_no": "1149071434",
       "name_zh": "補體素康健1.5濃縮熱量均衡營養即飲配方食品",
@@ -1246,17 +1259,17 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/鐵罐、237毫升/塑膠瓶",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色；每份 365 kcal、蛋白質 20.1 g、膳食纖維 3.1 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色；每份 375 kcal；蛋白質 20.1 g",
       "energy_distribution": {
-        "protein_pct": 21.7,
-        "fat_pct": 29.9,
-        "carbohydrate_pct": 48.4,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "protein_pct": 21.1,
+        "fat_pct": 29.7,
+        "carbohydrate_pct": 49.2,
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 10,
+      "numeric_value_count": 12,
       "applicable_population_raw": "'需高熱之謍養不良者管灌食者咀困難需流飲食者成說明:水、麥芽糊精、酪素鈣(乾酪素Fibe「“",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（全頁）",
@@ -1267,8 +1280,8 @@
       "osmolality": {
         "value": 620,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -1288,7 +1301,7 @@
           "method": "同一營養表逐列確認，並以核心營養素及每份／每 100 比例交叉核對"
         }
       },
-      "osmolality_status": "已核對（TFDA 標籤人工／跨 標示資料核對）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -1693,27 +1706,37 @@
         "energy_kcal": 400,
         "protein_g": 20,
         "fat_g": 15.6,
+        "saturated_fat_g": 1.4,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 46.6,
+        "sugar_g": 11.8,
+        "fiber_g": 3,
+        "sodium_mg": 120,
         "potassium_mg": 320,
-        "phosphorus_mg": 240,
-        "sodium_mg": 120
+        "phosphorus_mg": 240
       },
       "per_100": {
         "energy_kcal": 200,
         "protein_g": 10,
         "fat_g": 7.8,
+        "saturated_fat_g": 0.7,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 23.3,
+        "sugar_g": 5.9,
+        "fiber_g": 1.5,
+        "sodium_mg": 60,
         "potassium_mg": 160,
-        "phosphorus_mg": 120,
-        "sodium_mg": 60
+        "phosphorus_mg": 120
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 12
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1149075178",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "主要營養值採 TFDA 核准標示；滲透壓因該標示未列，沿用可核實次要資料並另行標註。",
       "item": "21",
       "permit_no": "1149075178",
       "name_zh": "倍速益含纖均衡營養配方-香草口味",
@@ -1721,17 +1744,17 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "200毫升/塑膠瓶、800毫升(200毫升/塑膠瓶x4瓶)/紙盒",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "一般營養補充需求者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 400 kcal、蛋白質 20 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 400 kcal；蛋白質 20 g",
       "energy_distribution": {
-        "protein_pct": null,
-        "fat_pct": null,
-        "carbohydrate_pct": null,
-        "method": "核心巨量營養素不足，未計算"
+        "protein_pct": 19.7,
+        "fat_pct": 34.5,
+        "carbohydrate_pct": 45.8,
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 6,
+      "numeric_value_count": 11,
       "applicable_population_raw": "",
       "applicable_population_source": {
         "title": "TFDA 核准品名與配方類型",
@@ -1742,14 +1765,14 @@
       "osmolality": {
         "value": 850,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 標示未列；可核實次要資料",
+        "verification": "次要來源保留，未覆蓋 TFDA 已列欄位"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "一般營養補充需求者"
       ],
-      "osmolality_status": "系列同配方參考（待實體包裝再核對）"
+      "osmolality_status": "TFDA 未列；正式次要來源補充"
     },
     {
       "serving": {
@@ -2277,35 +2300,38 @@
         "protein_g": 12,
         "fat_g": 9,
         "saturated_fat_g": 1.7,
+        "trans_fat_g": 0,
         "carbohydrate_g": 29,
         "sugar_g": 0,
-        "fiber_g": 5,
         "lactose_g": 0,
-        "potassium_mg": 240,
-        "phosphorus_mg": 324,
-        "sodium_mg": 194
+        "fiber_g": 5,
+        "sodium_mg": 194,
+        "potassium_mg": 237,
+        "phosphorus_mg": 160
       },
       "per_100": {
-        "energy_kcal": 100,
-        "protein_g": 5,
-        "fat_g": 4,
-        "saturated_fat_g": 0.7,
-        "carbohydrate_g": 12,
+        "energy_kcal": 99.156,
+        "protein_g": 5.063,
+        "fat_g": 3.797,
+        "saturated_fat_g": 0.717,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 12.236,
         "sugar_g": 0,
-        "fiber_g": 2,
+        "lactose_g": 0,
+        "fiber_g": 2.11,
+        "sodium_mg": 81.857,
         "potassium_mg": 100,
-        "phosphorus_mg": 135,
-        "sodium_mg": 82
+        "phosphorus_mg": 67.511
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 17
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1046022585",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "28",
       "permit_no": "1046022585",
       "name_zh": "補體素鉻100（糖尿病適用）營養完整即飲配方食品",
@@ -2313,19 +2339,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/鐵罐、253毫升/鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良或營養攝取不足者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal、蛋白質 12 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal；蛋白質 12 g",
       "energy_distribution": {
         "protein_pct": 19.6,
         "fat_pct": 33.1,
         "carbohydrate_pct": 47.3,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "營養不良之第二型糖尿病患者",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（全頁分區）",
@@ -2336,15 +2362,15 @@
       "osmolality": {
         "value": 336,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "糖尿病或血糖代謝異常者",
         "營養不良或營養攝取不足者"
       ],
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -2356,35 +2382,38 @@
         "protein_g": 12,
         "fat_g": 9,
         "saturated_fat_g": 1.7,
+        "trans_fat_g": 0,
         "carbohydrate_g": 29,
         "sugar_g": 0,
-        "fiber_g": 5,
         "lactose_g": 0,
-        "potassium_mg": 240,
-        "phosphorus_mg": 324,
-        "sodium_mg": 194
+        "fiber_g": 5,
+        "sodium_mg": 194,
+        "potassium_mg": 237,
+        "phosphorus_mg": 160
       },
       "per_100": {
-        "energy_kcal": 100,
-        "protein_g": 5,
-        "fat_g": 4,
-        "saturated_fat_g": 0.7,
-        "carbohydrate_g": 12,
+        "energy_kcal": 99.156,
+        "protein_g": 5.063,
+        "fat_g": 3.797,
+        "saturated_fat_g": 0.717,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 12.236,
         "sugar_g": 0,
-        "fiber_g": 2,
+        "lactose_g": 0,
+        "fiber_g": 2.11,
+        "sodium_mg": 81.857,
         "potassium_mg": 100,
-        "phosphorus_mg": 135,
-        "sodium_mg": 82
+        "phosphorus_mg": 67.511
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 17
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1046022586",
+        "page": 1
       },
-      "coverage": "同配方系列定量參考",
-      "verification": "同配方系列參考（非目標品項逐欄標示）",
-      "notes": "目標許可證之標示未能可靠確認；暫以同配方／同系列許可證 1046022585 的定量資料作參考，使用前應再核對實品標示。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "29",
       "permit_no": "1046022586",
       "name_zh": "立得康鉻100（糖尿病適用）營養完整即飲配方食品",
@@ -2392,19 +2421,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/鐵罐",
-      "record_origin": "同配方系列參考",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良或營養攝取不足者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal、蛋白質 12 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal；蛋白質 12 g",
       "energy_distribution": {
         "protein_pct": 19.6,
         "fat_pct": 33.1,
         "carbohydrate_pct": 47.3,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "營養不良之第二型糖尿病患者白含Fiberso鹼、、C(几壞血)、氫鈉、化匕八十五、素(乾拉伯漿、基丁二化)、鈉、檸、維烹)、、葉酸、化鉀、物素",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（全頁分區）",
@@ -2415,15 +2444,15 @@
       "osmolality": {
         "value": 336,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "糖尿病或血糖代謝異常者",
         "營養不良或營養攝取不足者"
       ],
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -2435,35 +2464,38 @@
         "protein_g": 12,
         "fat_g": 9,
         "saturated_fat_g": 1.7,
+        "trans_fat_g": 0,
         "carbohydrate_g": 29,
         "sugar_g": 0,
-        "fiber_g": 5,
         "lactose_g": 0,
-        "potassium_mg": 240,
-        "phosphorus_mg": 324,
-        "sodium_mg": 194
+        "fiber_g": 5,
+        "sodium_mg": 194,
+        "potassium_mg": 237,
+        "phosphorus_mg": 160
       },
       "per_100": {
-        "energy_kcal": 100,
-        "protein_g": 5,
-        "fat_g": 4,
-        "saturated_fat_g": 0.7,
-        "carbohydrate_g": 12,
+        "energy_kcal": 99.156,
+        "protein_g": 5.063,
+        "fat_g": 3.797,
+        "saturated_fat_g": 0.717,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 12.236,
         "sugar_g": 0,
-        "fiber_g": 2,
+        "lactose_g": 0,
+        "fiber_g": 2.11,
+        "sodium_mg": 81.857,
         "potassium_mg": 100,
-        "phosphorus_mg": 135,
-        "sodium_mg": 82
+        "phosphorus_mg": 67.511
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 17
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1046022584",
+        "page": 1
       },
-      "coverage": "同配方系列定量參考",
-      "verification": "同配方系列參考（非目標品項逐欄標示）",
-      "notes": "目標許可證之標示未能可靠確認；暫以同配方／同系列許可證 1046022585 的定量資料作參考，使用前應再核對實品標示。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "30",
       "permit_no": "1046022584",
       "name_zh": "金補體素鉻100（糖尿病適用）營養完整即飲配方食品",
@@ -2471,19 +2503,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/鐵罐",
-      "record_origin": "同配方系列參考",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良或營養攝取不足者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal、蛋白質 12 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal；蛋白質 12 g",
       "energy_distribution": {
         "protein_pct": 19.6,
         "fat_pct": 33.1,
         "carbohydrate_pct": 47.3,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "營養不良之第二型糖尿病患者",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（版面分區）",
@@ -2494,15 +2526,15 @@
       "osmolality": {
         "value": 336,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "糖尿病或血糖代謝異常者",
         "營養不良或營養攝取不足者"
       ],
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -2514,36 +2546,38 @@
         "protein_g": 15,
         "fat_g": 14,
         "saturated_fat_g": 3.4,
+        "trans_fat_g": 0,
         "carbohydrate_g": 30.6,
         "sugar_g": 4,
         "lactose_g": 0,
         "fiber_g": 5.4,
+        "sodium_mg": 140,
         "potassium_mg": 260,
-        "phosphorus_mg": 190,
-        "sodium_mg": 140
+        "phosphorus_mg": 190
       },
       "per_100": {
         "energy_kcal": 149,
         "protein_g": 7.5,
         "fat_g": 7,
         "saturated_fat_g": 1.7,
+        "trans_fat_g": 0,
         "carbohydrate_g": 15.3,
         "sugar_g": 2,
         "lactose_g": 0,
         "fiber_g": 2.7,
+        "sodium_mg": 70,
         "potassium_mg": 130,
-        "phosphorus_mg": 95,
-        "sodium_mg": 70
+        "phosphorus_mg": 95
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 18
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1149053700",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "31",
       "permit_no": "1149053700",
       "name_zh": "倍速定糖尿病專用配方原味",
@@ -2551,19 +2585,19 @@
       "category": "特定疾病配方食品(營養調整補充配方食品)",
       "dosage_form": "液劑",
       "package_spec": "200毫升/塑膠瓶、800毫升(200毫升/塑膠瓶×4瓶)/紙盒",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 298 kcal、蛋白質 15 g、膳食纖維 5.4 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 298 kcal；蛋白質 15 g",
       "energy_distribution": {
         "protein_pct": 19.5,
         "fat_pct": 40.9,
         "carbohydrate_pct": 39.7,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料核對（全文）",
@@ -2574,14 +2608,14 @@
       "osmolality": {
         "value": 440,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "糖尿病或血糖代謝異常者"
       ],
-      "osmolality_status": "已核對（TFDA 標籤人工／跨 標示資料核對）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -3947,35 +3981,38 @@
         "protein_g": 9.7,
         "fat_g": 7.6,
         "saturated_fat_g": 1,
+        "trans_fat_g": 0,
         "carbohydrate_g": 38.1,
         "sugar_g": 6.6,
+        "lactose_g": 0,
         "fiber_g": 4.1,
         "sodium_mg": 177,
-        "lactose_g": 0,
         "potassium_mg": 185,
         "phosphorus_mg": 155
       },
       "per_100": {
-        "energy_kcal": 419,
-        "protein_g": 16.2,
-        "fat_g": 12.6,
-        "saturated_fat_g": 1.6,
+        "energy_kcal": 418.333,
+        "protein_g": 16.167,
+        "fat_g": 12.667,
+        "saturated_fat_g": 1.667,
+        "trans_fat_g": 0,
         "carbohydrate_g": 63.5,
         "sugar_g": 11,
-        "fiber_g": 6.8,
+        "lactose_g": 0,
+        "fiber_g": 6.833,
         "sodium_mg": 295,
-        "potassium_mg": 308,
-        "phosphorus_mg": 258
+        "potassium_mg": 308.333,
+        "phosphorus_mg": 258.333
       },
       "per_100_unit": "g",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 30
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1036067453",
+        "page": 8
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "48",
       "permit_no": "1036067453",
       "name_zh": "補體素優纖A+均衡營養配方",
@@ -3983,17 +4020,17 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "粉劑",
       "package_spec": "24公克/鋁箔袋、36公克/鋁箔袋、60公克/鋁箔袋、1800公克/鋁箔袋、900公克/馬口鐵桶、780公克/馬口鐵桶、3000公克/鋁箔袋、48公克/鋁箔袋、72公克/鋁箔袋",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；食慾不振或進食量受限者；病後調養者；體質虛弱或營養失衡者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 251 kcal、蛋白質 9.7 g、膳食纖維 4.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 251 kcal；蛋白質 9.7 g",
       "energy_distribution": {
         "protein_pct": 14.9,
         "fat_pct": 26.3,
         "carbohydrate_pct": 58.7,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "體質虛弱、食慾差、營養不良患者；■咀嚼/吞嚥困難、牙醬治療等；■病後調養；■流質或管灌飲食",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（版面分區）",
@@ -4004,8 +4041,8 @@
       "osmolality": {
         "value": 338,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -4031,7 +4068,7 @@
           "method": "同一營養表逐列確認，並以核心營養素及每份／每 100 比例交叉核對"
         }
       },
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -5613,22 +5650,23 @@
         "protein_g": 10,
         "fat_g": 7.8,
         "saturated_fat_g": 1.8,
+        "trans_fat_g": 0,
         "carbohydrate_g": 35,
         "sugar_g": 0,
         "lactose_g": 0,
         "fiber_g": 0,
-        "potassium_mg": 260,
-        "phosphorus_mg": 160,
-        "sodium_mg": 150
+        "sodium_mg": 150,
+        "potassium_mg": 200,
+        "phosphorus_mg": 160
       },
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 25
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1086028629",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "68",
       "permit_no": "1086028629",
       "name_zh": "桂格完膳營養素低渣配方",
@@ -5636,17 +5674,17 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "250毫升/鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；營養不良或營養攝取不足者；食慾不振或進食量受限者；體質虛弱或營養失衡者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低渣配方；每份 250 kcal、蛋白質 10 g、膳食纖維 0 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低渣配方；每份 250 kcal；蛋白質 10 g",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 28.1,
         "carbohydrate_pct": 56,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "·無法經正常食攝取足熱量及營養者·管灌飮；食者；營養不良、營養失衡虛弱之患者；進食量受限患者",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（版面分區）",
@@ -5657,8 +5695,8 @@
       "osmolality": {
         "value": 300,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [
         {
@@ -5677,12 +5715,21 @@
         "體質虛弱或營養失衡者"
       ],
       "per_100": {
-        "potassium_mg": 104,
-        "phosphorus_mg": 64,
-        "sodium_mg": 60
+        "energy_kcal": 100,
+        "protein_g": 4,
+        "fat_g": 3.12,
+        "saturated_fat_g": 0.72,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 14,
+        "sugar_g": 0,
+        "lactose_g": 0,
+        "fiber_g": 0,
+        "sodium_mg": 60,
+        "potassium_mg": 80,
+        "phosphorus_mg": 64
       },
       "per_100_unit": "mL",
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -7006,35 +7053,41 @@
       },
       "per_serving": {
         "energy_kcal": 355,
-        "protein_g": 22.3,
+        "protein_g": 22.6,
         "fat_g": 15.6,
-        "carbohydrate_g": 32.7,
+        "saturated_fat_g": 4.2,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 32.4,
         "sugar_g": 1.3,
+        "lactose_g": 0,
         "fiber_g": 2.7,
+        "sodium_mg": 173,
         "potassium_mg": 367,
-        "phosphorus_mg": 293,
-        "sodium_mg": 173
+        "phosphorus_mg": 293
       },
       "per_100": {
-        "energy_kcal": 150,
-        "protein_g": 9.4,
-        "fat_g": 6.6,
-        "carbohydrate_g": 13.8,
-        "sugar_g": 0.5,
-        "fiber_g": 1.1,
-        "potassium_mg": 155,
-        "phosphorus_mg": 124,
-        "sodium_mg": 73
+        "energy_kcal": 149.789,
+        "protein_g": 9.536,
+        "fat_g": 6.582,
+        "saturated_fat_g": 1.772,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 13.671,
+        "sugar_g": 0.549,
+        "lactose_g": 0,
+        "fiber_g": 1.139,
+        "sodium_mg": 72.996,
+        "potassium_mg": 154.852,
+        "phosphorus_mg": 123.629
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 7
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1139059573",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "84",
       "permit_no": "1139059573",
       "name_zh": "益富益力壯腫瘤配方",
@@ -7042,19 +7095,19 @@
       "category": "特定疾病配方食品(營養調整補充配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/馬口鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；糖尿病或血糖代謝異常者；食慾不振或進食量受限者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 355 kcal、蛋白質 22.3 g、膳食纖維 2.7 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 355 kcal；蛋白質 22.6 g",
       "energy_distribution": {
-        "protein_pct": 24.8,
+        "protein_pct": 25.1,
         "fat_pct": 39,
-        "carbohydrate_pct": 36.3,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "carbohydrate_pct": 36,
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 9,
+      "numeric_value_count": 12,
       "applicable_population_raw": "放射治療之食慾不振體重流失者；癌症惡病質；需低GI；飲食或血糖控制不佳之瘤病人使用方法及用量；每",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（版面分區）",
@@ -7065,8 +7118,8 @@
       "osmolality": {
         "value": 350,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -7082,7 +7135,7 @@
           "method": "同一營養表逐列確認，並以核心營養素及每份／每 100 比例交叉核對"
         }
       },
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -7838,43 +7891,46 @@
     },
     {
       "serving": {
-        "amount": 237,
+        "amount": 185,
         "unit": "mL"
       },
       "per_serving": {
-        "energy_kcal": 372,
-        "protein_g": 21.6,
-        "fat_g": 10.4,
-        "saturated_fat_g": 2.8,
-        "carbohydrate_g": 49.5,
-        "sugar_g": 7.2,
-        "fiber_g": 3.1,
-        "sodium_mg": 190,
+        "energy_kcal": 290,
+        "protein_g": 16.9,
+        "fat_g": 8.1,
+        "saturated_fat_g": 2.2,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 38.6,
+        "sugar_g": 5.6,
         "lactose_g": 0,
-        "potassium_mg": 351,
-        "phosphorus_mg": 258
+        "fiber_g": 2.4,
+        "sodium_mg": 190,
+        "potassium_mg": 274,
+        "phosphorus_mg": 201
       },
       "per_100": {
-        "energy_kcal": 157,
-        "protein_g": 9.1,
-        "fat_g": 4.4,
-        "saturated_fat_g": 1.2,
-        "carbohydrate_g": 20.9,
-        "sugar_g": 3,
-        "fiber_g": 1.3,
-        "sodium_mg": 103,
-        "potassium_mg": 148,
-        "phosphorus_mg": 109
+        "energy_kcal": 156.757,
+        "protein_g": 9.135,
+        "fat_g": 4.378,
+        "saturated_fat_g": 1.189,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 20.865,
+        "sugar_g": 3.027,
+        "lactose_g": 0,
+        "fiber_g": 1.297,
+        "sodium_mg": 102.703,
+        "potassium_mg": 148.108,
+        "phosphorus_mg": 108.649
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 4
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1086000890",
+        "page": 2
       },
-      "coverage": "同配方系列定量參考",
-      "verification": "同配方系列參考（非目標品項逐欄標示）",
-      "notes": "目標許可證之標示未能可靠確認；暫以同配方／同系列許可證 1086000889 的定量資料作參考，使用前應再核對實品標示。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "採 TFDA 核准標示每份 185 mL 版本。",
       "item": "94",
       "permit_no": "1086000890",
       "name_zh": "金補體素倍力腫瘤適用即飲配方食品",
@@ -7882,19 +7938,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "185毫升/鐵罐、237毫升/鐵罐",
-      "record_origin": "同配方系列參考",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；營養不良或營養攝取不足者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 372 kcal、蛋白質 21.6 g、膳食纖維 3.1 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 290 kcal；蛋白質 16.9 g",
       "energy_distribution": {
         "protein_pct": 22.9,
-        "fat_pct": 24.8,
+        "fat_pct": 24.7,
         "carbohydrate_pct": 52.4,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "因腫瘤癌症引發營養不良、體重下降,惡病質患者,放射,化學治療之營養不良患者0因瘤症引發血糖異常需低G|飲食者",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（全頁分區）",
@@ -7905,8 +7961,8 @@
       "osmolality": {
         "value": 680,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [
         {
@@ -7918,47 +7974,50 @@
         "癌症治療期間或腫瘤相關營養不良者",
         "營養不良或營養攝取不足者"
       ],
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
-        "amount": 237,
+        "amount": 185,
         "unit": "mL"
       },
       "per_serving": {
-        "energy_kcal": 372,
-        "protein_g": 21.6,
-        "fat_g": 10.4,
-        "saturated_fat_g": 2.8,
-        "carbohydrate_g": 49.5,
-        "sugar_g": 7.2,
-        "fiber_g": 3.1,
-        "sodium_mg": 190,
+        "energy_kcal": 290,
+        "protein_g": 16.9,
+        "fat_g": 8.1,
+        "saturated_fat_g": 2.2,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 38.6,
+        "sugar_g": 5.6,
         "lactose_g": 0,
-        "potassium_mg": 351,
-        "phosphorus_mg": 258
+        "fiber_g": 2.4,
+        "sodium_mg": 190,
+        "potassium_mg": 274,
+        "phosphorus_mg": 201
       },
       "per_100": {
-        "energy_kcal": 157,
-        "protein_g": 9.1,
-        "fat_g": 4.4,
-        "saturated_fat_g": 1.2,
-        "carbohydrate_g": 20.9,
-        "sugar_g": 3,
-        "fiber_g": 1.3,
-        "sodium_mg": 103,
-        "potassium_mg": 148,
-        "phosphorus_mg": 109
+        "energy_kcal": 156.757,
+        "protein_g": 9.135,
+        "fat_g": 4.378,
+        "saturated_fat_g": 1.189,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 20.865,
+        "sugar_g": 3.027,
+        "lactose_g": 0,
+        "fiber_g": 1.297,
+        "sodium_mg": 102.703,
+        "potassium_mg": 148.108,
+        "phosphorus_mg": 108.649
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 4
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1086000889",
+        "page": 2
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "採 TFDA 核准標示每份 185 mL 版本。",
       "item": "95",
       "permit_no": "1086000889",
       "name_zh": "補體素倍力腫瘤適用即飲配方食品",
@@ -7966,19 +8025,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "185毫升/鐵罐、237毫升/鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；糖尿病或血糖代謝異常者；營養不良或營養攝取不足者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 372 kcal、蛋白質 21.6 g、膳食纖維 3.1 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 290 kcal；蛋白質 16.9 g",
       "energy_distribution": {
         "protein_pct": 22.9,
-        "fat_pct": 24.8,
+        "fat_pct": 24.7,
         "carbohydrate_pct": 52.4,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "因臐瘤癌症引發營養不良丶體重下降、惡病質患者'0放射、化學氵台療之營養不良患者因腫瘤癌症引|發血糖異常需低GI飲食者",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（全頁）",
@@ -7989,8 +8048,8 @@
       "osmolality": {
         "value": 680,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -7998,7 +8057,7 @@
         "糖尿病或血糖代謝異常者",
         "營養不良或營養攝取不足者"
       ],
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -10342,35 +10401,38 @@
         "protein_g": 10.7,
         "fat_g": 8.8,
         "saturated_fat_g": 2.1,
+        "trans_fat_g": 0,
         "carbohydrate_g": 34.6,
         "sugar_g": 0,
-        "fiber_g": 4,
         "lactose_g": 0,
-        "phosphorus_mg": 199,
+        "fiber_g": 4,
+        "sodium_mg": 180,
         "potassium_mg": 210,
-        "sodium_mg": 180
+        "phosphorus_mg": 199
       },
       "per_100": {
-        "energy_kcal": 106,
-        "protein_g": 4.5,
-        "fat_g": 3.7,
-        "saturated_fat_g": 0.9,
-        "carbohydrate_g": 14.6,
+        "energy_kcal": 106.329,
+        "protein_g": 4.515,
+        "fat_g": 3.713,
+        "saturated_fat_g": 0.886,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 14.599,
         "sugar_g": 0,
-        "fiber_g": 1.7,
-        "phosphorus_mg": 84,
-        "potassium_mg": 88.6,
-        "sodium_mg": 76
+        "lactose_g": 0,
+        "fiber_g": 1.688,
+        "sodium_mg": 75.949,
+        "potassium_mg": 88.608,
+        "phosphorus_mg": 83.966
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 28
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1139020617",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "124",
       "permit_no": "1139020617",
       "name_zh": "補體素康健HN含纖營養均衡完整即飲配方食品",
@@ -10378,17 +10440,17 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal、蛋白質 10.7 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal；蛋白質 10.7 g",
       "energy_distribution": {
         "protein_pct": 16.4,
         "fat_pct": 30.4,
         "carbohydrate_pct": 53.1,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "使用明；可用於管灌飲食；NE；NE",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（版面分區）",
@@ -10399,8 +10461,8 @@
       "osmolality": {
         "value": 300,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -10414,7 +10476,7 @@
           "method": "標籤營養表座標核對（每份／每 100 g 或 mL 比例驗證）"
         }
       },
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -11254,34 +11316,36 @@
         "protein_g": 10.7,
         "fat_g": 9.9,
         "saturated_fat_g": 1.9,
+        "trans_fat_g": 0,
         "carbohydrate_g": 32.8,
         "sugar_g": 2.3,
         "fiber_g": 4.6,
-        "potassium_mg": 284,
-        "phosphorus_mg": 153,
-        "sodium_mg": 208
+        "sodium_mg": 208,
+        "potassium_mg": 285,
+        "phosphorus_mg": 142
       },
       "per_100": {
-        "energy_kcal": 445,
-        "protein_g": 18.7,
-        "fat_g": 17.3,
-        "saturated_fat_g": 3.4,
-        "carbohydrate_g": 57.5,
-        "sugar_g": 4,
-        "fiber_g": 8,
-        "potassium_mg": 497,
-        "phosphorus_mg": 268,
-        "sodium_mg": 365
+        "energy_kcal": 445.614,
+        "protein_g": 18.772,
+        "fat_g": 17.368,
+        "saturated_fat_g": 3.333,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 57.544,
+        "sugar_g": 4.035,
+        "fiber_g": 8.07,
+        "sodium_mg": 364.912,
+        "potassium_mg": 500,
+        "phosphorus_mg": 249.123
       },
       "per_100_unit": "g",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 33
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=0980404168",
+        "page": 12
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "採 TFDA 核准標示每份 57 g 版本。",
       "item": "135",
       "permit_no": "0980404168",
       "name_zh": "寶灜康素高纖配方",
@@ -11289,17 +11353,17 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "粉劑",
       "package_spec": "1792公克/鋁箔袋、56公克/鋁箔袋、450公克/鐵罐、23公克/鋁箔袋、28公克/鋁箔袋、68公克/鋁箔袋、840公克/鐵罐、1800公斤/鐵罐、1008公克/鋁箔袋、840公克/鐵罐、57公克/鋁箔袋、1000公克/鋁箔袋、1800公克/鋁箔袋",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "依醫療專業人員評估需使用特定配方者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 254 kcal、蛋白質 10.7 g、膳食纖維 4.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 254 kcal；蛋白質 10.7 g",
       "energy_distribution": {
         "protein_pct": 16.3,
         "fat_pct": 33.9,
         "carbohydrate_pct": 49.9,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 10,
+      "numeric_value_count": 11,
       "applicable_population_raw": "",
       "applicable_population_source": {
         "title": "TFDA 核准品名與配方類型",
@@ -11310,14 +11374,14 @@
       "osmolality": {
         "value": 300,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "依醫療專業人員評估需使用特定配方者"
       ],
-      "osmolality_status": "已補入（滲透壓文字與 mOsm 單位核對）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -12376,8 +12440,8 @@
         "page": 18
       },
       "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "verification": "TFDA 附件缺營養表；正式次要來源人工核對",
+      "notes": "TFDA 核准附件僅含包裝圖、未載營養表；主要數值依正式次要資料，未用次要來源覆蓋任何 TFDA 已列欄位。",
       "item": "149",
       "permit_no": "1129052769",
       "name_zh": "倍速定糖尿病專用配方卡布奇諾口味",
@@ -12385,7 +12449,7 @@
       "category": "特定疾病配方食品(營養調整補充配方食品)",
       "dosage_form": "液劑",
       "package_spec": "200毫升/塑膠瓶、800毫升(200毫升/塑膠瓶×4瓶)/紙盒",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 附件缺值後採正式次要來源",
       "disease_tags": [
         "糖尿病／血糖管理"
       ],
@@ -13030,27 +13094,39 @@
         "energy_kcal": 400,
         "protein_g": 20,
         "fat_g": 15.6,
+        "saturated_fat_g": 1.4,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 45,
+        "sugar_g": 6.4,
+        "lactose_g": 0,
+        "fiber_g": 0,
+        "sodium_mg": 120,
         "potassium_mg": 320,
-        "phosphorus_mg": 240,
-        "sodium_mg": 120
+        "phosphorus_mg": 240
       },
       "per_100": {
         "energy_kcal": 200,
         "protein_g": 10,
         "fat_g": 7.8,
+        "saturated_fat_g": 0.7,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 22.5,
+        "sugar_g": 3.2,
+        "lactose_g": 0,
+        "fiber_g": 0,
+        "sodium_mg": 60,
         "potassium_mg": 160,
-        "phosphorus_mg": 120,
-        "sodium_mg": 60
+        "phosphorus_mg": 120
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 12
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1129036838",
+        "page": 2
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "主要營養值採 TFDA 核准標示；滲透壓因該標示未列，沿用可核實次要資料並另行標註。",
       "item": "157",
       "permit_no": "1129036838",
       "name_zh": "倍速益均衡營養配方-原味",
@@ -13058,17 +13134,17 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "125毫升/塑膠瓶、500毫升(125毫升/塑膠瓶×4瓶)/紙盒、200毫升/塑膠瓶、800毫升(200毫升/塑膠瓶×4瓶)/紙盒",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "兒童營養補充需求者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 400 kcal、蛋白質 20 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 400 kcal；蛋白質 20 g",
       "energy_distribution": {
-        "protein_pct": null,
-        "fat_pct": null,
-        "carbohydrate_pct": null,
-        "method": "核心巨量營養素不足，未計算"
+        "protein_pct": 20,
+        "fat_pct": 35.1,
+        "carbohydrate_pct": 45,
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 6,
+      "numeric_value_count": 12,
       "applicable_population_raw": "合3歲以下幼兒及半正病人用；6歲以下兒童請一愩使用",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（全頁分區）",
@@ -13079,14 +13155,14 @@
       "osmolality": {
         "value": 720,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 標示未列；可核實次要資料",
+        "verification": "次要來源保留，未覆蓋 TFDA 已列欄位"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "兒童營養補充需求者"
       ],
-      "osmolality_status": "系列同配方參考（待實體包裝再核對）"
+      "osmolality_status": "TFDA 未列；正式次要來源補充"
     },
     {
       "serving": {
@@ -13176,34 +13252,36 @@
         "protein_g": 10.1,
         "fat_g": 9.2,
         "saturated_fat_g": 1.8,
+        "trans_fat_g": 0,
         "carbohydrate_g": 32.3,
         "sugar_g": 3.7,
         "fiber_g": 2,
+        "sodium_mg": 200,
         "potassium_mg": 278,
-        "phosphorus_mg": 150,
-        "sodium_mg": 203
+        "phosphorus_mg": 150
       },
       "per_100": {
-        "energy_kcal": 444,
-        "protein_g": 18.1,
-        "fat_g": 16.4,
-        "saturated_fat_g": 3.3,
-        "carbohydrate_g": 57.7,
-        "sugar_g": 6.6,
-        "fiber_g": 3.6,
-        "potassium_mg": 497,
-        "phosphorus_mg": 268,
-        "sodium_mg": 357
+        "energy_kcal": 444.643,
+        "protein_g": 18.036,
+        "fat_g": 16.429,
+        "saturated_fat_g": 3.214,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 57.679,
+        "sugar_g": 6.607,
+        "fiber_g": 3.571,
+        "sodium_mg": 357.143,
+        "potassium_mg": 496.429,
+        "phosphorus_mg": 267.857
       },
       "per_100_unit": "g",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 34
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1026004353",
+        "page": 15
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "TFDA 同一許可證含多種包裝份量；採每份 56 g 版本。",
       "item": "159",
       "permit_no": "1026004353",
       "name_zh": "寶灜康素優膳配方均衡營養食品",
@@ -13211,17 +13289,17 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "粉劑",
       "package_spec": "57公克/袋、1000公克/袋、2000公克/袋、3000公克/袋、1720公克/罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "一般營養補充需求者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 249 kcal、蛋白質 10.1 g、膳食纖維 2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 249 kcal；蛋白質 10.1 g",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 32.8,
         "carbohydrate_pct": 51.2,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 10,
+      "numeric_value_count": 11,
       "applicable_population_raw": "",
       "applicable_population_source": {
         "title": "TFDA 核准品名與配方類型",
@@ -13232,14 +13310,14 @@
       "osmolality": {
         "value": 300,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "一般營養補充需求者"
       ],
-      "osmolality_status": "已補入（滲透壓文字與 mOsm 單位核對）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -14055,36 +14133,38 @@
         "protein_g": 12.9,
         "fat_g": 13.4,
         "saturated_fat_g": 1.4,
+        "trans_fat_g": 0,
         "carbohydrate_g": 21.5,
         "sugar_g": 0,
         "lactose_g": 0,
         "fiber_g": 4,
+        "sodium_mg": 200,
         "potassium_mg": 260,
-        "phosphorus_mg": 160,
-        "sodium_mg": 200
+        "phosphorus_mg": 160
       },
       "per_100": {
         "energy_kcal": 100,
-        "protein_g": 5.2,
-        "fat_g": 5.4,
-        "saturated_fat_g": 0.6,
+        "protein_g": 5.16,
+        "fat_g": 5.36,
+        "saturated_fat_g": 0.56,
+        "trans_fat_g": 0,
         "carbohydrate_g": 8.6,
         "sugar_g": 0,
         "lactose_g": 0,
         "fiber_g": 1.6,
+        "sodium_mg": 80,
         "potassium_mg": 104,
-        "phosphorus_mg": 64,
-        "sodium_mg": 80
+        "phosphorus_mg": 64
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 16
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1120708363",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "170",
       "permit_no": "1120708363",
       "name_zh": "桂格完膳營養素糖尿病適用穩健配方",
@@ -14092,19 +14172,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "250毫升/馬口鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal、蛋白質 12.9 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal；蛋白質 12.9 g",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 46.7,
         "carbohydrate_pct": 33.3,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "糖尿病患者",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（版面分區）",
@@ -14115,14 +14195,14 @@
       "osmolality": {
         "value": 330,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "糖尿病或血糖代謝異常者"
       ],
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -14301,41 +14381,44 @@
         "unit": "mL"
       },
       "per_serving": {
+        "epa_g": 1.1,
         "energy_kcal": 320,
         "protein_g": 16.8,
         "fat_g": 9,
         "saturated_fat_g": 1.6,
+        "trans_fat_g": 0,
         "carbohydrate_g": 44.2,
         "sugar_g": 8,
         "lactose_g": 0,
         "fiber_g": 2.5,
-        "epa_g": 1.1,
+        "sodium_mg": 222,
         "potassium_mg": 370,
-        "phosphorus_mg": 200,
-        "sodium_mg": 222
+        "phosphorus_mg": 200
       },
       "per_100": {
-        "energy_kcal": 135,
-        "protein_g": 7.1,
-        "fat_g": 3.8,
-        "saturated_fat_g": 0.7,
-        "carbohydrate_g": 18.6,
-        "sugar_g": 3.4,
+        "epa_g": 0.464,
+        "energy_kcal": 135.021,
+        "protein_g": 7.089,
+        "fat_g": 3.797,
+        "saturated_fat_g": 0.675,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 18.65,
+        "sugar_g": 3.376,
         "lactose_g": 0,
-        "fiber_g": 1,
-        "potassium_mg": 156,
-        "phosphorus_mg": 84,
-        "sodium_mg": 94
+        "fiber_g": 1.055,
+        "sodium_mg": 93.671,
+        "potassium_mg": 156.118,
+        "phosphorus_mg": 84.388
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 3
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1120717829",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "173",
       "permit_no": "1120717829",
       "name_zh": "桂格完膳營養素癌症適用EPA配方",
@@ -14343,19 +14426,19 @@
       "category": "特定疾病配方食品(營養調整補充配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/馬口鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；營養不良或營養攝取不足者；食慾不振或進食量受限者；手術前後、傷口或肌肉營養支持需求者；需高熱量或濃縮營養補充者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 320 kcal、蛋白質 16.8 g、膳食纖維 2.5 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 320 kcal；蛋白質 16.8 g",
       "energy_distribution": {
         "protein_pct": 20.7,
         "fat_pct": 24.9,
         "carbohydrate_pct": 54.4,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 12,
+      "numeric_value_count": 13,
       "applicable_population_raw": "",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料核對（全文）",
@@ -14366,8 +14449,8 @@
       "osmolality": {
         "value": 600,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [
         {
@@ -14401,7 +14484,7 @@
           "method": "標籤營養表座標核對（每份／每 100 g 或 mL 比例驗證）"
         }
       },
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -14495,22 +14578,23 @@
         "protein_g": 13.6,
         "fat_g": 6.8,
         "saturated_fat_g": 0.8,
+        "trans_fat_g": 0,
         "carbohydrate_g": 36.1,
         "sugar_g": 3,
+        "lactose_g": 0.7,
         "fiber_g": 4.8,
         "sodium_mg": 100,
-        "lactose_g": 0.7,
-        "potassium_mg": 150,
+        "potassium_mg": 267,
         "phosphorus_mg": 110
       },
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 32
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1129023460",
+        "page": 2
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "175",
       "permit_no": "1129023460",
       "name_zh": "百仕可 復易佳6000 營養素(減糖)",
@@ -14518,17 +14602,17 @@
       "category": "特定疾病配方食品(營養均衡完整配方食品)",
       "dosage_form": "粉劑",
       "package_spec": "31公克/鋁箔袋、868公克/馬口鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "食慾不振或進食量受限者；病後調養者；體質虛弱或營養失衡者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 13.6 g、膳食纖維 4.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal；蛋白質 13.6 g",
       "energy_distribution": {
         "protein_pct": 20.9,
         "fat_pct": 23.5,
         "carbohydrate_pct": 55.5,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "老人或體質虛弱者；進食量受限之患者；病後調餐之患者",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（旋轉校正）",
@@ -14539,8 +14623,8 @@
       "osmolality": {
         "value": 432,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -14549,12 +14633,21 @@
         "體質虛弱或營養失衡者"
       ],
       "per_100": {
-        "potassium_mg": 242,
-        "phosphorus_mg": 177,
-        "sodium_mg": 161.2903
+        "energy_kcal": 403.226,
+        "protein_g": 21.935,
+        "fat_g": 10.968,
+        "saturated_fat_g": 1.29,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 58.226,
+        "sugar_g": 4.839,
+        "lactose_g": 1.129,
+        "fiber_g": 7.742,
+        "sodium_mg": 161.29,
+        "potassium_mg": 430.645,
+        "phosphorus_mg": 177.419
       },
       "per_100_unit": "g",
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -19425,8 +19518,8 @@
         "page": 6
       },
       "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "verification": "TFDA 附件缺營養表；正式次要來源人工核對",
+      "notes": "TFDA 核准附件僅含包裝底圖、未載營養表；主要數值依正式次要資料，未用次要來源覆蓋任何 TFDA 已列欄位。",
       "item": "235",
       "permit_no": "1026012775",
       "name_zh": "倍速癌症專用配方熱帶水果口味",
@@ -19434,7 +19527,7 @@
       "category": "特定疾病配方食品(營養調整補充配方食品)",
       "dosage_form": "液劑",
       "package_spec": "200毫升/塑膠瓶、200毫升*4塑膠瓶/紙盒",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 附件缺值後採正式次要來源",
       "disease_tags": [
         "癌症／腫瘤"
       ],
@@ -19493,8 +19586,8 @@
         "page": 6
       },
       "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "verification": "TFDA 附件缺營養表；正式次要來源人工核對",
+      "notes": "TFDA 核准附件僅含包裝底圖、未載營養表；主要數值依正式次要資料，未用次要來源覆蓋任何 TFDA 已列欄位。",
       "item": "236",
       "permit_no": "1046055495",
       "name_zh": "倍速癌症專用配方鳳梨椰子口味",
@@ -19502,7 +19595,7 @@
       "category": "特定疾病配方食品(營養調整補充配方食品)",
       "dosage_form": "液劑",
       "package_spec": "200毫升/塑膠瓶、200毫升*4塑膠瓶/紙盒",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 附件缺值後採正式次要來源",
       "disease_tags": [
         "癌症／腫瘤"
       ],
@@ -19561,8 +19654,8 @@
         "page": 6
       },
       "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "verification": "TFDA 附件缺營養表；正式次要來源人工核對",
+      "notes": "TFDA 核准附件僅含包裝底圖、未載營養表；主要數值依正式次要資料，未用次要來源覆蓋任何 TFDA 已列欄位。",
       "item": "237",
       "permit_no": "1046055556",
       "name_zh": "倍速癌症專用配方卡布奇諾口味",
@@ -19570,7 +19663,7 @@
       "category": "特定疾病配方食品(營養調整補充配方食品)",
       "dosage_form": "液劑",
       "package_spec": "200毫升/塑膠瓶、200毫升*4塑膠瓶/紙盒",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 附件缺值後採正式次要來源",
       "disease_tags": [
         "癌症／腫瘤"
       ],
@@ -21867,43 +21960,46 @@
     },
     {
       "serving": {
-        "amount": 237,
+        "amount": 185,
         "unit": "mL"
       },
       "per_serving": {
-        "energy_kcal": 372,
-        "protein_g": 21.6,
-        "fat_g": 10.4,
-        "saturated_fat_g": 2.8,
-        "carbohydrate_g": 49.5,
-        "sugar_g": 7.2,
-        "fiber_g": 3.1,
-        "sodium_mg": 190,
+        "energy_kcal": 290,
+        "protein_g": 16.9,
+        "fat_g": 8.1,
+        "saturated_fat_g": 2.2,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 38.6,
+        "sugar_g": 5.6,
         "lactose_g": 0,
-        "potassium_mg": 351,
-        "phosphorus_mg": 258
+        "fiber_g": 2.4,
+        "sodium_mg": 190,
+        "potassium_mg": 274,
+        "phosphorus_mg": 201
       },
       "per_100": {
-        "energy_kcal": 157,
-        "protein_g": 9.1,
-        "fat_g": 4.4,
-        "saturated_fat_g": 1.2,
-        "carbohydrate_g": 20.9,
-        "sugar_g": 3,
-        "fiber_g": 1.3,
-        "sodium_mg": 103,
-        "potassium_mg": 148,
-        "phosphorus_mg": 109
+        "energy_kcal": 156.757,
+        "protein_g": 9.135,
+        "fat_g": 4.378,
+        "saturated_fat_g": 1.189,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 20.865,
+        "sugar_g": 3.027,
+        "lactose_g": 0,
+        "fiber_g": 1.297,
+        "sodium_mg": 102.703,
+        "potassium_mg": 148.108,
+        "phosphorus_mg": 108.649
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 4
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1119022623",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "採 TFDA 核准標示每份 185 mL 版本。",
       "item": "264",
       "permit_no": "1119022623",
       "name_zh": "補體素倍力腫瘤適用即飲配方食品(燕麥風味)",
@@ -21911,19 +22007,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "185毫升/鐵罐、237毫升/鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；糖尿病或血糖代謝異常者；營養不良或營養攝取不足者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 372 kcal、蛋白質 21.6 g、膳食纖維 3.1 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 290 kcal；蛋白質 16.9 g",
       "energy_distribution": {
         "protein_pct": 22.9,
-        "fat_pct": 24.8,
+        "fat_pct": 24.7,
         "carbohydrate_pct": 52.4,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "因瘤癌症引發營養不良、體重下降、惡病質病人放射、化學治療之營養不良病人因腫瘤癌症引發血糖異常需低GI飲食者",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（全頁分區）",
@@ -21934,8 +22030,8 @@
       "osmolality": {
         "value": 680,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -21943,7 +22039,7 @@
         "糖尿病或血糖代謝異常者",
         "營養不良或營養攝取不足者"
       ],
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -22919,6 +23015,7 @@
         "protein_g": 10,
         "fat_g": 21.6,
         "saturated_fat_g": 3,
+        "trans_fat_g": 0,
         "carbohydrate_g": 49.7,
         "sugar_g": 1.2,
         "lactose_g": 0,
@@ -22928,27 +23025,28 @@
         "phosphorus_mg": 165
       },
       "per_100": {
-        "energy_kcal": 179,
-        "protein_g": 4.2,
-        "fat_g": 9.1,
-        "saturated_fat_g": 1.3,
-        "carbohydrate_g": 21,
-        "sugar_g": 0.5,
+        "energy_kcal": 179.325,
+        "protein_g": 4.219,
+        "fat_g": 9.114,
+        "saturated_fat_g": 1.266,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 20.97,
+        "sugar_g": 0.506,
         "lactose_g": 0,
-        "fiber_g": 1.7,
-        "sodium_mg": 76,
-        "potassium_mg": 95,
-        "phosphorus_mg": 70
+        "fiber_g": 1.688,
+        "sodium_mg": 75.949,
+        "potassium_mg": 94.937,
+        "phosphorus_mg": 69.62
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 10
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1110700566",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "277",
       "permit_no": "1110700566",
       "name_zh": "桂格完膳營養素低蛋白配方",
@@ -22956,19 +23054,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/馬口鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "慢性腎臟病未透析者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低蛋白特色；每份 425 kcal、蛋白質 10 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低蛋白特色；每份 425 kcal；蛋白質 10 g",
       "energy_distribution": {
         "protein_pct": 9.2,
         "fat_pct": 44.9,
         "carbohydrate_pct": 45.9,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "非供服注射用；亦不適合一般；6毫；2.5毫；38微",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（版面分區）",
@@ -22979,8 +23077,8 @@
       "osmolality": {
         "value": 450,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -22994,7 +23092,7 @@
           "method": "標籤營養表座標核對（每份／每 100 g 或 mL 比例驗證）"
         }
       },
-      "osmolality_status": "已補入（滲透壓文字與 mOsm 單位核對）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -23743,35 +23841,39 @@
         "energy_kcal": 280,
         "protein_g": 14.6,
         "fat_g": 5.6,
+        "saturated_fat_g": 1.5,
+        "trans_fat_g": 0,
         "carbohydrate_g": 44.9,
         "sugar_g": 14,
         "lactose_g": 0,
         "fiber_g": 4.6,
-        "potassium_mg": 1072,
-        "phosphorus_mg": 1043,
-        "sodium_mg": 253
+        "sodium_mg": 253,
+        "potassium_mg": 385,
+        "phosphorus_mg": 176
       },
       "per_100": {
-        "energy_kcal": 127,
-        "protein_g": 6.6,
-        "fat_g": 2.6,
-        "carbohydrate_g": 20.4,
-        "sugar_g": 6.5,
+        "energy_kcal": 127.273,
+        "protein_g": 6.636,
+        "fat_g": 2.545,
+        "saturated_fat_g": 0.682,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 20.409,
+        "sugar_g": 6.364,
         "lactose_g": 0,
-        "fiber_g": 2.1,
-        "potassium_mg": 487,
-        "phosphorus_mg": 474,
-        "sodium_mg": 115
+        "fiber_g": 2.091,
+        "sodium_mg": 115,
+        "potassium_mg": 175,
+        "phosphorus_mg": 80
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 5
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1106030754",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "287",
       "permit_no": "1106030754",
       "name_zh": "倍力素癌症專用液體營養品(莓果口味)",
@@ -23779,19 +23881,19 @@
       "category": "特定疾病配方食品(營養調整補充配方食品)",
       "dosage_form": "液劑",
       "package_spec": "220毫升/塑膠瓶",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 280 kcal、蛋白質 14.6 g、膳食纖維 4.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 280 kcal；蛋白質 14.6 g",
       "energy_distribution": {
         "protein_pct": 20.2,
         "fat_pct": 17.5,
         "carbohydrate_pct": 62.3,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 10,
+      "numeric_value_count": 12,
       "applicable_population_raw": "【簡介】癌症睡瘤病人在治療前後，因治療及睡；代谢常導致體重下降或恶病質的癌症病；放射治療、化學治療的病人；癌症專用營品",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（旋轉校正）",
@@ -23802,14 +23904,14 @@
       "osmolality": {
         "value": 753,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
         "癌症治療期間或腫瘤相關營養不良者"
       ],
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -26631,35 +26733,38 @@
         "protein_g": 12,
         "fat_g": 9,
         "saturated_fat_g": 1.7,
+        "trans_fat_g": 0,
         "carbohydrate_g": 29,
         "sugar_g": 0,
-        "fiber_g": 5,
         "lactose_g": 0,
-        "phosphorus_mg": 342,
-        "potassium_mg": 240,
-        "sodium_mg": 194
+        "fiber_g": 5,
+        "sodium_mg": 194,
+        "potassium_mg": 237,
+        "phosphorus_mg": 160
       },
       "per_100": {
-        "energy_kcal": 100,
-        "protein_g": 5,
-        "fat_g": 4,
-        "saturated_fat_g": 0.7,
-        "carbohydrate_g": 12,
+        "energy_kcal": 99.156,
+        "protein_g": 5.063,
+        "fat_g": 3.797,
+        "saturated_fat_g": 0.717,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 12.236,
         "sugar_g": 0,
-        "fiber_g": 2,
-        "phosphorus_mg": 135,
+        "lactose_g": 0,
+        "fiber_g": 2.11,
+        "sodium_mg": 81.857,
         "potassium_mg": 100,
-        "sodium_mg": 82
+        "phosphorus_mg": 67.511
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 17
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1056051400",
+        "page": 1
       },
-      "coverage": "同配方系列定量參考",
-      "verification": "同配方系列參考（非目標品項逐欄標示）",
-      "notes": "目標許可證之標示未能可靠確認；暫以同配方／同系列許可證 1046022585 的定量資料作參考，使用前應再核對實品標示。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "TFDA 同一許可證另有每份 253 mL 版本；網站採每份 237 mL 版本。",
       "item": "322",
       "permit_no": "1056051400",
       "name_zh": "補體素鉻100(糖尿病適用)營養完整即飲配方食品(清甜)",
@@ -26667,19 +26772,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/鐵罐、253毫升/鐵罐",
-      "record_origin": "同配方系列參考",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal、蛋白質 12 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal；蛋白質 12 g",
       "energy_distribution": {
         "protein_pct": 19.6,
         "fat_pct": 33.1,
         "carbohydrate_pct": 47.3,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "謍養不良之第二型糖尿病者Fibersol",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（全頁分區）",
@@ -26690,8 +26795,8 @@
       "osmolality": {
         "value": 336,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -26705,7 +26810,7 @@
           "method": "標籤營養表座標核對（每份／每 100 g 或 mL 比例驗證）"
         }
       },
-      "osmolality_status": "原資料保留（既有 TFDA 標籤讀值）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -28687,6 +28792,7 @@
         "protein_g": 21.4,
         "fat_g": 23.8,
         "saturated_fat_g": 5,
+        "trans_fat_g": 0,
         "carbohydrate_g": 45.8,
         "sugar_g": 6.3,
         "lactose_g": 0,
@@ -28696,27 +28802,28 @@
         "phosphorus_mg": 165
       },
       "per_100": {
-        "energy_kcal": 200,
-        "protein_g": 9,
-        "fat_g": 10,
-        "saturated_fat_g": 2.1,
-        "carbohydrate_g": 19.3,
-        "sugar_g": 2.7,
+        "energy_kcal": 200.422,
+        "protein_g": 9.03,
+        "fat_g": 10.042,
+        "saturated_fat_g": 2.11,
+        "trans_fat_g": 0,
+        "carbohydrate_g": 19.325,
+        "sugar_g": 2.658,
         "lactose_g": 0,
-        "fiber_g": 1.7,
-        "sodium_mg": 84,
-        "potassium_mg": 84,
-        "phosphorus_mg": 70
+        "fiber_g": 1.688,
+        "sodium_mg": 84.388,
+        "potassium_mg": 84.388,
+        "phosphorus_mg": 69.62
       },
       "per_100_unit": "mL",
       "source": {
-        "title": "中山附醫癌症資源中心「營養品介紹」115.02 更新",
-        "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-        "page": 9
+        "title": "TFDA 核准產品標示",
+        "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1106001055",
+        "page": 1
       },
-      "coverage": "完整或主要核心營養素",
-      "verification": "醫院營養品資料人工核對",
-      "notes": "引用醫院整理之每份營養數值；未列欄位保留空白。",
+      "coverage": "TFDA 核准標示之主要營養數值",
+      "verification": "TFDA 核准標示人工逐欄核對",
+      "notes": "依 TFDA 核准標示逐欄核對每份數值；未列示欄位保留空白。",
       "item": "347",
       "permit_no": "1106001055",
       "name_zh": "桂格完膳營養素洗腎病患適用配方",
@@ -28724,19 +28831,19 @@
       "category": "特定疾病配方食品(營養調整完整配方食品)",
       "dosage_form": "液劑",
       "package_spec": "237毫升/馬口鐵罐",
-      "record_origin": "既有可信資料",
+      "record_origin": "TFDA 核准標示",
       "disease_tags": [
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 475 kcal、蛋白質 21.4 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 475 kcal；蛋白質 21.4 g",
       "energy_distribution": {
         "protein_pct": 17.7,
         "fat_pct": 44.3,
         "carbohydrate_pct": 37.9,
-        "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
+        "method": "依核准標示每份蛋白質、脂肪與碳水化合物，以 4-9-4 換算"
       },
-      "numeric_value_count": 11,
+      "numeric_value_count": 12,
       "applicable_population_raw": "非供静派注射用；亦不適合一般；50毫；21毫",
       "applicable_population_source": {
         "title": "TFDA 核准標籤資料（版面分區）",
@@ -28747,8 +28854,8 @@
       "osmolality": {
         "value": 760,
         "unit": "mOsm/kg H₂O",
-        "source": "產品標籤／可核實的公開產品資料",
-        "verification": "已逐項核對"
+        "source": "TFDA 核准產品標示",
+        "verification": "TFDA 核准標示人工核對"
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
@@ -28762,7 +28869,7 @@
           "method": "標籤營養表座標核對（每份／每 100 g 或 mL 比例驗證）"
         }
       },
-      "osmolality_status": "已補入（滲透壓文字與 mOsm 單位核對）"
+      "osmolality_status": "已核對（TFDA 核准標示）"
     },
     {
       "serving": {
@@ -30410,5 +30517,13 @@
     "sodium_numeric_records": 366,
     "osmolality_numeric_records": 364,
     "osmolality_non_numeric_documented_records": 4
+  },
+  "tfda_priority_audit": {
+    "checked_at": "2026-07-16",
+    "corrected_records": 31,
+    "rule": "TFDA 核准標示優先；缺值才採正式次要來源",
+    "presentation_records_reviewed": 29,
+    "tfda_primary_after_review": 25,
+    "tfda_attachment_without_nutrition_table": 4
   }
 }
