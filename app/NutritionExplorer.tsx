@@ -415,7 +415,7 @@ export default function NutritionExplorer() {
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow">TFDA 特定疾病配方食品資料庫</p>
-          <h1>用清楚的數據，<br />找到要比較的營養配方</h1>
+          <h1>依照需求，<br />找到合適的營養配方</h1>
           <p className="hero-lead">依單一疾病或照護需求分類瀏覽，查看主要營養數值、適用對象與三大營養素熱量分布。</p>
           <div className="hero-search">
             <span aria-hidden="true">⌕</span>
