@@ -282,9 +282,11 @@ function EnergyBar({ distribution, perServing, compact = false }: { distribution
   if (!available) {
     return <div className={`energy-empty ${compact ? "compact" : ""}`}>核心營養素不足，未計算</div>;
   }
-  const proteinKcal = typeof perServing.protein_g === "number" ? perServing.protein_g * 4 : null;
-  const fatKcal = typeof perServing.fat_g === "number" ? perServing.fat_g * 9 : null;
-  const carbohydrateKcal = typeof perServing.carbohydrate_g === "number" ? perServing.carbohydrate_g * 4 : null;
+  const totalKcal = typeof perServing.energy_kcal === "number" ? perServing.energy_kcal : null;
+  const caloriesFromLabelPercentage = (percentage: number) => totalKcal == null ? null : totalKcal * percentage / 100;
+  const proteinKcal = caloriesFromLabelPercentage(distribution.protein_pct!);
+  const fatKcal = caloriesFromLabelPercentage(distribution.fat_pct!);
+  const carbohydrateKcal = caloriesFromLabelPercentage(distribution.carbohydrate_pct!);
   const kcalText = (value: number | null) => value == null
     ? "—"
     : value.toLocaleString("zh-TW", { maximumFractionDigits: 1 });
@@ -504,7 +506,7 @@ export default function NutritionExplorer() {
         <div><p className="eyebrow">資料與判讀原則</p><h2>每個數字都保留來源與限制</h2><p>網站整理 TFDA 特定疾病配方食品公開資料。適用對象優先依核准標籤整理；標籤未列示或資料待確認時，會明確標示核對狀態。</p></div>
         <div className="method-cards">
           <article><span>01</span><h3>367 項均有定量紀錄</h3><p>缺少的營養素保留空白，不以零代替，也不從成分名稱自行推估含量。</p></article>
-          <article><span>02</span><h3>熱量分布可追溯</h3><p>依每份蛋白質、脂肪、碳水化合物用 4-9-4 換算，並在產品頁標示計算方法。</p></article>
+          <article><span>02</span><h3>熱量分布可追溯</h3><p>三大營養素百分比依產品標籤列示，對應熱量以每份總熱量換算。</p></article>
         </div>
       </section>
 
@@ -534,7 +536,7 @@ export default function NutritionExplorer() {
             <div className="detail-layout">
               <div className="detail-main">
                 <section className="detail-summary"><div><span>適用對象</span><p><PopulationTagList record={detailProduct.nutrition} /></p>{detailProduct.nutrition.applicable_population_verification && <small className="population-verification">{detailProduct.nutrition.applicable_population_verification}</small>}</div><div><span>產品特色</span><p>{detailProduct.nutrition.features}</p></div></section>
-                <section><div className="section-title"><h3>三大營養素熱量分布</h3><span>依每份標示數值，以 4-9-4 換算</span></div><EnergyBar distribution={detailProduct.nutrition.energy_distribution} perServing={detailProduct.nutrition.per_serving} /><p className="source-note">{detailProduct.nutrition.energy_distribution.method}</p></section>
+                <section><div className="section-title"><h3>三大營養素熱量分布</h3><span>百分比依標籤；熱量依每份總熱量換算</span></div><EnergyBar distribution={detailProduct.nutrition.energy_distribution} perServing={detailProduct.nutrition.per_serving} /><p className="source-note">{detailProduct.nutrition.energy_distribution.method}</p></section>
                 <section><div className="section-title"><h3>主要營養數值</h3><span>空白不等於零</span></div><div className="nutrient-table-wrap"><table className="nutrient-table"><thead><tr><th>營養素</th><th>每份（{detailProduct.nutrition.serving.amount || "—"} {detailProduct.nutrition.serving.amount ? detailProduct.nutrition.serving.unit : ""}）</th><th>每 100 {detailProduct.nutrition.per_100_unit || "單位"}</th></tr></thead><tbody><tr><th>滲透壓</th><td colSpan={2} className={detailProduct.nutrition.osmolality ? "" : "missing-value"}>{osmolalityValue(detailProduct.nutrition)}</td></tr>{nutrientRows.map((row) => <tr key={row.key}><th>{row.label}</th><td className={typeof detailProduct.nutrition.per_serving[row.key] === "number" ? "" : "missing-value"}>{nutrientValue(detailProduct.nutrition.per_serving, row.key, row.unit)}</td><td className={typeof detailProduct.nutrition.per_100?.[row.key] === "number" ? "" : "missing-value"}>{nutrientValue(detailProduct.nutrition.per_100, row.key, row.unit)}</td></tr>)}<tr><th>其他營養素</th><td colSpan={2}><OtherNutrients record={detailProduct.nutrition} /></td></tr></tbody></table></div><p className="source-note">主要營養數值來源：{detailProduct.nutrition.source.title}。TFDA 核准標示為第一順位；只有 TFDA 未列的欄位才採正式補充來源。滲透壓為固定值，不隨「每份／每 100 g 或 mL」換算。</p></section>
                 <section><div className="section-title"><h3>完整成分（繁體中文）</h3><span>{detailProduct.translation_status.includes("machine") ? "由 TFDA 官方原文翻譯整理" : "TFDA 公開內容"}</span></div><p className="ingredient-copy">{detailProduct.ingredientText}</p><p className="source-note">完整成分來源：TFDA 特定疾病配方食品產品詳細頁的「成分」欄；若官方原文不是繁體中文，網站提供繁中整理並保留原文。</p>{detailProduct.ingredients_official && detailProduct.ingredients_official !== detailProduct.ingredientText ? <details><summary>查看官方成分原文</summary><p className="ingredient-copy official">{detailProduct.ingredients_official}</p></details> : null}</section>
               </div>

@@ -88,13 +88,15 @@ test("ships nutrient values for all 367 products", async () => {
       Number.isFinite(item.energy_distribution?.fat_pct) &&
       Number.isFinite(item.energy_distribution?.carbohydrate_pct),
   );
-  assert.equal(withDistribution.length, 320);
+  assert.equal(withDistribution.length, nutrientData.records.length);
+  assert.equal(withDistribution.length, 367);
   assert.ok(
     withDistribution.every(
       (item) =>
         Number.isFinite(item.energy_distribution.protein_pct) &&
         Number.isFinite(item.energy_distribution.fat_pct) &&
-        Number.isFinite(item.energy_distribution.carbohydrate_pct),
+        Number.isFinite(item.energy_distribution.carbohydrate_pct) &&
+        Number.isFinite(item.per_serving?.energy_kcal),
     ),
   );
 });
@@ -119,9 +121,9 @@ test("uses the requested main nutrient fields and isolates label-emphasized nutr
     assert.doesNotMatch(rows, new RegExp(`key: "${key}"`));
   }
   assert.doesNotMatch(source, /來源與品管/);
-  assert.match(source, /protein_g \* 4/);
-  assert.match(source, /fat_g \* 9/);
-  assert.match(source, /carbohydrate_g \* 4/);
+  assert.match(source, /totalKcal \* percentage \/ 100/);
+  assert.match(source, /百分比依標籤；熱量依每份總熱量換算/);
+  assert.doesNotMatch(source, /4-9-4/);
   assert.match(source, /<th>滲透壓<\/th>/);
   assert.match(source, /<th>其他營養素<\/th>/);
   assert.doesNotMatch(source, /OCR|無法辨識/i);
