@@ -46,14 +46,15 @@ test("ships nutrient values for all 367 products", async () => {
   assert.equal(new Set(nutrientData.records.map((item) => item.permit_no)).size, 367);
   assert.ok(nutrientData.records.every((item) => permits.has(item.permit_no)));
   assert.ok(nutrientData.records.every((item) => item.per_serving));
-  assert.equal(nutrientData.records.filter((item) => item.per_100).length, 365);
+  assert.equal(nutrientData.records.filter((item) => item.per_100).length, 366);
   assert.ok(nutrientData.records.every((item) => item.features && item.applicable_population));
   assert.ok(nutrientData.records.every((item) => item.applicable_population_tags?.length > 0));
   assert.ok(nutrientData.records.every((item) => item.applicable_population_source?.title));
   assert.ok(nutrientData.records.every((item) => item.applicable_population_verification));
   assert.ok(nutrientData.records.every((item) => Object.hasOwn(item, "osmolality")));
+  assert.ok(nutrientData.records.every((item) => item.osmolality_status));
   assert.ok(nutrientData.records.every((item) => Array.isArray(item.highlighted_nutrients)));
-  assert.equal(nutrientData.records.filter((item) => item.osmolality).length, 227);
+  assert.equal(nutrientData.records.filter((item) => item.osmolality).length, 364);
   assert.equal(nutrientData.records.filter((item) => item.highlighted_nutrients.length).length, 30);
   assert.ok(nutrientData.records.every((item) => Number.isFinite(item.numeric_value_count)));
   assert.ok(nutrientData.records.every((item) => item.source && item.coverage && item.verification));
@@ -66,7 +67,7 @@ test("ships nutrient values for all 367 products", async () => {
       ).length,
     ]),
   );
-  assert.ok(electrolyteCoverage.sodium_mg >= 213);
+  assert.equal(electrolyteCoverage.sodium_mg, 366);
   assert.equal(electrolyteCoverage.potassium_mg, 364);
   assert.equal(electrolyteCoverage.phosphorus_mg, 364);
   assert.doesNotMatch(nutrientSource, /OCR|無法辨識/i);
@@ -117,6 +118,10 @@ test("uses the requested main nutrient fields and isolates label-emphasized nutr
   for (const key of ["saturated_fat_g", "trans_fat_g", "sugar_g", "calcium_mg", "magnesium_mg"]) {
     assert.doesNotMatch(rows, new RegExp(`key: "${key}"`));
   }
+  assert.doesNotMatch(source, /來源與品管/);
+  assert.match(source, /protein_g \* 4/);
+  assert.match(source, /fat_g \* 9/);
+  assert.match(source, /carbohydrate_g \* 4/);
   assert.match(source, /<th>滲透壓<\/th>/);
   assert.match(source, /<th>其他營養素<\/th>/);
   assert.doesNotMatch(source, /OCR|無法辨識/i);
@@ -131,4 +136,6 @@ test("ships the complete TFDA product catalogue with traceable links", async () 
   assert.ok(products.every((item) => item.name_zh && item.permit_no && item.detail_url));
   assert.ok(products.every((item) => item.detail_url.startsWith("https://consumer.fda.gov.tw/")));
   assert.ok(products.every((item) => item.ingredients_zh_tw !== undefined));
+  assert.equal(products.filter((item) => item.ingredients_zh_tw).length, 358);
+  assert.equal(products.filter((item) => !item.ingredients_zh_tw).length, 9);
 });
