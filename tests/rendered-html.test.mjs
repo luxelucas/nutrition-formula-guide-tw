@@ -25,6 +25,7 @@ test("server-renders the complete nutrition product explorer", async () => {
   assert.match(html, /367/);
   assert.match(html, /og\.png/);
   assert.doesNotMatch(html, /Your site is taking shape|codex-preview/);
+  assert.doesNotMatch(html, /OCR|無法辨識/i);
 });
 
 test("ships nutrient values for all 367 products", async () => {
@@ -45,7 +46,7 @@ test("ships nutrient values for all 367 products", async () => {
   assert.equal(new Set(nutrientData.records.map((item) => item.permit_no)).size, 367);
   assert.ok(nutrientData.records.every((item) => permits.has(item.permit_no)));
   assert.ok(nutrientData.records.every((item) => item.per_serving));
-  assert.equal(nutrientData.records.filter((item) => item.per_100).length, 350);
+  assert.equal(nutrientData.records.filter((item) => item.per_100).length, 365);
   assert.ok(nutrientData.records.every((item) => item.features && item.applicable_population));
   assert.ok(nutrientData.records.every((item) => item.applicable_population_tags?.length > 0));
   assert.ok(nutrientData.records.every((item) => item.applicable_population_source?.title));
@@ -66,8 +67,9 @@ test("ships nutrient values for all 367 products", async () => {
     ]),
   );
   assert.ok(electrolyteCoverage.sodium_mg >= 213);
-  assert.ok(electrolyteCoverage.potassium_mg >= 139);
-  assert.ok(electrolyteCoverage.phosphorus_mg >= 192);
+  assert.equal(electrolyteCoverage.potassium_mg, 364);
+  assert.equal(electrolyteCoverage.phosphorus_mg, 364);
+  assert.doesNotMatch(nutrientSource, /OCR|無法辨識/i);
 
   const verifiedQuaker = nutrientData.records.find((item) => item.permit_no === "1140731702");
   assert.deepEqual(
@@ -117,6 +119,7 @@ test("uses the requested main nutrient fields and isolates label-emphasized nutr
   }
   assert.match(source, /<th>滲透壓<\/th>/);
   assert.match(source, /<th>其他營養素<\/th>/);
+  assert.doesNotMatch(source, /OCR|無法辨識/i);
 });
 
 test("ships the complete TFDA product catalogue with traceable links", async () => {

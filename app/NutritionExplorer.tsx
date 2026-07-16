@@ -457,7 +457,7 @@ export default function NutritionExplorer() {
       <section className="results-section">
         <div className="results-heading">
           <div><p className="eyebrow">篩選結果</p><h2><strong>{filteredProducts.length}</strong> 項產品</h2></div>
-          <p>{disease === "all" ? "目前顯示全部分類" : `目前分類：${diseaseLabel(disease)}`}<br /><span>適用對象優先依 TFDA 核准標籤整理；無法辨識者另行註記</span></p>
+          <p>{disease === "all" ? "目前顯示全部分類" : `目前分類：${diseaseLabel(disease)}`}<br /><span>適用對象優先依 TFDA 核准標籤整理；標籤未列示或資料待確認者另行註記</span></p>
         </div>
 
         {filteredProducts.length ? (
@@ -492,11 +492,11 @@ export default function NutritionExplorer() {
       </section>
 
       <section className="method-section" id="method">
-        <div><p className="eyebrow">資料與判讀原則</p><h2>每個數字都保留來源與限制</h2><p>網站整理 TFDA 特定疾病配方食品公開資料。適用對象優先依核准標籤整理；標籤檔案或欄位無法辨識時，會明確標示核對狀態。</p></div>
+        <div><p className="eyebrow">資料與判讀原則</p><h2>每個數字都保留來源與限制</h2><p>網站整理 TFDA 特定疾病配方食品公開資料。適用對象優先依核准標籤整理；標籤未列示或資料待確認時，會明確標示核對狀態。</p></div>
         <div className="method-cards">
           <article><span>01</span><h3>367 項均有定量紀錄</h3><p>缺少的營養素保留空白，不以零代替，也不從成分名稱自行推估含量。</p></article>
           <article><span>02</span><h3>熱量分布可追溯</h3><p>依每份蛋白質、脂肪、碳水化合物用 4-9-4 換算，並在產品頁標示計算方法。</p></article>
-          <article><span>03</span><h3>來源與品管分開呈現</h3><p>人工核對、官方標示 OCR 與同系列參考資料都有清楚註記，方便回到原始標示確認。</p></article>
+          <article><span>03</span><h3>來源與品管分開呈現</h3><p>人工核對、官方核准標示與同系列參考資料都有清楚註記，方便回到原始標示確認。</p></article>
         </div>
       </section>
 
