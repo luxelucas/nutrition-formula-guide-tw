@@ -2269,7 +2269,7 @@
       "package_spec": "250毫升/馬口鐵罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "需管灌或腸道營養者",
       "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 9.4 g、膳食纖維 4 g",
       "energy_distribution": {
         "protein_pct": 14.6,
@@ -2278,11 +2278,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 12,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "125毫克；為唯一營養來源時·視病人的狀；况及耐受情形调整灌食速度、灌；200毫克；3微克；食用完。·可做為管灌飮食·當；生素B镁助；钙磷鉄锌鐵碘硒氯钾",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1096013692_p001_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 325,
@@ -2292,7 +2292,7 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "需管灌或腸道營養者"
       ],
       "electrolyte_sources": {
         "potassium_mg": {
@@ -2952,7 +2952,7 @@
       "package_spec": "28公克/鋁箔袋、33公克/鋁箔袋、56公克/鋁箔袋、66公克/鋁箔袋、1792公克/鋁箔袋、2240公克/鋁箔袋、2800公克/鋁箔袋、2968公克/鋁箔袋、784公克/鐵罐、840公克/鐵罐、1792公克/鐵罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "需管灌或腸道營養者",
       "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 253 kcal、蛋白質 10.1 g",
       "energy_distribution": {
         "protein_pct": 15.7,
@@ -2961,11 +2961,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 11,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "1.39毫克；管灌獲得均衡營養）；152微克；100微克",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1096011971_p011_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 300,
@@ -2975,7 +2975,7 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "需管灌或腸道營養者"
       ],
       "osmolality_status": "已核對（TFDA 標籤人工／跨 標示資料核對）"
     },
@@ -4730,7 +4730,7 @@
       "package_spec": "237毫升/馬口鐵罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "體質虛弱或營養失衡者",
       "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 262 kcal、膳食纖維 0.125 g",
       "energy_distribution": {
         "protein_pct": null,
@@ -4739,11 +4739,11 @@
         "method": "核心巨量營養素不足，未計算"
       },
       "numeric_value_count": 10,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "简介；※體質虚弱者※需要客；养素，符合衛福部每日饮食建之三大營養素比例（熱量%），增强體力：支持；用，本產品有多種營養",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1149008231_p002_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 360,
@@ -4753,7 +4753,7 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "體質虛弱或營養失衡者"
       ],
       "electrolyte_sources": {
         "potassium_mg": {
@@ -9529,7 +9529,7 @@
       "package_spec": "237毫升/馬口鐵罐、237毫升/塑膠罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "依醫療專業人員評估需使用特定配方者",
+      "applicable_population": "需管灌或腸道營養者",
       "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 230 kcal、蛋白質 12 g",
       "energy_distribution": {
         "protein_pct": 20.9,
@@ -9538,11 +9538,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 11,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "0.76微克；之口飮或管灌食品，；5000毫克；2100毫克",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1086002740_p002_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 370,
@@ -9552,7 +9552,7 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "依醫療專業人員評估需使用特定配方者"
+        "需管灌或腸道營養者"
       ],
       "electrolyte_sources": {
         "sodium_mg": {
@@ -13053,7 +13053,7 @@
       "package_spec": "250毫升/馬口鐵罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "需管灌或腸道營養者",
       "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10 g",
       "energy_distribution": {
         "protein_pct": 15.5,
@@ -13062,11 +13062,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 10,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "80毫克；適合一般人食用；經医師或；90毫克36毫克；營養師指示使用，食用過量無；用完事；。?可做為管灌饮食：；4.8毫克1.9毫克；蔡素；蔡素；當為唯一養來源時，視病人；維生素A&β-胡；NE",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1120717828_p001_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 475,
@@ -13076,7 +13076,7 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "需管灌或腸道營養者"
       ],
       "electrolyte_sources": {
         "sodium_mg": {
@@ -15685,7 +15685,7 @@
       "package_spec": "22公克/鋁箔袋、33公克/鋁箔袋、45公克/鋁箔袋、56公克/鋁箔袋、67公克/鋁箔袋、78公克/鋁箔袋、1公斤/鋁箔袋、2公斤/鋁箔袋、3公斤/鋁箔袋、5公斤/鋁箔袋、840公克/馬口鐵罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "體質虛弱或營養失衡者；病後調養者",
       "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 252 kcal、蛋白質 8.8 g、膳食纖維 0.9 g",
       "energy_distribution": {
         "protein_pct": 13.9,
@@ -15694,11 +15694,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 11,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "每一份量22公克；病後或體質虚弱之調養；本包装含1份；長期營養攝取不足者",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1129026362_p007_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 300,
@@ -15708,7 +15708,8 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "體質虛弱或營養失衡者",
+        "病後調養者"
       ],
       "osmolality_status": "已補入（滲透壓文字與 mOsm 單位核對）"
     },
@@ -17320,7 +17321,7 @@
       "package_spec": "23公克/鋁箔袋、34公克/鋁箔袋、46公克/鋁箔袋、57公克/鋁箔袋、68公克/鋁箔袋、80公克/鋁箔袋、1公斤/鋁箔袋、2公斤/鋁箔袋、3公斤/鋁箔袋、5公斤/鋁箔袋、855公克/馬口鐵罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "體質虛弱或營養失衡者；病後調養者",
       "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 101 kcal、蛋白質 3.5 g",
       "energy_distribution": {
         "protein_pct": 13.9,
@@ -17329,11 +17330,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 10,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "每一份量23公克；病後或體質虚弱之調養；本包装含1份；長期營養取不足者",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1110613358_p001_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 290,
@@ -17343,7 +17344,8 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "體質虛弱或營養失衡者",
+        "病後調養者"
       ],
       "osmolality_status": "已補入（滲透壓文字與 mOsm 單位核對）"
     },
@@ -24266,7 +24268,7 @@
       "package_spec": "24公克/鋁箔袋、36公克/鋁箔袋、48公克/鋁箔袋、60公克/鋁箔袋、72公克/鋁箔袋、84公克/鋁箔袋、1公斤/鋁箔袋、2公斤/鋁箔袋、3公斤/鋁箔袋、5公斤/鋁箔袋、900公克/馬口鐵罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "體質虛弱或營養失衡者；食慾不振者；病後調養者",
       "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色；每份 100 kcal、蛋白質 4.2 g、膳食纖維 1.9 g",
       "energy_distribution": {
         "protein_pct": 16.1,
@@ -24275,11 +24277,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 11,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "本包装含1份；病後或體質虚弱之調養；長期營養攝取不足者；每100公克；每份；食欲差食者；熱量；100大卡",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1110601234_p001_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 300,
@@ -24289,7 +24291,9 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "體質虛弱或營養失衡者",
+        "食慾不振者",
+        "病後調養者"
       ],
       "electrolyte_sources": {
         "sodium_mg": {
@@ -25542,7 +25546,7 @@
       "package_spec": "23公克/鋁箔袋、35公克/鋁箔袋、47公克/鋁箔袋、58公克/鋁箔袋、70公克/鋁箔袋、81公克/鋁箔袋、1公斤/鋁箔袋、2公斤/鋁箔袋、3公斤/鋁箔袋、5公斤/鋁箔袋、870公克/馬口鐵罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "體質虛弱或營養失衡者；食慾不振者；病後調養者",
       "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 303 kcal、蛋白質 12.6 g、膳食纖維 4.6 g",
       "energy_distribution": {
         "protein_pct": 16.6,
@@ -25551,11 +25555,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 11,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "每一份量23公克；後或體質虚弱之調養；本包装含1份；長期營養攝取不足者；每一份量58公克；或體質虚弱之调養；本包装含1份；期營養攝取不足者；本包装含1份；後或體質虚弱之调養；每份；長期營養攝取不足者；本包装含1份；後或體質虚弱之調養；每份；每100公克；長期營養攝取不足者；食欲差、食者；433大卡；熱量；每100公克；食欲差、食者；熱量；251大卡；本包装含1份；写之調養；每份；每100公克；34.8微克；月，視患者狀；锌；6.5毫克；60微克；月，視患者狀；锌；3.77毫克；34.8微克；，視患者狀；锌；6.5毫克",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1106612516_p005_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 300,
@@ -25565,7 +25569,9 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "體質虛弱或營養失衡者",
+        "食慾不振者",
+        "病後調養者"
       ],
       "osmolality_status": "已補入（滲透壓文字與 mOsm 單位核對）"
     },
@@ -27822,7 +27828,7 @@
       "package_spec": "23公克/鋁箔袋、35公克/鋁箔袋、47公克/鋁箔袋、58公克/鋁箔袋、70公克/鋁箔袋、81公克/鋁箔袋、1公斤/鋁箔袋、2公斤/鋁箔袋、3公斤/鋁箔袋、5公斤/鋁箔袋、870公克/馬口鐵罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "體質虛弱或營養失衡者；病後調養者",
       "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 251 kcal、蛋白質 10.4 g、膳食纖維 3.8 g",
       "energy_distribution": {
         "protein_pct": 16,
@@ -27831,11 +27837,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 12,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "每一份量47公克；後或體質虚弱之调養；本包装含1份；長期營養攝取不足者；本包装含1份；後或體質虚弱之调養；每份；每100公克；本包装含1份；之調養；仅不足者；每100公克",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1106604270_p008_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 300,
@@ -27845,7 +27851,8 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "體質虛弱或營養失衡者",
+        "病後調養者"
       ],
       "electrolyte_sources": {
         "potassium_mg": {
@@ -29274,7 +29281,7 @@
       "package_spec": "240毫升/鋁罐",
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
-      "applicable_population": "一般營養補充需求者",
+      "applicable_population": "體質虛弱或營養失衡者",
       "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 540 kcal、蛋白質 79 g",
       "energy_distribution": {
         "protein_pct": 62.3,
@@ -29283,11 +29290,11 @@
         "method": "依每份蛋白質／脂肪／碳水化合物以 4-9-4 換算（計算值）"
       },
       "numeric_value_count": 9,
-      "applicable_population_raw": "",
+      "applicable_population_raw": "钙磷锌碘研牛；跃食者造食量受限或需要额外营充之患者；V-次亞；110600793；(BCAA)；及营餐者·老人或體質虚弱；13微克；毫皂喜毫毫微微毫毫毫毫笔毫",
       "applicable_population_source": {
-        "title": "TFDA 核准品名與配方類型",
-        "file": "",
-        "method": "配方特性暫行整理"
+        "title": "TFDA 核准標籤",
+        "file": "1106007937_p001_i1.jpg",
+        "method": "標籤說明文字"
       },
       "osmolality": {
         "value": 319,
@@ -29297,7 +29304,7 @@
       },
       "highlighted_nutrients": [],
       "applicable_population_tags": [
-        "一般營養補充需求者"
+        "體質虛弱或營養失衡者"
       ],
       "osmolality_status": "已補入（滲透壓文字與 mOsm 單位核對）"
     },
@@ -30705,11 +30712,11 @@
   },
   "applicable_population_audit": {
     "display_rule": "適用對象欄只列核准標籤內容；不顯示內部處理狀態",
-    "internal_note_removed_records": 89,
+    "internal_note_removed_records": 0,
     "label_section_candidates": 194,
     "fallback_labels_rechecked": 68,
-    "enriched_records": 255,
-    "added_population_tags": 512,
+    "enriched_records": 201,
+    "added_population_tags": 23,
     "rule": "適用對象按 TFDA 核准標籤逐項列示；不得只保留第一個族群"
   }
 }
