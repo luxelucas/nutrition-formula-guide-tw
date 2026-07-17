@@ -82,6 +82,36 @@ test("ships nutrient values for all 367 products", async () => {
     { sodium_mg: 205, potassium_mg: 270, phosphorus_mg: 200 },
   );
 
+  const protisonFiberA = nutrientData.records.find((item) => item.permit_no === "1036067453");
+  assert.deepEqual(protisonFiberA?.per_serving, {
+    energy_kcal: 251,
+    protein_g: 9.7,
+    fat_g: 7.6,
+    saturated_fat_g: 1,
+    trans_fat_g: 0,
+    carbohydrate_g: 38.1,
+    sugar_g: 6.6,
+    lactose_g: 0,
+    fiber_g: 4.1,
+    sodium_mg: 177,
+    potassium_mg: 185,
+    phosphorus_mg: 155,
+  });
+  assert.deepEqual(protisonFiberA?.per_100, {
+    energy_kcal: 419,
+    protein_g: 16.2,
+    fat_g: 12.6,
+    saturated_fat_g: 1.6,
+    trans_fat_g: 0,
+    carbohydrate_g: 63.5,
+    sugar_g: 11,
+    lactose_g: 0,
+    fiber_g: 6.8,
+    sodium_mg: 295,
+    potassium_mg: 308,
+    phosphorus_mg: 258,
+  });
+
   const withDistribution = nutrientData.records.filter(
     (item) =>
       Number.isFinite(item.energy_distribution?.protein_pct) &&

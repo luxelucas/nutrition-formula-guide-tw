@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-07-16",
+  "checked_at": "2026-07-17",
   "method": "適用對象以 TFDA 核准標籤列示內容為優先；TFDA 未列示時才採正式補充來源並保留來源說明",
   "total_products": 367,
   "records": [
@@ -4028,18 +4028,18 @@
         "phosphorus_mg": 155
       },
       "per_100": {
-        "energy_kcal": 418.333,
-        "protein_g": 16.167,
-        "fat_g": 12.667,
-        "saturated_fat_g": 1.667,
+        "energy_kcal": 419,
+        "protein_g": 16.2,
+        "fat_g": 12.6,
+        "saturated_fat_g": 1.6,
         "trans_fat_g": 0,
         "carbohydrate_g": 63.5,
         "sugar_g": 11,
         "lactose_g": 0,
-        "fiber_g": 6.833,
+        "fiber_g": 6.8,
         "sodium_mg": 295,
-        "potassium_mg": 308.333,
-        "phosphorus_mg": 258.333
+        "potassium_mg": 308,
+        "phosphorus_mg": 258
       },
       "per_100_unit": "g",
       "source": {
@@ -4095,15 +4095,15 @@
       "electrolyte_sources": {
         "potassium_mg": {
           "title": "TFDA 核准產品標示",
-          "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-          "file": "1036067453_p007_i1_t1.json",
-          "method": "標籤營養表座標核對（每份／每 100 g 或 mL 比例驗證）"
+          "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1036067453",
+          "file": "1036067453_p007_i1.jpg",
+          "method": "TFDA 核准標籤營養表逐欄核對"
         },
         "phosphorus_mg": {
           "title": "TFDA 核准產品標示",
-          "url": "https://web.csh.org.tw/web/cancer/wp-content/uploads/2026/02/%E7%87%9F%E9%A4%8A%E5%93%81%E4%BB%8B%E7%B4%B9.pdf",
-          "file": "1036067453_p008_i1_z3.jpg",
-          "method": "同一營養表逐列確認，並以核心營養素及每份／每 100 比例交叉核對"
+          "url": "https://consumer.fda.gov.tw/uc/GetFile.ashx?type=specialfood&id=1036067453",
+          "file": "1036067453_p007_i1.jpg",
+          "method": "TFDA 核准標籤營養表逐欄核對"
         }
       },
       "osmolality_status": "已核對（TFDA 核准標示）"
@@ -30696,7 +30696,7 @@
     "osmolality_non_numeric_documented_records": 4
   },
   "tfda_priority_audit": {
-    "checked_at": "2026-07-16",
+    "checked_at": "2026-07-17",
     "corrected_records": 37,
     "rule": "TFDA 核准標示優先；缺值才採正式次要來源",
     "presentation_records_reviewed": 29,
