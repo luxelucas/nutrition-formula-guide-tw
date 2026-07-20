@@ -175,25 +175,7 @@ const featureDefinitions: FeatureDefinition[] = [
 
 const nutritionRecords = (rawNutritionDataset.records as NutritionRecord[]);
 const nutritionByPermit = new Map(nutritionRecords.map((record) => [record.permit_no, record]));
-const fallbackNutrition = (product: RawProduct): NutritionRecord => ({
-  item: String(product.item),
-  permit_no: product.permit_no,
-  serving: { amount: 0, unit: "g" },
-  per_serving: {},
-  source: { title: "TFDA 公開資料", url: product.detail_url },
-  coverage: "資料待確認",
-  verification: "待確認",
-  notes: "尚未建立定量營養紀錄。",
-  record_origin: "待確認",
-  disease_tags: [],
-  applicable_population: "依醫療專業人員評估需使用特定配方者",
-  applicable_population_tags: ["依醫療專業人員評估需使用特定配方者"],
-  highlighted_nutrients: [],
-  osmolality: null,
-  features: "資料待確認",
-  energy_distribution: { protein_pct: null, fat_pct: null, carbohydrate_pct: null, method: "核心巨量營養素不足，未計算" },
-  numeric_value_count: 0,
-});
+const datasetCheckedAt = rawNutritionDataset.checked_at.replaceAll("-", ".");
 
 function deriveDisease(tags: string[]): DiseaseId {
   return diseasePriority.find((definition) => definition.match(tags))?.id ?? "general";
@@ -211,7 +193,10 @@ function humanFeatureLabels(record: NutritionRecord) {
 }
 
 const products: Product[] = (rawProducts as RawProduct[]).map((raw) => {
-  const nutrition = nutritionByPermit.get(raw.permit_no) ?? fallbackNutrition(raw);
+  const nutrition = nutritionByPermit.get(raw.permit_no);
+  if (!nutrition) {
+    throw new Error(`產品 ${raw.permit_no} 缺少營養資料，請先同步資料後再建置網站。`);
+  }
   const matchText = `${raw.name_zh} ${nutrition.features} ${nutrition.coverage} ${raw.category}`;
   return {
     ...raw,
@@ -409,7 +394,6 @@ export default function NutritionExplorer() {
         <a className="brand" href="#top" aria-label="營養配方指南首頁"><span className="brand-mark">十</span><span>營養配方指南</span></a>
         <nav aria-label="主要導覽">
           <a href="#products">產品查詢</a>
-          <a href="#method">資料說明</a>
           <button className="nav-compare" type="button" onClick={() => setCompareOpen(true)} disabled={!compareIds.length}>比較清單 {compareIds.length ? <span>{compareIds.length}</span> : null}</button>
         </nav>
       </header>
@@ -502,15 +486,7 @@ export default function NutritionExplorer() {
         {visibleCount < filteredProducts.length ? <button className="load-more" type="button" onClick={() => setVisibleCount((count) => count + 18)}>顯示更多產品 <span>＋{Math.min(18, filteredProducts.length - visibleCount)}</span></button> : null}
       </section>
 
-      <section className="method-section" id="method">
-        <div><p className="eyebrow">資料與判讀原則</p><h2>每個數字都保留來源與限制</h2><p>網站整理 TFDA 特定疾病配方食品公開資料。適用對象優先依核准標籤整理；標籤未列示或資料待確認時，會明確標示核對狀態。</p></div>
-        <div className="method-cards">
-          <article><span>01</span><h3>367 項均有定量紀錄</h3><p>缺少的營養素保留空白，不以零代替，也不從成分名稱自行推估含量。</p></article>
-          <article><span>02</span><h3>熱量分布可追溯</h3><p>三大營養素百分比依產品標籤列示，對應熱量以每份總熱量換算。</p></article>
-        </div>
-      </section>
-
-      <footer><div className="brand footer-brand"><span className="brand-mark">十</span><span>營養配方指南</span></div><p>產品資料來源：TFDA｜資料整理：2026.07.16</p><p>本網站僅供資料查詢與比較，不取代醫師或營養師的個別建議。</p></footer>
+      <footer><div className="brand footer-brand"><span className="brand-mark">十</span><span>營養配方指南</span></div><p>產品資料優先依據 TFDA 核准標示｜資料校對：{datasetCheckedAt}</p><p>本網站僅供資料查詢與比較，不取代醫師或營養師的個別建議。</p></footer>
 
       {advancedOpen ? (
         <div className="drawer-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setAdvancedOpen(false); }}>

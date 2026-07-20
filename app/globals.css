@@ -385,16 +385,6 @@ a { color: inherit; text-decoration: none; }
 .empty-state p { color: var(--ink-soft); font-size: 15px; }
 .empty-state button { background: var(--teal); border: 0; border-radius: 9px; color: white; font-size: 14px; font-weight: 900; margin-top: 9px; padding: 12px 18px; }
 
-.method-section { background: var(--ink); color: white; display: grid; gap: 7vw; grid-template-columns: .8fr 1.2fr; padding: 88px max(7vw, 40px); }
-.method-section .eyebrow { color: #7bd0c1; }
-.method-section h2 { font-family: "Noto Serif TC", "PMingLiU", serif; font-size: clamp(32px, 4vw, 49px); line-height: 1.35; margin: 0 0 20px; }
-.method-section > div:first-child > p:last-child { color: #b8c9c9; font-size: 15px; line-height: 1.9; }
-.method-cards { display: grid; gap: 13px; grid-template-columns: repeat(2, 1fr); }
-.method-cards article { background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.14); border-radius: 13px; min-height: 225px; padding: 24px; }
-.method-cards article > span { color: #75cbbc; font-family: Georgia, serif; font-size: 15px; }
-.method-cards h3 { font-size: 18px; margin: 50px 0 8px; }
-.method-cards p { color: #adc0c0; font-size: 14px; line-height: 1.8; margin: 0; }
-
 footer { align-items: center; background: #0e292c; border-top: 1px solid rgba(255,255,255,.08); color: #90a5a6; display: flex; font-size: 12px; gap: 25px; justify-content: space-between; padding: 24px max(5vw, 26px); }
 footer p { margin: 0; max-width: 420px; }
 .footer-brand { color: white; font-size: 14px; }
@@ -536,7 +526,6 @@ footer p { margin: 0; max-width: 420px; }
 @media (max-width: 1240px) {
   .disease-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .method-section { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 920px) {
@@ -574,10 +563,6 @@ footer p { margin: 0; max-width: 420px; }
   .results-heading > p { text-align: left; }
   .product-grid { grid-template-columns: 1fr; }
   .product-card { min-height: 560px; padding-left: 17px; padding-right: 17px; }
-  .method-section { padding: 66px 20px; }
-  .method-cards { grid-template-columns: 1fr; }
-  .method-cards article { min-height: 170px; }
-  .method-cards h3 { margin-top: 30px; }
   footer { align-items: flex-start; flex-direction: column; }
   .filter-drawer { padding: 25px 18px; }
   .drawer-features,

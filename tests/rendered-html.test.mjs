@@ -48,14 +48,26 @@ test("ships nutrient values for all 367 products", async () => {
   assert.ok(nutrientData.records.every((item) => item.per_serving));
   assert.equal(nutrientData.records.filter((item) => item.per_100).length, 366);
   assert.ok(nutrientData.records.every((item) => item.features && item.applicable_population));
-  assert.ok(nutrientData.records.every((item) => item.applicable_population_tags?.length > 0));
+  const recordsWithoutPopulationTags = nutrientData.records.filter(
+    (item) => !item.applicable_population_tags?.length,
+  );
+  assert.deepEqual(
+    recordsWithoutPopulationTags.map((item) => item.permit_no),
+    ["1096020240"],
+  );
+  assert.match(recordsWithoutPopulationTags[0].applicable_population, /核准附件缺檔|無可核實/);
   assert.ok(nutrientData.records.every((item) => item.applicable_population_source?.title));
   assert.ok(nutrientData.records.every((item) => !item.applicable_population_verification));
   assert.ok(nutrientData.records.every((item) => Object.hasOwn(item, "osmolality")));
   assert.ok(nutrientData.records.every((item) => item.osmolality_status));
   assert.ok(nutrientData.records.every((item) => Array.isArray(item.highlighted_nutrients)));
-  assert.equal(nutrientData.records.filter((item) => item.osmolality).length, 364);
-  assert.equal(nutrientData.records.filter((item) => item.highlighted_nutrients.length).length, 30);
+  assert.equal(nutrientData.records.filter((item) => item.osmolality).length, 365);
+  assert.equal(nutrientData.records.filter((item) => item.highlighted_nutrients.length).length, 236);
+  assert.ok(
+    nutrientData.records.every((item) =>
+      item.highlighted_nutrients.every((nutrient) => nutrient.name && nutrient.reason),
+    ),
+  );
   assert.ok(nutrientData.records.every((item) => Number.isFinite(item.numeric_value_count)));
   assert.ok(nutrientData.records.every((item) => item.source && item.coverage && item.verification));
 
@@ -68,9 +80,14 @@ test("ships nutrient values for all 367 products", async () => {
     ]),
   );
   assert.equal(electrolyteCoverage.sodium_mg, 366);
-  assert.equal(electrolyteCoverage.potassium_mg, 364);
+  assert.equal(electrolyteCoverage.potassium_mg, 363);
   assert.equal(electrolyteCoverage.phosphorus_mg, 364);
-  assert.doesNotMatch(nutrientSource, /OCR|無法辨識/i);
+  assert.doesNotMatch(nutrientSource, /OCR|無法辨識|簡報|slideshare|presentation/i);
+
+  assert.deepEqual(
+    [...new Set(nutrientData.records.map((item) => item.permit_no))].sort(),
+    [...permits].sort(),
+  );
 
   const verifiedQuaker = nutrientData.records.find((item) => item.permit_no === "1140731702");
   assert.deepEqual(
@@ -82,20 +99,42 @@ test("ships nutrient values for all 367 products", async () => {
     { sodium_mg: 205, potassium_mg: 270, phosphorus_mg: 200 },
   );
 
+  const sentosaLowResidue = nutrientData.records.find((item) => item.permit_no === "1159012173");
+  assert.deepEqual(
+    {
+      serving: sentosaLowResidue?.serving,
+      sodium_mg: sentosaLowResidue?.per_serving?.sodium_mg,
+      potassium_mg: sentosaLowResidue?.per_serving?.potassium_mg,
+      phosphorus_mg: sentosaLowResidue?.per_serving?.phosphorus_mg,
+    },
+    { serving: { amount: 22.5, unit: "g" }, sodium_mg: 81, potassium_mg: 116, phosphorus_mg: 77.6 },
+  );
+
+  const livStrong14 = nutrientData.records.find((item) => item.permit_no === "1096034687");
+  assert.deepEqual(
+    {
+      sodium_mg: livStrong14?.per_serving?.sodium_mg,
+      potassium_mg: livStrong14?.per_serving?.potassium_mg,
+      phosphorus_mg: livStrong14?.per_serving?.phosphorus_mg,
+    },
+    { sodium_mg: 247, potassium_mg: 425, phosphorus_mg: 180 },
+  );
+
   const protisonFiberA = nutrientData.records.find((item) => item.permit_no === "1036067453");
+  assert.deepEqual(protisonFiberA?.serving, { amount: 24, unit: "g" });
   assert.deepEqual(protisonFiberA?.per_serving, {
-    energy_kcal: 251,
-    protein_g: 9.7,
-    fat_g: 7.6,
-    saturated_fat_g: 1,
+    energy_kcal: 101,
+    protein_g: 3.9,
+    fat_g: 3,
+    saturated_fat_g: 0.4,
     trans_fat_g: 0,
-    carbohydrate_g: 38.1,
-    sugar_g: 6.6,
+    carbohydrate_g: 15.2,
+    sugar_g: 2.6,
     lactose_g: 0,
-    fiber_g: 4.1,
-    sodium_mg: 177,
-    potassium_mg: 185,
-    phosphorus_mg: 155,
+    fiber_g: 1.6,
+    sodium_mg: 71,
+    potassium_mg: 73.9,
+    phosphorus_mg: 61.9,
   });
   assert.deepEqual(protisonFiberA?.per_100, {
     energy_kcal: 419,
@@ -111,6 +150,20 @@ test("ships nutrient values for all 367 products", async () => {
     potassium_mg: 308,
     phosphorus_mg: 258,
   });
+
+  const regSuOriginal = nutrientData.records.find((item) => item.permit_no === "1076015494");
+  assert.deepEqual(regSuOriginal?.serving, { amount: 60, unit: "g" });
+  assert.deepEqual(
+    {
+      energy_kcal: regSuOriginal?.per_serving?.energy_kcal,
+      sodium_mg: regSuOriginal?.per_serving?.sodium_mg,
+      potassium_mg: regSuOriginal?.per_serving?.potassium_mg,
+      phosphorus_mg: regSuOriginal?.per_serving?.phosphorus_mg,
+      fiber_g: regSuOriginal?.per_serving?.fiber_g,
+      osmolality: regSuOriginal?.osmolality?.value,
+    },
+    { energy_kcal: 245, sodium_mg: 295, potassium_mg: 290, phosphorus_mg: 200, fiber_g: 4, osmolality: 328 },
+  );
 
   const withDistribution = nutrientData.records.filter(
     (item) =>
@@ -150,7 +203,7 @@ test("uses the requested main nutrient fields and isolates label-emphasized nutr
   for (const key of ["saturated_fat_g", "trans_fat_g", "sugar_g", "calcium_mg", "magnesium_mg"]) {
     assert.doesNotMatch(rows, new RegExp(`key: "${key}"`));
   }
-  assert.doesNotMatch(source, /來源與品管/);
+  assert.doesNotMatch(source, /來源與品管|資料與判讀原則|367 項均有定量紀錄|method-section/);
   assert.match(source, /totalKcal \* percentage \/ 100/);
   assert.match(source, /百分比依標籤；熱量依每份總熱量換算/);
   assert.doesNotMatch(source, /4-9-4/);
