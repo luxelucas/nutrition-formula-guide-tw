@@ -117,7 +117,6 @@ type DiseaseId =
   | "lung"
   | "pediatric"
   | "tube"
-  | "swallowing"
   | "general";
 
 type DiseaseDefinition = {
@@ -154,7 +153,6 @@ const diseases: DiseaseDefinition[] = [
   { id: "lung", label: "肺部／呼吸照護", shortLabel: "肺部照護", match: (tags) => tags.some((tag) => tag.includes("肺部") || tag.includes("呼吸")) },
   { id: "pediatric", label: "兒童特殊營養", shortLabel: "兒童營養", match: (tags) => tags.some((tag) => tag.includes("兒童")) },
   { id: "tube", label: "管灌營養", shortLabel: "管灌營養", match: (tags) => tags.some((tag) => tag.includes("管灌")) },
-  { id: "swallowing", label: "吞嚥／咀嚼需求", shortLabel: "吞嚥需求", match: (tags) => tags.some((tag) => tag.includes("吞嚥") || tag.includes("咀嚼")) },
   { id: "general", label: "一般均衡／其他需求", shortLabel: "一般均衡／其他", match: () => false },
 ];
 
