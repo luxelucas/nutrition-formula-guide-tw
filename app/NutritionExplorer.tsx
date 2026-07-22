@@ -158,6 +158,11 @@ const diseases: DiseaseDefinition[] = [
 
 const diseasePriority = diseases.filter((item) => item.id !== "all" && item.id !== "general");
 
+// 只顯示實際有產品的分類，避免出現「0 項」的空白選項。
+const visibleDiseases = diseases.filter((definition) =>
+  definition.id === "all" || products.some((product) => product.diseaseId === definition.id),
+);
+
 const featureDefinitions: FeatureDefinition[] = [
   { id: "high-protein", label: "蛋白質強化", match: (text) => /蛋白質強化|高蛋白|優蛋白|雙蛋白|乳清蛋白|精緻蛋白/.test(text) },
   { id: "fiber", label: "高纖／含纖", match: (text) => /高纖|含纖|纖維|優纖|雙纖|纖穀/.test(text) },
@@ -416,7 +421,7 @@ export default function NutritionExplorer() {
           <p>分類為單選；一般均衡與未明示疾病的產品歸入「一般均衡／其他」。</p>
         </div>
         <div className="disease-tabs" role="radiogroup" aria-label="疾病與需求分類">
-          {diseases.map((definition) => {
+          {visibleDiseases.map((definition) => {
             const count = definition.id === "all" ? products.length : products.filter((product) => product.diseaseId === definition.id).length;
             return (
               <button key={definition.id} type="button" role="radio" aria-checked={disease === definition.id} className={disease === definition.id ? "selected" : ""} onClick={() => chooseDisease(definition.id)}>
