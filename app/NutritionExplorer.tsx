@@ -113,7 +113,6 @@ type DiseaseId =
   | "ckd"
   | "dialysis"
   | "oncology"
-  | "liver"
   | "lung"
   | "pediatric"
   | "tube"
@@ -149,7 +148,6 @@ const diseases: DiseaseDefinition[] = [
   { id: "ckd", label: "慢性腎臟病（未透析）", shortLabel: "未透析腎臟病", match: (tags) => tags.some((tag) => tag.includes("未透析")) },
   { id: "dialysis", label: "透析／洗腎", shortLabel: "透析／洗腎", match: (tags) => tags.some((tag) => tag.includes("透析") || tag.includes("洗腎")) },
   { id: "oncology", label: "癌症／腫瘤照護", shortLabel: "癌症／腫瘤", match: (tags) => tags.some((tag) => tag.includes("癌症") || tag.includes("腫瘤")) },
-  { id: "liver", label: "肝臟疾病", shortLabel: "肝臟疾病", match: (tags) => tags.some((tag) => tag.includes("肝臟")) },
   { id: "lung", label: "肺部／呼吸照護", shortLabel: "肺部照護", match: (tags) => tags.some((tag) => tag.includes("肺部") || tag.includes("呼吸")) },
   { id: "pediatric", label: "兒童特殊營養", shortLabel: "兒童營養", match: (tags) => tags.some((tag) => tag.includes("兒童")) },
   { id: "tube", label: "管灌營養", shortLabel: "管灌營養", match: (tags) => tags.some((tag) => tag.includes("管灌")) },
