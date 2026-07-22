@@ -4377,7 +4377,7 @@
         "trans_fat_g": 0,
         "lactose_g": 0,
         "potassium_mg": 260,
-        "phosphorus_mg": 200,
+        "phosphorus_mg": 160,
         "sodium_mg": 150,
         "saturated_fat_g": 1.8
       },
@@ -4391,7 +4391,7 @@
         "trans_fat_g": 0,
         "lactose_g": 0,
         "potassium_mg": 104,
-        "phosphorus_mg": 80,
+        "phosphorus_mg": 64,
         "sodium_mg": 60,
         "saturated_fat_g": 0.7
       },
@@ -4402,7 +4402,7 @@
       },
       "coverage": "TFDA 核准標示之主要營養數值",
       "verification": "TFDA 核准標籤逐欄核對",
-      "notes": "主要營養數值已依本許可證之 TFDA 核准標籤逐欄核對；每份與每 100 單位均保留標籤原列值。",
+      "notes": "主要營養數值已依本許可證之 TFDA 核准標籤逐欄核對；每份與每 100 單位均保留標籤原列值；磷已於 2026-07-22 依標籤更正為每份 160 mg、每 100 mL 64 mg。",
       "qc_score": 141.08,
       "item": "36",
       "permit_no": "1096009673",
@@ -4470,7 +4470,7 @@
         }
       },
       "tfda_label_override": {
-        "checked_at": "2026-07-18",
+        "checked_at": "2026-07-22",
         "exact_product_permit": "1096009673",
         "exact_fields": [
           "serving",
