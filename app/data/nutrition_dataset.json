@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-07-18",
+  "checked_at": "2026-07-21",
   "method": "主要營養數值以對應許可證的 TFDA 核准標籤為第一順位；標籤未列示時才採正式補充來源，且不得借用同系列產品數值。",
   "total_products": 367,
   "records": [
@@ -54,7 +54,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal；蛋白質 11.3 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34,
@@ -184,7 +184,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "病後調養者；體質虛弱或食慾差者；營養不良或攝食不便者；流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低渣配方；每份 200 kcal；蛋白質 7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低渣配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 34,
@@ -297,7 +297,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "燒燙傷、創傷者；壓瘡、黏膜潰瘍者；糖尿病病人精細傷口管理；放射線或化學治療引起口腔黏膜破損者；肌肉質量耗損之腫瘤病人；手術或長期傷口問題病人",
-      "features": "粉劑沖調；TFDA 分類：特殊單一營養素配方；每份 82 kcal；蛋白質 14 g",
+      "features": "粉劑沖調；TFDA 分類：特殊單一營養素配方",
       "energy_distribution": {
         "protein_pct": 68.3,
         "fat_pct": 0,
@@ -436,7 +436,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "血糖代謝異常患者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal、蛋白質 12.5 g、膳食纖維 3.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 40,
@@ -564,7 +564,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "日常飲食無法得到足夠營養者；營養失衡需額外補充者；需要採用流質飲食或管灌飲食者；咀嚼能力不良需補充營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250.6 kcal、蛋白質 10.1 g、膳食纖維 3.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.2,
         "fat_pct": 33.8,
@@ -696,7 +696,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "天然飲食無法得到足夠營養者；營養失衡需額外補充者；需要採用流質飲食或管灌飲食者；咀嚼能力不良需補充營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250.6 kcal；蛋白質 10.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.2,
         "fat_pct": 33.8,
@@ -828,7 +828,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱或營養不良者；咀嚼不便需流質飲食者；病後調養者；無法經口攝食需管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 9.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -958,7 +958,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "未洗腎的急性及慢性腎衰竭患者；糖尿病腎病變患者；尿毒症患者；限制蛋白質飲食計畫者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低蛋白特色；每份 425 kcal；蛋白質 8.5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低蛋白特色",
       "energy_distribution": {
         "protein_pct": 8,
         "fat_pct": 45,
@@ -1093,7 +1093,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "使用流質或管灌飲食者；病後之補養者；營養不良者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 100 kcal、蛋白質 4.2 g、膳食纖維 0.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 30.8,
@@ -1223,7 +1223,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "中老年人適用；營養不良者；口飲／管灌適用",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.7,
         "fat_pct": 33.8,
@@ -1344,7 +1344,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；營養不良或營養攝取不足者；食慾不振或進食量受限者；營養不良者；食慾不振者；需管灌或腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 100 kcal；蛋白質 4.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.3,
         "fat_pct": 30.6,
@@ -1468,7 +1468,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；需管灌或腸道營養者；癌症治療或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 280 kcal；蛋白質 14.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 21,
         "fat_pct": 18,
@@ -1581,7 +1581,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "病後調養者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 251 kcal；蛋白質 8.8 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 34,
@@ -1687,7 +1687,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或營養攝取不足者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 253 kcal",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 21.9,
         "fat_pct": 27.1,
@@ -1799,7 +1799,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "管灌飲食者；需高熱量之營養不良者；咀嚼或吞嚥困難需流質飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色；每份 375 kcal；蛋白質 20.1 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色",
       "energy_distribution": {
         "protein_pct": 21,
         "fat_pct": 30,
@@ -1930,7 +1930,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "管灌飲食者；全流或半流飲食者；病後之補養者；營養不良者；需熱量營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10 g、膳食纖維 3.8 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29.9,
@@ -2058,7 +2058,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "管灌飲食者；全流或半流飲食者；病後之補養者；營養不良者；需熱量營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10 g、膳食纖維 0 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29.9,
@@ -2184,7 +2184,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；食慾不振或進食量受限者；體質虛弱或營養失衡者；食慾不振者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 12.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 26.6,
@@ -2298,7 +2298,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；手術前後、傷口或肌肉營養支持需求者；體質虛弱或營養失衡者；營養不良者；需管灌或腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 252 kcal；蛋白質 9.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.3,
         "fat_pct": 32.6,
@@ -2416,7 +2416,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養失衡虛弱者；短期或長期需管灌患者；因手術造成咀嚼或吞嚥有困難者；手術前後（牙科手術）或病後需營養者；無法經口攝取足夠營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 128 kcal、蛋白質 5.4 g、膳食纖維 2.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 30,
@@ -2543,7 +2543,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良、需補充營養者；需增加體力者；日常飲食不易攝取足夠熱量者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 400 kcal；蛋白質 20 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 35,
@@ -2674,7 +2674,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或營養失衡或體弱者；食慾差或厭食者；咀嚼困難者；需流質飲食者；需管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 101 kcal；蛋白質 4.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29,
@@ -2801,7 +2801,7 @@
         "管灌營養"
       ],
       "applicable_population": "需管灌飲食者；食慾不振或進食量受限者；食慾不振者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 252 kcal、蛋白質 13.8 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 21,
         "fat_pct": 31,
@@ -2911,7 +2911,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "一般及長期灌食者；無法正常經口攝取足夠營養者",
-      "features": "劑型未標示；TFDA 分類：營養均衡完整配方；每份 26.6 kcal、蛋白質 1.2 g、膳食纖維 0.2 g",
+      "features": "劑型未標示；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34,
@@ -3028,7 +3028,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析治療（洗腎）的腎衰竭患者；洗腎的糖尿病腎病變患者；限制鈉、磷、鉀及水分攝取者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 425 kcal；蛋白質 19.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 45,
@@ -3162,7 +3162,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者；糖尿病或血糖代謝異常者；需管灌飲食者；需管灌或腸道營養者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 425 kcal、蛋白質 19.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 45,
@@ -3289,7 +3289,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從正常飲食中獲得足夠熱量之患者；營養不良者；營養失衡或體質虛弱之患者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 9.4 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 24,
@@ -3422,7 +3422,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良或營養攝取不足者；營養不良者；第二型糖尿病患者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal；蛋白質 12 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 34.5,
@@ -3540,7 +3540,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良或營養攝取不足者；營養不良者；第二型糖尿病患者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal；蛋白質 12 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 34.5,
@@ -3658,7 +3658,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良或營養攝取不足者；營養不良者；第二型糖尿病患者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal；蛋白質 12 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 34.5,
@@ -3776,7 +3776,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "第二型糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 298 kcal；蛋白質 15 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 42,
@@ -3910,7 +3910,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "第一型糖尿病病人；血糖代謝異常之病人；第二型糖尿病病人；需低 GI 飲食之病人",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 101 kcal；蛋白質 5 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 37,
@@ -4044,7 +4044,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；需管灌飲食者；需管灌或腸道營養者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal、蛋白質 11.3 g、膳食纖維 5.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34,
@@ -4160,7 +4160,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經口攝取足夠營養者；無法正常攝食者",
-      "features": "劑型未標示；TFDA 分類：營養均衡完整配方；每份 247 kcal；蛋白質 10.6 g",
+      "features": "劑型未標示；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.2,
         "fat_pct": 32.3,
@@ -4292,7 +4292,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者（可以口飲或管灌獲得均衡營養）；病後需調養者；無法經口攝取足夠營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 253 kcal、蛋白質 10.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.1,
         "fat_pct": 33.9,
@@ -4414,7 +4414,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "食慾差；咀嚼吞嚥困難者；體質虛弱；營養不良；營養失衡者；無法經正常飲食攝取足夠熱量及營養者；管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 10.5 g、膳食纖維 3.8 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 29.1,
@@ -4541,7 +4541,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食攝取營養者；虛弱體質者；無法正常進食或進食困難者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10.6 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 29,
@@ -4657,7 +4657,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從正常飲食中獲得足夠熱量者；營養不良之病患；病後調養者；一般管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 243 kcal、蛋白質 9 g、膳食纖維 4.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 22,
@@ -4789,7 +4789,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需使用流質或管灌飲食者；全流或半流飲食者；營養不良者；咀嚼困難者；食慾差或厭食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色；每份 254 kcal；蛋白質 10.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.7,
         "fat_pct": 30.8,
@@ -4912,7 +4912,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或營養攝取不足者；病後調養者；營養不良者；進食困難或營養攝取不足者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 33,
@@ -5025,7 +5025,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "手術前後、傷口或肌肉營養支持需求者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 252 kcal、蛋白質 13.8 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 21.9,
         "fat_pct": 27.1,
@@ -5143,7 +5143,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；病後調養者；體質虛弱或營養失衡者；營養不良者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 30,
@@ -5264,7 +5264,7 @@
         "管灌營養"
       ],
       "applicable_population": "營養不良或營養失衡虛弱者；食慾差者；咀嚼困難或進食受限者；病後調養者；需流質或管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10 g、膳食纖維 0 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 30,
@@ -5397,7 +5397,7 @@
         "管灌營養"
       ],
       "applicable_population": "營養不良或營養失衡者；食慾差者；咀嚼困難或進食受限者；病後調養者；需流質或管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10 g、膳食纖維 0 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 30,
@@ -5528,7 +5528,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需要管灌飲食者；全流或半流飲食者；無法由正常飲食攝取足夠營養者；口飲或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 249 kcal、蛋白質 10.1 g、膳食纖維 2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.3,
         "fat_pct": 33.2,
@@ -5659,7 +5659,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "一般及長期灌食者；無法正常經口攝取足夠營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 266 kcal、蛋白質 12 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34,
@@ -5777,7 +5777,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "劑型未標示；TFDA 分類：營養均衡完整配方；每份 330 kcal、蛋白質 20 g、膳食纖維 3.3 g",
+      "features": "劑型未標示；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 24.3,
         "fat_pct": 28.9,
@@ -5908,7 +5908,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差或營養不良患者；咀嚼或吞嚥困難、牙齒治療者；病後調養者；流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 101 kcal；蛋白質 3.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 27,
@@ -6040,7 +6040,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法正常進食或進食困難者；營養不良、營養失衡或體質虛弱者；無法經口攝取足夠營養者；一般管灌飲食病患",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 242 kcal；蛋白質 9 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 29,
@@ -6172,7 +6172,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 270 kcal、蛋白質 11 g、膳食纖維 0.125 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 16.29,
         "fat_pct": 29.99,
@@ -6312,7 +6312,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 270 kcal、蛋白質 11 g、膳食纖維 2.6 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.29,
         "fat_pct": 29.99,
@@ -6444,7 +6444,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 262 kcal、蛋白質 10.5 g、膳食纖維 0.125 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 23.6,
@@ -6574,7 +6574,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 262 kcal、蛋白質 10.5 g、膳食纖維 0.125 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 23.6,
@@ -6688,7 +6688,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；食慾不振或進食量受限者；病後調養者；手術前後、傷口或肌肉營養支持需求者；體質虛弱或營養失衡者；營養不良者；進食困難或營養攝取不足者；需管灌或腸道營養者；手術前後營養支持需求者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 103 kcal；蛋白質 4.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29.5,
@@ -6810,7 +6810,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "病後調養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 23 kcal；蛋白質 0.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 21.3,
         "fat_pct": 24.3,
@@ -6921,7 +6921,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱或營養失衡者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 262 kcal、膳食纖維 0.125 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.05,
         "fat_pct": 29.35,
@@ -7034,7 +7034,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 262 kcal、蛋白質 10.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 16.06,
         "fat_pct": 29.18,
@@ -7167,7 +7167,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養失衡、無法從正常飲食中獲得足夠熱量之患者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 200 kcal、蛋白質 8 g、膳食纖維 6 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 27,
@@ -7295,7 +7295,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養失衡、無法從正常飲食中獲得足夠熱量之患者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 200 kcal、蛋白質 7 g、膳食纖維 1.2 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 27,
@@ -7423,7 +7423,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養失衡、無法從正常飲食中獲得足夠熱量之患者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 200 kcal、蛋白質 7 g、膳食纖維 6 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 27,
@@ -7551,7 +7551,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "病後調養者；體質虛弱或營養失衡者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 200 kcal、蛋白質 7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 27,
@@ -7673,7 +7673,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 262 kcal；蛋白質 10.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.06,
         "fat_pct": 29.18,
@@ -7797,7 +7797,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 262 kcal、蛋白質 1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.06,
         "fat_pct": 29.18,
@@ -7909,7 +7909,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需要一般管灌飲食者；無法經正常飲食攝取足夠熱量及營養者；體質虛弱需營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 1 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 35,
@@ -8023,7 +8023,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；營養不良、營養失衡虛弱之患者；需要恢復體力者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9.4 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 26,
@@ -8154,7 +8154,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需高熱量或濃縮營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 285 kcal、蛋白質 13.2 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 18.2,
         "fat_pct": 28.9,
@@ -8278,7 +8278,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "管灌或流質飲食者；無法正常攝食者（如昏迷、癱瘓）；病後調養或體質虛弱者；中老年人或營養不良者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 101 kcal、蛋白質 4.1 g、膳食纖維 1.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 16.2,
         "fat_pct": 33.3,
@@ -8394,7 +8394,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；管灌飲食者；營養不良、營養失衡或體質虛弱之患者；進食量受限患者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低渣配方；每份 250 kcal；蛋白質 10 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低渣配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 28,
@@ -8541,7 +8541,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；食慾不振或進食量受限者；體質虛弱或營養失衡者；營養不良者；食慾不振者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 263 kcal、蛋白質 11 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 32,
@@ -8665,7 +8665,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "一般需使用流質或管灌飲食之患者；需長期管灌者；營養不良患者；體質虛弱或食慾差者；吞嚥困難患者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色；每份 252 kcal；蛋白質 10.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 29,
@@ -8797,7 +8797,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良患者；病後調養者；咀嚼困難、牙齒治療、進食量不足者；流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 251 kcal、蛋白質 10.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 33.7,
@@ -8923,7 +8923,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良者；咀嚼困難、牙齒治療、進食量不足者；病後調養者；流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal；蛋白質 10.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 30,
@@ -9062,7 +9062,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食獲取足夠熱量及營養者；體質虛弱者；進食受限者；咀嚼或吞嚥困難者；牙科治療需流質飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 252 kcal、蛋白質 10.7 g、膳食纖維 3 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 28.6,
@@ -9190,7 +9190,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "口飲或一般管灌者；病後補養或需增強體力者；咀嚼功能不佳的中老年者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 242 kcal；蛋白質 10.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 31,
@@ -9322,7 +9322,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；病後調養者；體質虛弱或營養失衡者；營養不良者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal、蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 31.4,
@@ -9446,7 +9446,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；病後調養者；體質虛弱或營養失衡者；營養不良者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal；蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 31.4,
@@ -9570,7 +9570,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；病後調養者；體質虛弱或營養失衡者；營養不良者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal；蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 31.4,
@@ -9712,7 +9712,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食獲得足夠營養者；食慾差、病後或體質虛弱需補充營養或增加體力者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 203 kcal、蛋白質 7.5 g、膳食纖維 2.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 25,
@@ -9839,7 +9839,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者；食慾差或厭食者；咀嚼困難者；口飲或管灌飲食病人；無法由正常飲食攝取足夠營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal、蛋白質 10.4 g、膳食纖維 1.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 30.3,
@@ -9965,7 +9965,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者；無法經口攝取足夠營養者；可作為管灌食品",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 298 kcal、蛋白質 11 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 34,
@@ -10078,7 +10078,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "手術前後、傷口或肌肉營養支持需求者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 240 kcal；蛋白質 10.3 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.1,
         "fat_pct": 27.7,
@@ -10195,7 +10195,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需要一般管灌飲食、無法經正常飲食攝取足夠熱量及營養、體質虛弱需營養補充者；食慾差、咀嚼或吞嚥困難、牙科治療、進食量受限、營養不良、須採流質飲食、營養失衡虛弱、需要額外營養補充之患者；由一般管灌轉由口飲之營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 259.3 kcal、蛋白質 11 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 30,
@@ -10325,7 +10325,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "因無法自飲食中攝取足夠營養素，需調整熱量與提供熱量及營養者健康維持",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 259.3 kcal、蛋白質 11 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 30,
@@ -10444,7 +10444,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "接受化學治療或放射治療之食慾不振、體重流失者；癌症惡病質、需低 GI 飲食或血糖控制不佳之腫瘤病人",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 355 kcal；蛋白質 22.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 25.5,
         "fat_pct": 39.5,
@@ -10578,7 +10578,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "接受化學及放射治療之食慾不振、體重流失者；癌症惡病質患者；需低 GI 飲食或血糖控制不佳之腫瘤病人",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 355 kcal；蛋白質 22.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 25.5,
         "fat_pct": 39.5,
@@ -10702,7 +10702,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "流質／管灌飲食者；食慾不佳者；營養狀況不佳者；中老年人長期營養攝取",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9.25 g、膳食纖維 0.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15.8,
         "fat_pct": 33.2,
@@ -10820,7 +10820,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需營養均衡者；需補充營養者；進食量有限的老年者；無法經口攝取足夠營養者；病後補養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 130 kcal、蛋白質 5.7 g、膳食纖維 1.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.7,
         "fat_pct": 30,
@@ -10954,7 +10954,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal；蛋白質 11.3 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34,
@@ -11088,7 +11088,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 11.3 g、膳食纖維 5.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34,
@@ -11202,7 +11202,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "飲食或營養不良者；一般管灌飲食者；進食量有限者，包括中風、癱瘓、昏迷、厭食或老年體弱者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 247 kcal；蛋白質 9.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -11329,7 +11329,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養補給者；需要額外營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 10.3 g、膳食纖維 3.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 16.5,
         "fat_pct": 29.9,
@@ -11461,7 +11461,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "食慾差、營養失調、虛弱者；無法從正常飲食中獲得足夠熱量或營養素之患者；需使用流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 242.4 kcal；蛋白質 11 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 18.2,
         "fat_pct": 27.5,
@@ -11595,7 +11595,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需要高營養密度者；流質飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色；每份 101 kcal、蛋白質 6.1 g、膳食纖維 1.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色",
       "energy_distribution": {
         "protein_pct": 24,
         "fat_pct": 24,
@@ -11731,7 +11731,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；營養不良或營養攝取不足者；營養不良者；需流質飲食者；需管灌或腸道營養者；需低 GI／低 GL 飲食者；癌症治療或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 290 kcal；蛋白質 16.9 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 23,
         "fat_pct": 25,
@@ -11856,7 +11856,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；糖尿病或血糖代謝異常者；營養不良或營養攝取不足者；營養不良者；需流質飲食者；需管灌或腸道營養者；需低 GI／低 GL 飲食者；癌症治療或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 290 kcal；蛋白質 16.9 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 23,
         "fat_pct": 25,
@@ -11974,7 +11974,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；糖尿病或血糖代謝異常者；營養不良或營養攝取不足者；營養不良者；需流質飲食者；需管灌或腸道營養者；需低 GI／低 GL 飲食者；癌症治療或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 372 kcal；蛋白質 21.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 23,
         "fat_pct": 25,
@@ -12088,7 +12088,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需要高營養、流質飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低渣配方；品名明示高熱量／濃縮特色；每份 131 kcal",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低渣配方；品名明示高熱量／濃縮特色",
       "energy_distribution": {
         "protein_pct": 24,
         "fat_pct": 24,
@@ -12203,7 +12203,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需管灌或腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 9.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 34,
@@ -12317,7 +12317,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "日常飲食無法得到足夠營養者；營養失衡需額外補充者；需要採用流質飲食或管灌飲食者；咀嚼能力不良需補充營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 253 kcal；蛋白質 9.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.8,
         "fat_pct": 34.2,
@@ -12441,7 +12441,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養失衡虛弱者；厭食者；中老年人長期營養攝取；咀嚼困難者；流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal、蛋白質 9.25 g、膳食纖維 0.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.5,
         "fat_pct": 33,
@@ -12562,7 +12562,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "慢性腎臟病人；需限制蛋白質飲食計畫者；需限制鈉、鉀、磷飲食計畫者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 200 kcal；蛋白質 0.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 1.6,
         "fat_pct": 36.9,
@@ -12694,7 +12694,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法正常進食或進食困難者；營養不良、營養失衡虛弱之患者；無法經口攝取足夠營養者；一般管灌飲食病患",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 242 kcal、蛋白質 9 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 29,
@@ -12824,7 +12824,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "一般需使用流質或管灌飲食之患者；需長期管灌之患者；營養不良患者；體質虛弱或食慾差者；吞嚥困難患者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 251 kcal；蛋白質 8.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 34,
@@ -12946,7 +12946,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "一般活力營養補給、營養需要者、運動、體重控制者、素食者、銀髮族群、病後調理、營養欠佳者、胃管灌食者、牙齒咀嚼不易者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示植物蛋白；每份 230 kcal",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示植物蛋白",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 28,
@@ -13068,7 +13068,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；食慾不佳或營養失衡虛弱者；進食量受限者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 250 kcal、蛋白質 10.5 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 29.2,
@@ -13189,7 +13189,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；手術前後、傷口或肌肉營養支持需求者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 250 kcal",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 29.2,
@@ -13303,7 +13303,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "手術前後、傷口或肌肉營養支持需求者；體質虛弱或營養失衡者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 250 kcal、蛋白質 10.5 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 29.2,
@@ -13419,7 +13419,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "慢性腎臟病人；需限制蛋白質飲食計畫者；需限制鈉、鉀、磷飲食計畫者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 200 kcal；蛋白質 0.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 1.6,
         "fat_pct": 36.9,
@@ -13553,7 +13553,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "急慢性腎衰竭的透析病人；需低鉀、低鎂、高蛋白飲食計畫者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 104 kcal、蛋白質 8.4 g、膳食纖維 1.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 32.5,
         "fat_pct": 30.3,
@@ -13687,7 +13687,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "急慢性腎衰竭的透析病人；需低鉀、低鎂、高蛋白飲食計畫者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 104 kcal、蛋白質 8.4 g、膳食纖維 1.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 32.5,
         "fat_pct": 30.3,
@@ -13819,7 +13819,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "腸胃消化吸收功能障礙者；靜脈營養轉到腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 100 kcal；蛋白質 5 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 15,
@@ -13947,7 +13947,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "重大手術；創傷、燒灼傷；頭、頸部受傷",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 101 kcal；蛋白質 5.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 22,
         "fat_pct": 26,
@@ -14075,7 +14075,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 230 kcal、蛋白質 12 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 20.9,
         "fat_pct": 23.5,
@@ -14191,7 +14191,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "管灌飲食者；流質飲食者；咀嚼能力較弱者；中老年人營養不良者；病後之補養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 8.7 g、膳食纖維 2.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15.5,
         "fat_pct": 34,
@@ -14323,7 +14323,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；食慾差者；營養不良、營養失衡虛弱者；進食量受限者；管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.5 g、膳食纖維 5.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 30,
@@ -14461,7 +14461,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "60 歲以上未洗腎之慢性腎臟病（第 2–5 期）病人；60 歲以上未洗腎之糖尿病腎病變病人",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；品名明示低蛋白特色；每份 238 kcal、蛋白質 3.9 g、膳食纖維 3.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；品名明示低蛋白特色",
       "energy_distribution": {
         "protein_pct": 6.6,
         "fat_pct": 41.3,
@@ -14597,7 +14597,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良／營養失衡虛弱者；進食量有限之病人；咀嚼困難者；須管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 83 kcal；蛋白質 3.8 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 26,
@@ -14727,7 +14727,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或營養失衡虛弱者；進食量有限之病人；咀嚼困難者；需管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 83 kcal、蛋白質 2.4 g、膳食纖維 1.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 26,
@@ -14860,7 +14860,7 @@
         "肺部／呼吸照護"
       ],
       "applicable_population": "慢性阻塞性肺部疾病者（慢性支氣管炎、肺氣腫）",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 357 kcal；蛋白質 14.8 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 55.6,
@@ -14994,7 +14994,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者（含乳糖不耐症者）",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 226 kcal；蛋白質 10.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34.6,
@@ -15126,7 +15126,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良之患者；流質／管灌飲食；咀嚼／吞嚥困難、牙科治療；病後調養",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal、蛋白質 10.7 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 31.4,
@@ -15262,7 +15262,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal；蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 31.4,
@@ -15376,7 +15376,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良之患者；流質／管灌飲食；咀嚼／吞嚥困難、牙科治療；病後調養",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal；蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 31.4,
@@ -15511,7 +15511,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差或營養不良之患者；咀嚼或吞嚥困難、牙科治療者；流質或管灌飲食者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal；蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 31.4,
@@ -15645,7 +15645,7 @@
         "兒童營養"
       ],
       "applicable_population": "1–10 歲因疾病而有更高熱量與營養需求、胃口不好、進食不佳、營養不良或生長遲緩之孩童",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 222 kcal、蛋白質 6.6 g、膳食纖維 2 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 12,
         "fat_pct": 34,
@@ -15781,7 +15781,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 11.3 g、膳食纖維 5.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34,
@@ -15914,7 +15914,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色；品名明示含鉻特色；每份 250 kcal、蛋白質 11.3 g、膳食纖維 5.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低糖／減糖／無糖特色；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34,
@@ -16030,7 +16030,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良患者；病後調養者；咀嚼困難、牙齒治療、進食量不足者；流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低渣配方；每份 103 kcal、蛋白質 3.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低渣配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 34,
@@ -16171,7 +16171,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "銀髮者；老年人；體質虛弱者；營養狀況不佳者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 249 kcal；蛋白質 10.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 33,
@@ -16285,7 +16285,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "病後補養、體質虛弱者；流質飲食者；長期灌食患者；日常飲食不均衡者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 300 kcal",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 30.1,
@@ -16428,7 +16428,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良／營養失衡虛弱者；進食量有限之病人；咀嚼困難者；須管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 83 kcal、蛋白質 3.8 g、膳食纖維 1.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 26,
@@ -16562,7 +16562,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；需管灌飲食者；需管灌或腸道營養者；糖尿病患者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 250 kcal、蛋白質 12 g、膳食纖維 5.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 19.2,
         "fat_pct": 33.8,
@@ -16680,7 +16680,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 250 kcal、蛋白質 12 g、膳食纖維 5.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 19.2,
         "fat_pct": 33.8,
@@ -16916,7 +16916,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "一般管灌飲食者；無法正常攝食者（如昏迷、癱瘓等）；需採用流質或管灌補充者（如中風、厭食等）；病後需調養身體之患者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 254 kcal；蛋白質 10.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 35,
@@ -17047,7 +17047,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養失衡虛弱及營養不良之患者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 9.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -17161,7 +17161,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "頭頸癌接受放射治療引起口腔黏膜炎副作用患者",
-      "features": "粉劑沖調；TFDA 分類：特殊單一營養素配方；品名明示含麩醯胺酸；每份 60 kcal；蛋白質 10 g",
+      "features": "粉劑沖調；TFDA 分類：特殊單一營養素配方；品名明示含麩醯胺酸",
       "energy_distribution": {
         "protein_pct": 66.7,
         "fat_pct": 0,
@@ -17286,7 +17286,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從正常飲食中獲得足夠營養者；體質虛弱或營養失衡者；咀嚼或吞嚥困難、牙科治療需流質飲食者；需管灌飲食或病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.1,
         "fat_pct": 29.5,
@@ -17418,7 +17418,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充之患者；需要額外營養補充之患者；需病後補養之患者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9 g、膳食纖維 0.38 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.4,
         "fat_pct": 21.6,
@@ -17554,7 +17554,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者；使用流質或管灌飲食者；身體虛弱者；營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 252 kcal；蛋白質 8.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 34,
@@ -17686,7 +17686,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "第 1 型及第 2 型糖尿病患者；需低鈉飲食之糖尿病患者；乳糖不耐之糖尿病患者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 231 kcal、蛋白質 10.2 g、膳食纖維 3.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 32,
@@ -17819,7 +17819,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "流質或管灌飲食者；營養狀況不佳者；食慾不佳者；中老年人長期營養攝取不足者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9.25 g、膳食纖維 0.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15.8,
         "fat_pct": 33.2,
@@ -17946,7 +17946,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；需管灌飲食者；需管灌或腸道營養者；糖尿病患者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 252 kcal、蛋白質 12.8 g、膳食纖維 4.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 34,
@@ -18062,7 +18062,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 252 kcal、蛋白質 12.8 g、膳食纖維 4.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 34,
@@ -18176,7 +18176,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；需管灌飲食者；需管灌或腸道營養者；糖尿病患者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 252 kcal、蛋白質 12.8 g、膳食纖維 4.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 34,
@@ -18433,7 +18433,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "適合各種類型糖尿病患、需改善營養狀況及血糖控制不佳之糖尿病患者；第一型糖尿病患；第二型糖尿病患；高血糖患者；血糖代謝值異常患者；飲食需控制 GI 值及血糖之患者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 238 kcal、蛋白質 12 g、膳食纖維 5.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20.2,
         "fat_pct": 30.2,
@@ -18565,7 +18565,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；體質虛弱或營養失衡者；需管灌或腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 125 kcal；蛋白質 4.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -18685,7 +18685,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 298 kcal、蛋白質 15 g、膳食纖維 5.4 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 42,
@@ -18802,7 +18802,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "高熱量及限水之病人；攝食量有限之營養不良病人；因疾病導致腹水或水腫以致營養不良之病人",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示高熱量／濃縮特色；每份 478 kcal、蛋白質 19.9 g、膳食纖維 2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示高熱量／濃縮特色",
       "energy_distribution": {
         "protein_pct": 16.7,
         "fat_pct": 39.7,
@@ -18936,7 +18936,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱或營養不良者；無法經口攝食需管灌飲食者；咀嚼、吞嚥困難或牙科治療者；食慾差或飲食不均衡者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.3 g、膳食纖維 4.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.5,
         "fat_pct": 30,
@@ -19068,7 +19068,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；病後調養者；體質虛弱或營養失衡者；需高熱量或濃縮營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal；蛋白質 10.2 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.3,
         "fat_pct": 29.9,
@@ -19184,7 +19184,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "流質／管灌飲食；體質虛弱、食慾差無法從日常飲食中得到足夠營養補充者；病後調養者；咀嚼／吞嚥困難、牙科治療",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.1,
         "fat_pct": 27.7,
@@ -19316,7 +19316,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；食慾差者；營養不良、營養失衡虛弱者；進食量受限者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 31,
@@ -19446,7 +19446,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 28,
@@ -19561,7 +19561,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或營養攝取不足者；食慾不振或進食量受限者；營養不良者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.5 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 31,
@@ -19675,7 +19675,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良、需補充營養者；需增加體力者；日常飲食不易攝取足夠熱量者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 400 kcal；蛋白質 20 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 35,
@@ -19807,7 +19807,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；需管灌或腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色；每份 98 kcal；蛋白質 5.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色",
       "energy_distribution": {
         "protein_pct": 24,
         "fat_pct": 23,
@@ -19923,7 +19923,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；中老年人或營養不良者；無法正常進食者（如昏迷、癱瘓等）；需採用流質或管灌補充者（如中風、厭食等）；病後需調養身體者；牙齒咀嚼功能不佳之患者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 249 kcal；蛋白質 10.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.3,
         "fat_pct": 33.2,
@@ -20052,7 +20052,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "一般需使用流質或管灌飲食之患者；病患朋友；體質虛弱、食慾差者；營養不良患者；吞嚥困難患者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色；每份 251 kcal、蛋白質 9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 32,
@@ -20185,7 +20185,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養失衡、虛弱及營養不良之患者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 240 kcal；蛋白質 11.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 18.5,
         "fat_pct": 30.9,
@@ -20319,7 +20319,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法正常進食或進食困難者；老人或體質虛弱而營養補充者；食慾差之患者；咀嚼或吞嚥困難患者；一般管灌飲食病患（如鼻胃管灌、鼻腸管灌、胃造口灌食）",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 9.4 g、膳食纖維 4.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 29,
@@ -20452,7 +20452,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "日常飲食無法得到足夠營養者；營養失調需額外補充者；需要採用流質飲食者或管灌飲食者；咀嚼能力不良需補充營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal、蛋白質 10.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.1,
         "fat_pct": 31.3,
@@ -20580,7 +20580,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "食慾不振或進食量受限者；進食困難或營養攝取不足者；手術前後營養支持需求者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.7 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.1,
         "fat_pct": 27.7,
@@ -20693,7 +20693,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 10.3 g、膳食纖維 3.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 16.5,
         "fat_pct": 29.9,
@@ -20804,7 +20804,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "日常飲食無法得到足夠營養者；營養失調需額外補充者；需要採用流質飲食者或管灌飲食者；咀嚼能力不良需補充營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal；蛋白質 10.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.1,
         "fat_pct": 31.3,
@@ -20932,7 +20932,7 @@
         "兒童營養"
       ],
       "applicable_population": "兒童營養補充需求者；兒童",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 253 kcal、蛋白質 7.6 g、膳食纖維 2.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 12,
         "fat_pct": 35,
@@ -21045,7 +21045,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病人",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 100 kcal",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20.6,
         "fat_pct": 48.2,
@@ -21161,7 +21161,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；需管灌飲食者；需管灌或腸道營養者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal、蛋白質 12.9 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20.6,
         "fat_pct": 48.2,
@@ -21278,7 +21278,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal；蛋白質 12.9 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20.6,
         "fat_pct": 48.2,
@@ -21412,7 +21412,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "第二型糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal；蛋白質 10 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 39,
@@ -21538,7 +21538,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；食慾差之患者；老人或體質虛弱需營養補充者；咀嚼／吞嚥困難者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示植物蛋白；每份 250 kcal、蛋白質 9.3 g、膳食纖維 40 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示植物蛋白",
       "energy_distribution": {
         "protein_pct": 14.9,
         "fat_pct": 25.9,
@@ -21658,7 +21658,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "營養不佳、需營養補充之癌症病人；接受放射治療或化學治療者；需高熱量或濃縮熱量者；惡病質、體重減輕、肌肉質量下降或食慾不振者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 320 kcal；蛋白質 16.8 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 21,
         "fat_pct": 25,
@@ -21792,7 +21792,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 300 kcal、蛋白質 20 g、膳食纖維 0.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 27,
         "fat_pct": 40,
@@ -21889,7 +21889,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "老人或體質虛弱者；進食量受限之患者；無法經正常飲食獲取足夠熱量及營養者；病後調養之患者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal；蛋白質 13.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 21.7,
         "fat_pct": 24.5,
@@ -22037,7 +22037,7 @@
       "record_origin": "TFDA 官方核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱或營養失衡者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 252 kcal、蛋白質 11.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 17.9,
         "fat_pct": 29.7,
@@ -22175,7 +22175,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌或流質飲食者；無法正常攝食者；需病後調養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 253 kcal；蛋白質 10.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.4,
         "fat_pct": 32.1,
@@ -22307,7 +22307,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "慢性阻塞性肺疾病、肺功能不良者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 251 kcal；蛋白質 10.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 45,
@@ -22445,7 +22445,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 34,
@@ -22571,7 +22571,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需流質飲食者；咀嚼或吞嚥困難者；病後調養者；體質虛弱或營養失衡者；進食困難或營養攝取不足者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.1,
         "fat_pct": 29.5,
@@ -22699,7 +22699,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差無法從日常飲食中得到足夠營養補充者；病後調養者；流質／管灌飲食者；咀嚼／吞嚥困難者；牙科治療者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.7 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.1,
         "fat_pct": 27.7,
@@ -22820,7 +22820,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "營養不良之第二型糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal、蛋白質 12 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 34.5,
@@ -22951,7 +22951,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良或營養攝取不足者；營養不良者；第二型糖尿病患者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal、蛋白質 12 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 34.5,
@@ -23069,7 +23069,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "營養不良之第二型糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal、蛋白質 12 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 34.5,
@@ -23201,7 +23201,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 33.8,
@@ -23318,7 +23318,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食獲取足夠營養者；體質虛弱者；無法正常進食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal；蛋白質 10.6 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 29,
@@ -23454,7 +23454,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌、流質飲食者；營養不良、營養失衡者；口腔或上消化道部位手術者；病後或體質虛弱之調養者；長期營養攝取不足者；食慾差、厭食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 252 kcal、蛋白質 8.8 g、膳食纖維 0.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 34,
@@ -23590,7 +23590,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者；胃口不好者；需營養補充者；病後或體質虛弱者；營養狀況需調整者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 270 kcal、蛋白質 11 g、膳食纖維 2.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.31,
         "fat_pct": 30.02,
@@ -23726,7 +23726,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者；胃口不好者；需營養補充者；病後或體質虛弱者；營養狀況需調整者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 270 kcal、蛋白質 11 g、膳食纖維 2.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.31,
         "fat_pct": 30.02,
@@ -23861,7 +23861,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌、流質飲食者；病後或體質虛弱之調養；長期營養攝取不足者；口腔或上消化道部位手術者；營養不良、營養失衡者；食慾差、厭食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 250 kcal；蛋白質 10.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 30.8,
@@ -23986,7 +23986,7 @@
         "管灌營養"
       ],
       "applicable_population": "營養不良病患",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示胜肽配方；每份 670 kcal；蛋白質 33.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示胜肽配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 25,
@@ -24118,7 +24118,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "流質飲食或一般管灌飲食者；無法經正常飲食攝取足夠熱量及營養者；老年人或體質虛弱需營養補充者；病後營養補充者；無法正常進食者（牙科手術、厭食者）",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.1 g、膳食纖維 2.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.1,
         "fat_pct": 32.5,
@@ -24254,7 +24254,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "糖尿病病人",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含纖／高纖特色；每份 100 kcal、蛋白質 5.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 34,
@@ -24382,7 +24382,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良患者；咀嚼困難、牙齒治療、進食量不足者；病後調養者；流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 254 kcal、蛋白質 9.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 28,
@@ -24508,7 +24508,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "口飲或管灌均適用、奶素可食；體質虛弱、食慾差、營養不良患者；咀嚼困難、牙齒治療、進食量不足者；病後調養者；流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 254 kcal、蛋白質 9.6 g、膳食纖維 2.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 28,
@@ -24646,7 +24646,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "咀嚼困難者；開刀後調養者；病後調養者；營養不良者；銀髮族；體質虛弱者；胃腸障礙者；流質飲食者；管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 254 kcal、蛋白質 21 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 28,
@@ -24783,7 +24783,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；血糖代謝異常者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal；蛋白質 10.8 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 27,
@@ -24902,7 +24902,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病人；血糖代謝異常之病人；低 GI 飲食需求者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 237 kcal、蛋白質 11.9 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 38,
@@ -25036,7 +25036,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病人；血糖代謝異常之病人；低 GI 飲食需求者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 237 kcal、蛋白質 11.9 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 38,
@@ -25170,7 +25170,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病人；血糖代謝異常之病人；低 GI 飲食需求者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 237 kcal；蛋白質 11.9 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 38,
@@ -25302,7 +25302,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從正常飲食中獲得足夠熱量之患者；營養不良、營養失衡或虛弱之患者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 10 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 28.8,
@@ -25420,7 +25420,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需高營養密度補充者；需管灌、流質飲食者；病後或體質虛弱之調養；營養不良、營養失衡者；長期營養攝取不足者；口腔或上消化道部位手術者；食慾差、厭食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色；每份 98 kcal、蛋白質 5.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色",
       "energy_distribution": {
         "protein_pct": 24,
         "fat_pct": 23,
@@ -25548,7 +25548,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 330 kcal；蛋白質 20 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 24.34,
         "fat_pct": 28.89,
@@ -25680,7 +25680,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "日常飲食無法得到足夠營養者；營養失衡需額外補充者；需要採用流質飲食或管灌飲食者；無法正常進食者（如牙科手術後）；咀嚼能力不良需補充營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal；蛋白質 9.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 15.5,
         "fat_pct": 34.1,
@@ -25814,7 +25814,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；營養不良、營養失衡虛弱者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 9.4 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 28.8,
@@ -25934,7 +25934,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；營養不良、營養失衡虛弱者；體質虛弱需營養補充者；食慾差、咀嚼吞嚥困難者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 250 kcal、蛋白質 9.4 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 28.8,
@@ -26068,7 +26068,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱或營養失衡者；病後調養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 101 kcal、蛋白質 3.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 34,
@@ -26184,7 +26184,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "第一型糖尿病人；第二型糖尿病人；血糖代謝異常之病人；需低 GI 飲食之病人",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 100 kcal；蛋白質 5 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 38,
@@ -26319,7 +26319,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "管灌患者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 99 kcal；蛋白質 3.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -26447,7 +26447,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需後續療養者；口服或管灌飲食患者；咀嚼功能不佳者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 251 kcal；蛋白質 10.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 32,
@@ -26576,7 +26576,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者；需高熱量或濃縮營養補充者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 450 kcal、蛋白質 20.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 47,
@@ -26686,7 +26686,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者；需管灌飲食者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 450 kcal；蛋白質 20.1 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 47,
@@ -26801,7 +26801,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者；需管灌飲食者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 425 kcal；蛋白質 19.1 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 48,
@@ -26916,7 +26916,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "慢性腎臟病未透析者；未接受透析之腎臟病患者；慢性腎臟病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 425 kcal；蛋白質 10.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 10,
         "fat_pct": 48,
@@ -27033,7 +27033,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "慢性腎臟病未透析者；需管灌飲食者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 498 kcal；蛋白質 12.5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 48,
@@ -27147,7 +27147,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；病後調養者；體質虛弱或營養失衡者；營養不良者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9.4 g、膳食纖維 0 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -27267,7 +27267,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或攝食不便者；需採取流質飲食或管灌飲食者；無法正常進食者，包括外科手術後、咀嚼不便或厭食者；年長或體質虛弱者；病後調養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 103 kcal；蛋白質 4.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29.5,
@@ -27394,7 +27394,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "咀嚼或吞嚥困難者；手術前後、傷口或肌肉營養支持需求者；營養不良者；體質虛弱或營養失衡者；進食困難或營養攝取不足者；病後調養者；需流質飲食者；需管灌或腸道營養者；手術前後營養支持需求者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 201 kcal、蛋白質 8.1 g、膳食纖維 1.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29.5,
@@ -27517,7 +27517,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者；需管灌飲食者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 425 kcal；蛋白質 19.1 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 48,
@@ -27629,7 +27629,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或攝食不便者；需採取流質飲食或管灌飲食者；年長或體質虛弱者；病後調養者；無法正常進食者（如牙科手術後、咀嚼不便、厭食等）",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 111 kcal；蛋白質 3.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29.5,
@@ -27766,7 +27766,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱或營養失衡者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 9.3 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.9,
         "fat_pct": 25.9,
@@ -27883,7 +27883,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；食慾不振或進食量受限者；病後調養者；體質虛弱或營養失衡者；食慾不振者；需管灌或腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 200 kcal、蛋白質 7.9 g、膳食纖維 2.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 28,
@@ -28004,7 +28004,7 @@
         "兒童營養"
       ],
       "applicable_population": "兒童營養補充需求者；需管灌飲食者；需管灌或腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 226 kcal、蛋白質 6.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 12,
         "fat_pct": 35,
@@ -28119,7 +28119,7 @@
         "兒童營養"
       ],
       "applicable_population": "兒童營養補充需求者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 226 kcal、蛋白質 6.7 g、膳食纖維 1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 12,
         "fat_pct": 35,
@@ -28234,7 +28234,7 @@
         "兒童營養"
       ],
       "applicable_population": "兒童營養補充需求者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 226 kcal、蛋白質 6.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 12,
         "fat_pct": 35,
@@ -28351,7 +28351,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間之患者；因治療副作用而食慾不振、噁心、腹瀉、口腔或咽喉不適而影響進食者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 280 kcal、蛋白質 16.1 g、膳食纖維 6 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 23,
         "fat_pct": 19,
@@ -28481,7 +28481,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良患者；咀嚼或吞嚥困難、牙科治療者；病後調養者；流質或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 96 kcal；蛋白質 3.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15.5,
         "fat_pct": 27.1,
@@ -28610,7 +28610,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "口飲或管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 251 kcal、蛋白質 7.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.1,
         "fat_pct": 27.8,
@@ -28742,7 +28742,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食獲得足夠營養者；食慾差者；病後或體質虛弱需補充營養或增加體力者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 203 kcal、蛋白質 7.5 g、膳食纖維 2.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 25,
@@ -28861,7 +28861,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "慢性腎臟病者；糖尿病腎病變者；需口飲或管灌之慢性腎臟病者；慢性腎衰竭（未洗腎）；飲食需限制蛋白質者；飲食需限制磷、鉀者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；品名明示低蛋白特色；每份 100 kcal、蛋白質 1.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；品名明示低蛋白特色",
       "energy_distribution": {
         "protein_pct": 6.5,
         "fat_pct": 41,
@@ -28979,7 +28979,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良、營養失衡虛弱者；需管灌飲食者；食慾差、厭食者；咀嚼困難者；口腔或上消化道部位手術者；需流質飲食者",
-      "features": "劑型未標示；TFDA 分類：營養均衡完整配方；每份 125 kcal；蛋白質 4.7 g",
+      "features": "劑型未標示；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -29113,7 +29113,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；需管灌飲食者；血糖代謝異常者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal；蛋白質 12.5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 40,
@@ -29229,7 +29229,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色；每份 253 kcal、蛋白質 10.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示高熱量／濃縮特色",
       "energy_distribution": {
         "protein_pct": 16.5,
         "fat_pct": 29.5,
@@ -29349,7 +29349,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 300 kcal、蛋白質 20 g、膳食纖維 0.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 27,
         "fat_pct": 40,
@@ -29445,7 +29445,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 300 kcal、蛋白質 20 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 27,
         "fat_pct": 40,
@@ -29552,7 +29552,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 300 kcal、蛋白質 20 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 27,
         "fat_pct": 40,
@@ -29659,7 +29659,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 300 kcal、蛋白質 20 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 27,
         "fat_pct": 40,
@@ -29785,7 +29785,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "慢性腎臟病未透析者；需管灌飲食者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 400 kcal、蛋白質 6 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 6,
         "fat_pct": 40,
@@ -29904,7 +29904,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "慢性腎臟病透析（洗腎）患者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 126 kcal、蛋白質 5.7 g、膳食纖維 2.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 26,
@@ -30038,7 +30038,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "化學及放射治療之癌症患者；癌症患者之惡病質或體重下降者；癌症手術前後傷口恢復者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 361.7 kcal、蛋白質 22.5 g、膳食纖維 2.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 25,
         "fat_pct": 24,
@@ -30176,7 +30176,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "化學及放射治療之癌症患者；癌症患者之惡病質或體重下降者；癌症手術前後傷口恢復者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 361.7 kcal；蛋白質 22.5 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 25,
         "fat_pct": 24,
@@ -30312,7 +30312,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "經醫師判定為體重過重者，或因其他疾病需控制體重之病患",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 240 kcal、蛋白質 9.2 g、膳食纖維 5.3 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 15.4,
         "fat_pct": 22.2,
@@ -30440,7 +30440,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 370 kcal、蛋白質 19.7 g、膳食纖維 2.5 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 21.3,
         "fat_pct": 25.3,
@@ -30564,7 +30564,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "急性腎臟病患者；慢性腎臟病患者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 425 kcal；蛋白質 10.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 9.9,
         "fat_pct": 47.9,
@@ -30698,7 +30698,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者；糖尿病或血糖代謝異常者；需管灌飲食者；需管灌或腸道營養者；需低 GI／低 GL 飲食者；糖尿病患者；慢性腎臟病患者；腎臟移植者；需限制鈉、鉀、磷或水分攝取者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 425 kcal；蛋白質 19.1 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 48,
@@ -30823,7 +30823,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "手術前後、病中病後調養的病人；放射治療、化學治療的病人；治療前後及追蹤期間有厭食、三餐攝取不足的病人；因惡病質而導致熱量及蛋白質缺乏的病人",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 126 kcal",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 21,
         "fat_pct": 18.2,
@@ -30952,7 +30952,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "重傷、治療及手術，腸胃道功能受損吸收不良者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 310 kcal、蛋白質 15.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 13.1,
@@ -31080,7 +31080,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "慢性腎臟病人；需限制蛋白質飲食計畫者；需限制鈉、鉀、磷飲食計畫者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 103 kcal；蛋白質 0.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 1.6,
         "fat_pct": 36.9,
@@ -31218,7 +31218,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者；血糖代謝異常者；高血糖者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 174 kcal；蛋白質 8.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 19,
         "fat_pct": 27,
@@ -31345,7 +31345,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "手術前後、傷口或肌肉營養支持需求者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.5 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29,
@@ -31458,7 +31458,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者；需採一般管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 256 kcal、蛋白質 12.9 g、膳食纖維 0 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 35,
@@ -31596,7 +31596,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者；血糖代謝異常之病患；需低 GI、低 GL 飲食之病患",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 258 kcal、蛋白質 12.5 g、膳食纖維 5.3 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 19.41,
         "fat_pct": 47.52,
@@ -31732,7 +31732,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱者；營養不良或攝食不便者；須採流質飲食或管灌飲食者；無法正常進食者（如咀嚼不便、厭食等）",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.7,
         "fat_pct": 32.4,
@@ -31865,7 +31865,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 425 kcal；蛋白質 19.2 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 48,
@@ -31978,7 +31978,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養補充、虛弱體質、病後補養、無法從日常生活飲食中得到足夠營養者（例如咀嚼不便、進食量減少、牙科手術後等）",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 11.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.9,
         "fat_pct": 28.9,
@@ -32106,7 +32106,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需營養補充者；虛弱體質者；病後補養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 11.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.9,
         "fat_pct": 28.9,
@@ -32250,7 +32250,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；需管灌飲食者；手術前後、傷口或肌肉營養支持需求者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 353 kcal",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 24,
         "fat_pct": 35,
@@ -32389,7 +32389,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良者；口飲或管灌飲食病人；咀嚼或吞嚥困難病人",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 226 kcal、蛋白質 12 g、膳食纖維 3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 21.2,
         "fat_pct": 29.3,
@@ -32525,7 +32525,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "糖尿病病人",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 301 kcal；蛋白質 15.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 34,
@@ -32644,8 +32644,8 @@
       "disease_tags": [
         "慢性腎臟病（未透析）"
       ],
-      "applicable_population": "慢性腎臟病未透析者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 425 kcal；蛋白質 10.6 g",
+      "applicable_population": "腎病3b-5期患者",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 10,
         "fat_pct": 48,
@@ -32758,7 +32758,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；體質虛弱需營養補充者；進食受限或吞嚥困難者；咀嚼功能不佳者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 9.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -32888,7 +32888,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "放射治療、化學治療者；需高熱量、濃縮熱量及限水者；惡病質、體重減輕、肌肉質量下降、食慾不振者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 375 kcal；蛋白質 19.7 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 21,
         "fat_pct": 25,
@@ -33020,7 +33020,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "因腫瘤癌症引發營養不良、體重下降、惡病質病人；放射、化學治療之營養不良病人；因腫瘤癌症引發血糖異常需低 GI 飲食者或需管灌、流質飲食者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 68 kcal",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 23,
         "fat_pct": 25,
@@ -33151,7 +33151,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；糖尿病或血糖代謝異常者；營養不良或營養攝取不足者；營養不良者；需管灌或腸道營養者；需低 GI／低 GL 飲食者；癌症治療或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 290 kcal；蛋白質 16.9 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 23,
         "fat_pct": 25,
@@ -33270,7 +33270,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；病後調養者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 252 kcal、蛋白質 10.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 30.1,
@@ -33389,7 +33389,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體力虛弱之患者；營養不良之患者；無法從日常生活飲食中得到足夠營養之患者（例如牙科手術後、咀嚼不便、年老吸收不良或進食量減少、腸胃疾病）；病後調養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 230 kcal、蛋白質 8.6 g、膳食纖維 2.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.9,
         "fat_pct": 29.4,
@@ -33516,7 +33516,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法由日常飲食獲得足夠營養、需額外營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色；每份 230 kcal、蛋白質 8.6 g、膳食纖維 2.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示低糖／減糖／無糖特色",
       "energy_distribution": {
         "protein_pct": 14.9,
         "fat_pct": 29.4,
@@ -33645,7 +33645,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需經醫師或營養師指導，以本品取代正餐或作為一餐之營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 263 kcal",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 23.6,
@@ -33771,7 +33771,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需經醫師或營養師指導，以本品取代正餐或作為一餐之營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 263 kcal",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 23.6,
@@ -33899,7 +33899,7 @@
         "管灌營養"
       ],
       "applicable_population": "需短期或長期管灌飲食者；胃腸道灌食者；有營養不良風險者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 256 kcal；蛋白質 10.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.3,
         "fat_pct": 30,
@@ -34033,7 +34033,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "透析（洗腎）病人；需限制鉀、鈉飲食之透析病人",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 200 kcal、蛋白質 9.7 g、膳食纖維 3.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 19.4,
         "fat_pct": 34.7,
@@ -34171,7 +34171,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或營養攝取不足者；體質虛弱或營養失衡者；營養不良者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 28.8,
@@ -34285,7 +34285,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 252 kcal、蛋白質 10.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29.3,
@@ -34401,7 +34401,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "採用胃管灌、鼻胃管灌、胃造口等短期或長期需要管灌者；無法正常咀嚼、吞嚥者；管灌之營養不良患者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 268 kcal；蛋白質 10.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15.2,
         "fat_pct": 29.6,
@@ -34535,7 +34535,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需使用流質或管灌飲食者；全流或半流飲食者；營養不良者；咀嚼困難者；食慾差或厭食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 100 kcal、蛋白質 4.2 g、膳食纖維 0.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 32,
@@ -34670,7 +34670,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中獲得足夠營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 251 kcal；蛋白質 10.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 34,
@@ -34803,7 +34803,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "未洗腎之慢性腎臟病者；需限制磷、鈉、鉀及水分攝取者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低蛋白特色；每份 425 kcal；蛋白質 10 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示低蛋白特色",
       "energy_distribution": {
         "protein_pct": 9.4,
         "fat_pct": 45.7,
@@ -34935,7 +34935,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌或流質飲食者；病後需營養補充者；營養失衡虛弱者；食慾差、咀嚼或吞嚥困難者；無法經正常飲食獲取足夠營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 300 kcal；蛋白質 10.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 30,
@@ -35065,7 +35065,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；血糖代謝異常者；需低 GI／低 GL 飲食者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal、膳食纖維 4.3 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 38,
@@ -35179,7 +35179,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；血糖代謝異常者；需低 GI／低 GL 飲食者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal、膳食纖維 4.3 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 38,
@@ -35293,7 +35293,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病病人；血糖代謝異常之病人；需要低 GI 飲食之病人",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 250 kcal、膳食纖維 4.3 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 38,
@@ -35411,7 +35411,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者；血糖代謝異常者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 303 kcal、蛋白質 15.1 g、膳食纖維 4.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 33,
@@ -35545,7 +35545,7 @@
         "兒童營養"
       ],
       "applicable_population": "1–9 歲腸胃道消化吸收不良兒童",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；品名明示胜肽配方；每份 255 kcal；蛋白質 7.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；品名明示胜肽配方",
       "energy_distribution": {
         "protein_pct": 12,
         "fat_pct": 34,
@@ -35681,7 +35681,7 @@
         "管灌營養"
       ],
       "applicable_population": "灌飲食者（如鼻胃管灌、鼻腸管灌、胃造口灌食）；進食量有限者或進食有困難者；需使用流質飲食者（如食道狹窄或由清流進展至正常飲食）；需經腸道補充營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低渣配方；每份 251 kcal；蛋白質 8.8 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示低渣配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 29.6,
@@ -35819,7 +35819,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "第一型糖尿病人；第二型糖尿病人；血糖代謝異常之病人",
-      "features": "劑型未標示；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 254 kcal；蛋白質 12 g",
+      "features": "劑型未標示；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 19,
         "fat_pct": 50,
@@ -35951,7 +35951,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；無法經正常飲食攝取足夠熱量及營養者；老年人或體質虛弱需營養補充者；無法正常進食者（牙科手術、咀嚼不良、厭食者）",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.5,
         "fat_pct": 34.8,
@@ -36080,7 +36080,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "癌症治療期間或腫瘤相關營養不良者；需管灌或腸道營養者；癌症治療或腫瘤相關營養不良者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 280 kcal；蛋白質 14.6 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 21,
         "fat_pct": 18,
@@ -36178,7 +36178,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體力虛弱之患者；營養不良之患者；無法從日常生活飲食中得到足夠營養之患者（例如牙科手術後、咀嚼不便、年老吸收不良或進食量減少、腸胃疾病）；病後調養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 230 kcal、蛋白質 8.6 g、膳食纖維 2.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.9,
         "fat_pct": 29.4,
@@ -36312,7 +36312,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "管灌族群",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal、蛋白質 10.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.2,
         "fat_pct": 28.1,
@@ -36426,7 +36426,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌、流質飲食者；營養不良、營養失衡者；口腔或上消化道部位手術者；病後或體質虛弱之調養者；長期營養攝取不足者；食慾差、厭食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色；每份 100 kcal、蛋白質 4.2 g、膳食纖維 1.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 29.4,
@@ -36549,7 +36549,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；病後調養者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 8.2 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 29.5,
@@ -36666,7 +36666,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、營養不良之患者；需流質或管灌飲食者；咀嚼或吞嚥困難、牙科治療者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal；蛋白質 10.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 29.5,
@@ -36804,7 +36804,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良之患者；流質或管灌飲食者；咀嚼或吞嚥困難、牙科治療者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 249 kcal；蛋白質 10.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 29.5,
@@ -36947,7 +36947,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需長期安養之管灌飲食者（如鼻胃管灌、鼻腸管灌、胃造口灌食）；營養高危群之管灌患者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；品名明示高熱量／濃縮特色；每份 301 kcal、蛋白質 13.9 g、膳食纖維 5.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；品名明示高熱量／濃縮特色",
       "energy_distribution": {
         "protein_pct": 18.4,
         "fat_pct": 29,
@@ -37076,7 +37076,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "接受透析／洗腎治療者；慢性腎臟病患者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 506 kcal；蛋白質 23 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 45,
@@ -37196,7 +37196,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病者；需低 GI 飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 250 kcal、蛋白質 12 g、膳食纖維 5.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 19.2,
         "fat_pct": 33.8,
@@ -37331,7 +37331,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者；管灌患者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 270 kcal、蛋白質 15 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 22,
         "fat_pct": 43,
@@ -37463,7 +37463,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "依醫療專業人員評估需使用特定配方者；營養不良者；消化吸收功能不良者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；品名明示蛋白質強化／特定蛋白組合；每份 251.8 kcal、蛋白質 23 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 37,
         "fat_pct": 34,
@@ -37588,7 +37588,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；食慾不振或進食量受限者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.1,
         "fat_pct": 27.7,
@@ -37705,7 +37705,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需流質或管灌飲食者；體質虛弱、食慾差且無法從日常飲食中獲得足夠營養補充者；病後調養者；咀嚼或吞嚥困難、牙科治療者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal；蛋白質 10.7 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17.1,
         "fat_pct": 27.7,
@@ -37839,7 +37839,7 @@
         "管灌營養"
       ],
       "applicable_population": "一般管灌病患；進食受限或吞嚥困難病患；有營養不良風險之病患",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 500 kcal、蛋白質 17 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -37955,7 +37955,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良者；營養不良、營養失衡虛弱者；無法正常進食、進食困難或進食量有限者（牙科手術、咀嚼不便、吞嚥困難、厭食者）；一般管灌飲食病人",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9.3 g、膳食纖維 4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 26,
@@ -38081,7 +38081,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養素者；使用流質或管灌飲食者；營養不良者；身體虛弱者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 203 kcal、蛋白質 8.4 g、膳食纖維 3.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 28,
@@ -38213,7 +38213,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從正常飲食中獲得足夠熱量之患者；營養不良、營養失衡虛弱之患者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9.3 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.9,
         "fat_pct": 25.9,
@@ -38345,7 +38345,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌或流質飲食者；營養不良或營養失衡者；口腔或上消化道部位手術者；病後或體質虛弱之調養者；長期營養攝取不足者；食慾差或厭食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 303 kcal、蛋白質 12.6 g、膳食纖維 4.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 31.4,
@@ -38478,7 +38478,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "使用流質或管灌飲食者；身體虛弱者；營養不良者；營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 100 kcal、蛋白質 4.1 g、膳食纖維 1.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.4,
         "fat_pct": 30.8,
@@ -38611,7 +38611,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "進食量有限之中老年人者；長期灌食者；病後調養者；營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 103 kcal、蛋白質 3.6 g、膳食纖維 1.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 34,
@@ -38741,7 +38741,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "使用流質或管灌飲食的病人；身體虛弱者；營養不良者；營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 100 kcal、蛋白質 3.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.1,
         "fat_pct": 34,
@@ -38856,7 +38856,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "病後或體虛調養者；無法正常飲食或進食困難者；需流質飲食或進行管灌者；無法從日常飲食獲得足夠營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9 g、膳食纖維 4.8 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.5,
         "fat_pct": 27.5,
@@ -38982,7 +38982,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；食慾不振或進食量受限者；需高熱量或濃縮營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 301 kcal、蛋白質 13.9 g、膳食纖維 5.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 18.2,
         "fat_pct": 29,
@@ -39097,7 +39097,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者；使用流質或管灌飲食者；身體虛弱者；營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 98 kcal、蛋白質 3.5 g、膳食纖維 0.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 34,
@@ -39223,7 +39223,7 @@
         "慢性腎臟病（未透析）"
       ],
       "applicable_population": "未洗腎之腎臟病患者；慢性腎臟病患者；糖尿病腎病變患者；腎衰竭患者；尿毒症患者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示低蛋白特色；每份 100 kcal；蛋白質 2.4 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示低蛋白特色",
       "energy_distribution": {
         "protein_pct": 9.4,
         "fat_pct": 35,
@@ -39354,7 +39354,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養失衡虛弱者；病後須營養補充者；咀嚼或吞嚥困難之管灌飲食患者或全流、半流飲食患者；進食量有限之中老年人患者（特殊疾病患者不適用）",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 103 kcal；蛋白質 4.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.1,
         "fat_pct": 33.6,
@@ -39482,7 +39482,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "管灌飲食者；全流或半流飲食者；營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色；每份 98 kcal；蛋白質 4.1 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 30.4,
@@ -39606,7 +39606,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者；身體虛弱者；一般管灌或流質飲食者；營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 100 kcal、蛋白質 4.2 g、膳食纖維 2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 29,
@@ -39738,7 +39738,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或營養攝取不足之成人",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 270 kcal、蛋白質 11 g、膳食纖維 2.5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.3,
         "fat_pct": 30,
@@ -39870,7 +39870,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從正常飲食中獲得足夠熱量或營養素者；食慾差者；營養失衡、虛弱者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 12 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 25,
         "fat_pct": 24,
@@ -39988,7 +39988,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中得到足夠營養補充者；體質虛弱者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 123 kcal、蛋白質 5 g、膳食纖維 1.1 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.3,
         "fat_pct": 30,
@@ -40124,7 +40124,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "病後補養者；口飲或管灌飲食患者；咀嚼功能不佳者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.4 g、膳食纖維 2.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 32,
@@ -40255,7 +40255,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良或攝食不便者；需流質飲食或管灌飲食者；體質虛弱需調養者；無法正常進食者；咀嚼不便或吞嚥困難者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 10.6 g、膳食纖維 1.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.9,
         "fat_pct": 33.1,
@@ -40381,7 +40381,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良或營養攝取不足者；營養不良者；第二型糖尿病患者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 237 kcal；蛋白質 11.8 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 34.5,
@@ -40499,7 +40499,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良者；第二型糖尿病患者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal；蛋白質 12 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 34.5,
@@ -40611,7 +40611,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；營養不良者；第二型糖尿病患者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 235 kcal、蛋白質 12 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20.4,
         "fat_pct": 34.5,
@@ -40733,7 +40733,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良之患者；流質或管灌飲食者；咀嚼或吞嚥困難、牙科治療者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 8.2 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 29.5,
@@ -40870,7 +40870,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；病後調養者；體質虛弱或營養失衡者；營養不良者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 249 kcal；蛋白質 10.4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 29.5,
@@ -40986,7 +40986,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病或血糖代謝異常者；第一型糖尿病患者；第二型糖尿病患者；需低 GI／低 GL 飲食者；糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 191 kcal、蛋白質 9.3 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 19.43,
         "fat_pct": 31.77,
@@ -41103,7 +41103,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱、食慾差、營養不良之患者；需流質或管灌飲食者；咀嚼或吞嚥困難、牙科治療者；病後調養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal、蛋白質 10.5 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 29.5,
@@ -41185,22 +41185,22 @@
     },
     {
       "serving": {
-        "amount": 237,
+        "amount": 79,
         "unit": "mL"
       },
       "per_serving": {
-        "saturated_fat_g": 0.9,
-        "protein_g": 12,
-        "fiber_g": 2.4,
-        "energy_kcal": 236,
-        "sodium_mg": 330,
-        "carbohydrate_g": 28,
-        "fat_g": 9,
+        "saturated_fat_g": 0.3,
+        "protein_g": 4,
+        "fiber_g": 0.8,
+        "energy_kcal": 78.8,
+        "sodium_mg": 110,
+        "carbohydrate_g": 9.3,
+        "fat_g": 3,
         "trans_fat_g": 0,
         "sugar_g": 0,
         "lactose_g": 0,
-        "potassium_mg": 370,
-        "phosphorus_mg": 250
+        "potassium_mg": 123,
+        "phosphorus_mg": 83
       },
       "per_100": {
         "saturated_fat_g": 0.4,
@@ -41237,7 +41237,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者；血糖代謝異常者；高血糖者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 236 kcal；蛋白質 12 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 34,
@@ -41267,7 +41267,7 @@
           "reason": "TFDA 核准標籤產品正面特別強調"
         },
         {
-          "name": "無糖及 28 種維生素礦物質",
+          "name": "無糖及 29 種維生素礦物質",
           "reason": "TFDA 核准標籤產品正面特別強調"
         }
       ],
@@ -41293,7 +41293,7 @@
       },
       "osmolality_status": "已核對（TFDA 核准標示）",
       "tfda_label_override": {
-        "checked_at": "2026-07-18",
+        "checked_at": "2026-07-21",
         "exact_product_permit": "1056047045",
         "exact_fields": [
           "serving",
@@ -41369,7 +41369,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需流質飲食或管灌飲食者；營養不良者；虛弱體質者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 127 kcal；蛋白質 4.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 33.6,
@@ -41492,7 +41492,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色；每份 252 kcal、蛋白質 12.5 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 19.8,
         "fat_pct": 33.9,
@@ -41624,7 +41624,7 @@
         "兒童營養"
       ],
       "applicable_population": "兒童營養補充需求者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 221 kcal、蛋白質 6.6 g、膳食纖維 1.6 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 12,
         "fat_pct": 34,
@@ -41739,7 +41739,7 @@
         "糖尿病／血糖管理"
       ],
       "applicable_population": "糖尿病患者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含鉻特色；每份 128 kcal；蛋白質 6.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 19.2,
         "fat_pct": 31.7,
@@ -41867,7 +41867,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌、流質飲食者；營養不良、營養失衡者；口腔或上消化道部位手術者；病後或體質虛弱之調養者；長期營養攝取不足者；食慾差、厭食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 251 kcal、蛋白質 10.4 g、膳食纖維 3.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.6,
         "fat_pct": 31.4,
@@ -41999,7 +41999,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "營養不良者；需一般營養補充者；病後需營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 240 kcal、蛋白質 9.4 g、膳食纖維 2.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 31,
@@ -42126,7 +42126,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "咀嚼功能不佳者；口飲或管灌者；奶素者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 250 kcal、蛋白質 9.8 g、膳食纖維 2.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 32,
@@ -42252,7 +42252,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "食慾不振或進食量受限者；病後調養者；中老年／高齡營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 103 kcal；蛋白質 3.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14,
         "fat_pct": 34,
@@ -42374,7 +42374,7 @@
         "癌症／腫瘤"
       ],
       "applicable_population": "營養不良、需完整營養素之癌症患者；蛋白質營養不良或衰弱者；因癌症治療副作用導致限制攝取流質食物者",
-      "features": "粉劑沖調；TFDA 分類：營養調整完整配方；每份 302 kcal；蛋白質 18.9 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 25,
         "fat_pct": 18.3,
@@ -42508,7 +42508,7 @@
         "兒童營養"
       ],
       "applicable_population": "1–10 歲營養攝取不足之孩童",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 257 kcal；蛋白質 7.6 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 12,
         "fat_pct": 35,
@@ -42640,7 +42640,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；營養不良或營養攝取不足者；體質虛弱或營養失衡者；需管灌或腸道營養者；手術前後營養支持需求者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；每份 125 kcal；蛋白質 6.3 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 22,
@@ -42762,7 +42762,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；手術前後、傷口或肌肉營養支持需求者；體質虛弱或營養失衡者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色；每份 250 kcal、蛋白質 12.5 g、膳食纖維 3.7 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 22,
@@ -42885,7 +42885,7 @@
         "兒童營養"
       ],
       "applicable_population": "兒童營養補充需求者；需管灌飲食者；手術前後、傷口或肌肉營養支持需求者；需管灌或腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 49 kcal；蛋白質 1.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 12,
         "fat_pct": 35,
@@ -43007,7 +43007,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "銀髮族；無法從日常飲食中獲得足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 264 kcal、蛋白質 10.5 g、膳食纖維 2.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15.9,
         "fat_pct": 28.89,
@@ -43141,7 +43141,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "急性或慢性腎衰竭之透析病人；需低鉀、低磷、高蛋白飲食計畫者",
-      "features": "粉劑沖調；TFDA 分類：營養調整補充配方；每份 104 kcal、蛋白質 8.4 g、膳食纖維 1.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 32.5,
         "fat_pct": 30.3,
@@ -43269,7 +43269,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；體質虛弱或營養失衡者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 253 kcal；蛋白質 9.3 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 32,
@@ -43384,7 +43384,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 253 kcal、蛋白質 9.3 g、膳食纖維 0 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 32,
@@ -43495,7 +43495,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需一般管灌飲食者；無法經正常飲食攝取足夠熱量及營養者；體質虛弱需營養補充者；食慾差者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 453 kcal、蛋白質 25 g、膳食纖維 1.25 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 22,
         "fat_pct": 29,
@@ -43623,7 +43623,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "洗腎之營養不良患者；飲食需限制磷、鈉、鉀及水分攝取者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 475 kcal；蛋白質 21.4 g",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 45,
@@ -43755,7 +43755,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從正常飲食中獲得足夠熱量或營養素之病人；營養失衡或體質虛弱者；食慾差者；病後調養者；咀嚼功能不佳者；須管灌飲食者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 125 kcal、蛋白質 4.7 g、膳食纖維 1.8 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 30,
@@ -43883,7 +43883,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需流質飲食者；咀嚼或吞嚥困難者；食慾不振或進食量受限者；病後調養者；手術前後、傷口或肌肉營養支持需求者；進食困難或營養攝取不足者；需管灌或腸道營養者；手術前後營養支持需求者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 239 kcal；蛋白質 10.2 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 30,
@@ -44004,7 +44004,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "體質虛弱或營養失衡者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 540 kcal、蛋白質 79 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 29,
@@ -44116,7 +44116,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；營養不良或營養攝取不足者；食慾不振或進食量受限者；體質虛弱或營養失衡者；營養不良者；進食困難或營養攝取不足者；需管灌或腸道營養者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 242 kcal、蛋白質 9 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 14.9,
         "fat_pct": 22.3,
@@ -44235,7 +44235,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中獲得足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 262 kcal、蛋白質 10.5 g、膳食纖維 2.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.04,
         "fat_pct": 29.15,
@@ -44367,7 +44367,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法從日常飲食中獲得足夠營養補充者；體質虛弱者；需要額外營養補充者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；每份 262 kcal、蛋白質 10.5 g、膳食纖維 2.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 16.04,
         "fat_pct": 29.15,
@@ -44496,7 +44496,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；體質虛弱需營養補充者；進食量受限或需額外營養補充之患者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 252 kcal、蛋白質 13.8 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 21.9,
         "fat_pct": 27.1,
@@ -44617,7 +44617,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；病後調養者；手術前後、傷口或肌肉營養支持需求者；體質虛弱或營養失衡者；需管灌或腸道營養者；手術前後營養支持需求者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 256 kcal；蛋白質 8.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 16.8,
         "fat_pct": 30,
@@ -44734,7 +44734,7 @@
         "透析／洗腎"
       ],
       "applicable_population": "腎臟病目前有在進行血液透析之患者",
-      "features": "液態即飲；TFDA 分類：營養調整補充配方；每份 461 kcal、蛋白質 21 g、膳食纖維 3 g",
+      "features": "液態即飲；TFDA 分類：營養調整補充配方",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 48,
@@ -44862,7 +44862,7 @@
       "record_origin": "TFDA 核准標示",
       "disease_tags": [],
       "applicable_population": "需管灌飲食者；需管灌或腸道營養者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 250 kcal、蛋白質 9.7 g、膳食纖維 3.5 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 15.5,
         "fat_pct": 34.1,
@@ -44976,19 +44976,20 @@
       "disease_tags": [
         "慢性腎臟病（未透析）"
       ],
-      "applicable_population": "慢性腎臟病未透析者",
-      "features": "劑型未標示；TFDA 分類：營養調整完整配方；每份 446 kcal、蛋白質 10.8 g、膳食纖維 5.2 g",
+      "applicable_population": "需流質或管灌飲食之慢性腎臟病患者；需高熱量、低蛋白飲食者；需限制鈉、磷、鉀飲食者",
+      "features": "劑型未標示；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 9.7,
-        "fat_pct": 45.3,
-        "carbohydrate_pct": 45,
-        "method": "TFDA 核准附件目前無可用檔案；依正式產品標籤補入"
+        "fat_pct": 45.4,
+        "carbohydrate_pct": 42.6,
+        "fiber_pct": 2.3,
+        "method": "TFDA 核准附件目前無可用檔案；依補體素慎選本產品正式標籤補入"
       },
       "numeric_value_count": 12,
-      "applicable_population_raw": "慢性腎臟病未透析者",
+      "applicable_population_raw": "需流質或管灌飲食之慢性腎臟病患者；需高熱量、低蛋白飲食者；需限制鈉、磷、鉀飲食者",
       "applicable_population_source": {
-        "title": "Costco 台灣－補體素慎選本產品營養標示",
-        "url": "https://www.costco.com.tw/Health-Beauty/Elderly-Care/Nutritional-Drinks/Protison-CKD-Shake-97-Protein-Original-237-ml-X-32-Can/p/139260",
+        "title": "補體素原廠－補體素慎選本產品適用對象",
+        "url": "https://www.smad.com.tw/products/sample-pack-protison-ckd-shake",
         "method": "本產品正式次要來源之適用對象原文核對"
       },
       "osmolality": {
@@ -45016,7 +45017,9 @@
         }
       ],
       "applicable_population_tags": [
-        "慢性腎臟病未透析者"
+        "慢性腎臟病患者",
+        "需高熱量、低蛋白飲食者",
+        "需限制鈉、磷、鉀飲食者"
       ],
       "osmolality_status": "已核對（TFDA 附件缺檔；採本產品正式次要來源）",
       "exact_product_label_override": {
@@ -45095,16 +45098,17 @@
       "disease_tags": [
         "慢性腎臟病（未透析）"
       ],
-      "applicable_population": "慢性腎臟病未透析者",
-      "features": "液態即飲；TFDA 分類：營養調整完整配方；每份 446 kcal、蛋白質 10.8 g、膳食纖維 5.2 g",
+      "applicable_population": "需蛋白質、鈉、磷、鉀飲食管理者；吃不好、食慾差；需濃縮營養補充者；病中後補養",
+      "features": "液態即飲；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 9.7,
-        "fat_pct": 45.3,
-        "carbohydrate_pct": 45,
-        "method": "TFDA 核准附件目前無可用檔案；依正式產品標籤補入"
+        "fat_pct": 45.4,
+        "carbohydrate_pct": 42.6,
+        "fiber_pct": 2.3,
+        "method": "TFDA 核准附件目前無可用檔案；依金補體素慎選本產品正式標籤補入"
       },
       "numeric_value_count": 12,
-      "applicable_population_raw": "慢性腎臟病未透析者",
+      "applicable_population_raw": "需蛋白質、鈉、磷、鉀飲食管理者；吃不好、食慾差；需濃縮營養補充者；病中後補養",
       "applicable_population_source": {
         "title": "富康活力藥局－金補體素慎選本產品資料",
         "url": "https://shop.fu-kang.com/product_detail?product_sn=803",
@@ -45135,7 +45139,10 @@
         }
       ],
       "applicable_population_tags": [
-        "慢性腎臟病未透析者"
+        "需蛋白質、鈉、磷、鉀飲食管理者",
+        "吃不好、食慾差",
+        "需濃縮營養補充者",
+        "病中後補養"
       ],
       "osmolality_status": "已核對（TFDA 附件缺檔；採本產品正式次要來源）",
       "exact_product_label_override": {
@@ -45214,8 +45221,8 @@
       "disease_tags": [
         "慢性腎臟病（未透析）"
       ],
-      "applicable_population": "慢性腎臟病未透析者",
-      "features": "劑型未標示；TFDA 分類：營養調整完整配方；每份 446 kcal、蛋白質 10.8 g、膳食纖維 5.2 g",
+      "applicable_population": "慢性腎臟病（未洗腎）患者",
+      "features": "劑型未標示；TFDA 分類：營養調整完整配方",
       "energy_distribution": {
         "protein_pct": 9.7,
         "fat_pct": 45.4,
@@ -45223,7 +45230,7 @@
         "method": "TFDA 核准附件缺檔；立得康慎選本產品正式資料直接列示"
       },
       "numeric_value_count": 12,
-      "applicable_population_raw": "慢性腎臟病未透析者",
+      "applicable_population_raw": "慢性腎臟病（未洗腎）患者",
       "applicable_population_source": {
         "title": "弘安藥局－立得康慎選本產品資料",
         "url": "https://www.hung-an.com.tw/product_ii.php?id=754",
@@ -45254,7 +45261,7 @@
         }
       ],
       "applicable_population_tags": [
-        "慢性腎臟病未透析者"
+        "慢性腎臟病（未洗腎）患者"
       ],
       "osmolality_status": "已核對（TFDA 附件缺檔；採本產品正式次要來源）",
       "exact_product_label_override": {
@@ -45337,7 +45344,7 @@
       "record_origin": "TFDA 核准附件缺檔／本產品正式產品標示",
       "disease_tags": [],
       "applicable_population": "無法經正常飲食攝取足夠熱量及營養者；營養不良、營養失衡虛弱之患者；管灌飲食者；進食量受限患者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；每份 242 kcal、蛋白質 9 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方",
       "energy_distribution": {
         "protein_pct": 15,
         "fat_pct": 29,
@@ -45480,7 +45487,7 @@
       "record_origin": "TFDA 核准附件缺檔／本產品正式產品標示",
       "disease_tags": [],
       "applicable_population": "無法從正常飲食中攝取足夠熱量及營養者；體質虛弱需營養補充者；食慾差之患者；咀嚼／吞嚥困難者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示植物蛋白；每份 250 kcal、蛋白質 10 g、膳食纖維 4 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示植物蛋白",
       "energy_distribution": {
         "protein_pct": 16,
         "fat_pct": 26,
@@ -45623,7 +45630,7 @@
       "record_origin": "TFDA 核准附件缺檔／本產品正式產品標示",
       "disease_tags": [],
       "applicable_population": "偏食、不吃蔬菜者；長期胃口不佳、不易進食者；病後調理、滋補強身者；長期日常營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 252 kcal、蛋白質 10.7 g、膳食纖維 3.6 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 31,
@@ -45811,8 +45818,8 @@
       "package_spec": "25公克/鋁箔袋(版本1)、56公克/鋁箔袋(版本1、版本4)、2000公克/鋁箔袋(版本1、版本4)、900公克/馬口鐵罐(版本1、版本4)、1600公克/馬口鐵罐(版本1、版本4)、784公克(56公克/鋁箔袋×14袋)/紙盒(版本1、版本4)、1344公克(56公克/鋁箔袋×24袋)/紙盒(版本1、版本2、版本3、版本4)、1680公克(56公克/鋁箔袋×30袋)/紙盒(版本1、版本4)",
       "record_origin": "TFDA 核准附件缺檔／本產品原廠正式來源",
       "disease_tags": [],
-      "applicable_population": "口飲或管灌飲食患者；咀嚼功能不佳者；奶素者",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色；每份 250 kcal、蛋白質 11.2 g、膳食纖維 2.2 g",
+      "applicable_population": "病後調養；低膽固醇飲食患者；低鈉飲食患者；一般管灌飲食病患；奶素食者或對乳糖不適者",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示蛋白質強化／特定蛋白組合；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 18,
         "fat_pct": 30,
@@ -45820,7 +45827,7 @@
         "method": "TFDA 核准附件目前無可用檔案；依正式產品標籤補入"
       },
       "numeric_value_count": 15,
-      "applicable_population_raw": "口飲或管灌飲食患者；咀嚼功能不佳者；奶素者",
+      "applicable_population_raw": "病後調養；低膽固醇飲食患者；低鈉飲食患者；一般管灌飲食病患；奶素食者或對乳糖不適者",
       "applicable_population_source": {
         "title": "易而善原廠－易膳 PLUS 本產品營養標示",
         "url": "https://www.earsun888.com/products/easenutri-plus-1600g",
@@ -45851,10 +45858,11 @@
         }
       ],
       "applicable_population_tags": [
-        "口飲飲食患者",
-        "管灌飲食患者",
-        "咀嚼功能不佳者",
-        "奶素者"
+        "病後調養",
+        "低膽固醇飲食患者",
+        "低鈉飲食患者",
+        "一般管灌飲食病患",
+        "奶素食者或對乳糖不適者"
       ],
       "osmolality_status": "已核對（TFDA 附件缺檔；採本產品原廠正式來源）",
       "exact_product_label_override": {
@@ -45905,8 +45913,8 @@
         "lactose_g": 0
       },
       "source": {
-        "title": "Yahoo 購物中心－諾得體速康優纖均衡完整營養配方產品標示",
-        "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0420265498406"
+        "title": "諾得體速康本產品正式營養標示",
+        "url": "https://tw.healthezgo.com/sale/25/1809/"
       },
       "coverage": "本產品正式產品標示之主要營養數值",
       "verification": "TFDA 核准附件目前無可用檔案；改以相同品名與品牌之本產品正式標示逐欄核對",
@@ -45921,7 +45929,7 @@
       "record_origin": "TFDA 核准附件缺檔／本產品正式產品標示",
       "disease_tags": [],
       "applicable_population": "營養狀況不佳者；咀嚼、吞嚥困難者；管灌或半流質飲食者（口飲／管灌均適用）",
-      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色；每份 249 kcal、蛋白質 10.7 g、膳食纖維 4 g",
+      "features": "粉劑沖調；TFDA 分類：營養均衡完整配方；品名明示含纖／高纖特色",
       "energy_distribution": {
         "protein_pct": 17,
         "fat_pct": 33,
@@ -45931,8 +45939,8 @@
       "numeric_value_count": 12,
       "applicable_population_raw": "營養狀況不佳者；咀嚼、吞嚥困難者；管灌或半流質飲食者（口飲／管灌均適用）",
       "applicable_population_source": {
-        "title": "Yahoo 購物中心－諾得體速康優纖均衡完整營養配方產品標示",
-        "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0420265498406",
+        "title": "諾得體速康本產品正式營養標示",
+        "url": "https://tw.healthezgo.com/sale/25/1809/",
         "method": "本產品正式標示之適用對象原文核對"
       },
       "osmolality": {
@@ -45983,13 +45991,13 @@
       "osmolality_status": "已核對（TFDA 附件缺檔；採本產品正式標示）",
       "electrolyte_sources": {
         "sodium_mg": {
-          "title": "Yahoo 購物中心－諾得體速康優纖均衡完整營養配方產品標示",
-          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0420265498406",
+          "title": "諾得體速康本產品正式營養標示",
+          "url": "https://tw.healthezgo.com/sale/25/1809/",
           "method": "本產品正式標示逐欄核對"
         },
         "potassium_mg": {
-          "title": "Yahoo 購物中心－諾得體速康優纖均衡完整營養配方產品標示",
-          "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0420265498406",
+          "title": "諾得體速康本產品正式營養標示",
+          "url": "https://tw.healthezgo.com/sale/25/1809/",
           "method": "本產品正式標示逐欄核對"
         },
         "phosphorus_mg": {
@@ -46074,7 +46082,7 @@
       "record_origin": "TFDA 核准附件缺檔／本產品正式產品標示",
       "disease_tags": [],
       "applicable_population": "胃口不佳、營養失衡者；病後補養、調整體質者；長期日常營養補充者",
-      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含鉻特色；每份 235 kcal、蛋白質 11.9 g、膳食纖維 5 g",
+      "features": "液態即飲；TFDA 分類：營養均衡完整配方；品名明示含鉻特色",
       "energy_distribution": {
         "protein_pct": 20,
         "fat_pct": 32,
@@ -46297,5 +46305,12 @@
       "1129024495"
     ],
     "rule": "TFDA 核准標籤或附件未列示時，只採相同品名與品牌之本產品正式來源，不得借用同系列或其他品牌數值"
+  },
+  "derived_feature_cleanup": {
+    "checked_at": "2026-07-21",
+    "records_checked": 367,
+    "records_with_numeric_suffix_remaining": 0,
+    "changed_records_this_run": 0,
+    "rule": "特色欄只保留標籤或核准品名所強調的配方特性；每份營養數字由主要營養欄位呈現，避免不同包裝份量造成矛盾。"
   }
 }
