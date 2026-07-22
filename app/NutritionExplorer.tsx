@@ -158,11 +158,6 @@ const diseases: DiseaseDefinition[] = [
 
 const diseasePriority = diseases.filter((item) => item.id !== "all" && item.id !== "general");
 
-// 只顯示實際有產品的分類，避免出現「0 項」的空白選項。
-const visibleDiseases = diseases.filter((definition) =>
-  definition.id === "all" || products.some((product) => product.diseaseId === definition.id),
-);
-
 const featureDefinitions: FeatureDefinition[] = [
   { id: "high-protein", label: "蛋白質強化", match: (text) => /蛋白質強化|高蛋白|優蛋白|雙蛋白|乳清蛋白|精緻蛋白/.test(text) },
   { id: "fiber", label: "高纖／含纖", match: (text) => /高纖|含纖|纖維|優纖|雙纖|纖穀/.test(text) },
@@ -211,6 +206,11 @@ const products: Product[] = (rawProducts as RawProduct[]).map((raw) => {
     status: productStatus(raw.expiry),
   };
 });
+
+// 只顯示實際有產品的分類，避免出現「0 項」的空白選項。
+const visibleDiseases = diseases.filter((definition) =>
+  definition.id === "all" || products.some((product) => product.diseaseId === definition.id),
+);
 
 const categoryOptions = Array.from(new Set(products.map((product) => product.category))).sort();
 const dosageOptions = Array.from(new Set(products.map((product) => product.dosage_form || "未標示"))).sort();
