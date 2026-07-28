@@ -1,8 +1,11 @@
-# vinext-starter
+# 營養配方指南
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+**[開啟營養配方指南網站](https://nutrition-formula-guide-tw.luxelucas.chatgpt.site/)**
+
+收錄台灣 TFDA 特定疾病配方食品資料，提供疾病／需求分類篩選、完整營養成分瀏覽與多項產品比較。
+
+Built with [vinext](https://github.com/cloudflare/vinext), with optional
+Cloudflare D1 and Drizzle support.
 
 ## Prerequisites
 
