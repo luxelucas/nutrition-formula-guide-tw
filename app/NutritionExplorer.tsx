@@ -1,135 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import rawProducts from "./data/products.json";
-import rawNutritionDataset from "./data/nutrition_dataset.json";
-
-type RawProduct = {
-  item: number;
-  permit_no: string;
-  name_zh: string;
-  name_en: string;
-  expiry: string;
-  company: string;
-  detail_url: string;
-  category: string;
-  issue_date: string;
-  dosage_form: string;
-  package_spec: string;
-  ingredients_official: string;
-  ingredients_zh_tw: string;
-  origin: string;
-  review_document_no: string;
-  translation_status: string;
-};
-
-type NutrientValues = {
-  energy_kcal?: number;
-  protein_g?: number;
-  fat_g?: number;
-  saturated_fat_g?: number;
-  trans_fat_g?: number;
-  carbohydrate_g?: number;
-  sugar_g?: number;
-  lactose_g?: number;
-  fiber_g?: number;
-  sodium_mg?: number;
-  potassium_mg?: number;
-  phosphorus_mg?: number;
-  calcium_mg?: number;
-  magnesium_mg?: number;
-  epa_g?: number;
-  dha_mg?: number;
-  glutamine_mg?: number;
-  arginine_mg?: number;
-  taurine_mg?: number;
-};
-
-type NutrientKey = keyof NutrientValues;
-
-type EnergyDistribution = {
-  protein_pct: number | null;
-  fat_pct: number | null;
-  carbohydrate_pct: number | null;
-  method: string;
-};
-
-type Osmolality = {
-  value: number;
-  unit: string;
-  raw_text?: string;
-  source?: string;
-  source_file?: string;
-  verification?: string;
-  occurrences?: number;
-};
-
-type HighlightedNutrient = {
-  name: string;
-  value?: number;
-  unit?: string;
-  basis?: string;
-  reason: string;
-};
-
-type NutritionRecord = {
-  item: string;
-  permit_no: string;
-  serving: { amount: number; unit: "mL" | "g" };
-  per_serving: NutrientValues;
-  per_100?: NutrientValues | null;
-  per_100_unit?: "mL" | "g" | null;
-  reference_values?: Record<string, number>;
-  source: { title: string; url: string; page?: number };
-  coverage: string;
-  verification: string;
-  notes: string;
-  record_origin: string;
-  disease_tags: string[];
-  applicable_population: string;
-  applicable_population_tags?: string[];
-  applicable_population_source?: { title: string; file?: string; method: string };
-  applicable_population_verification?: string;
-  osmolality?: Osmolality | null;
-  osmolality_status?: string;
-  highlighted_nutrients?: HighlightedNutrient[];
-  features: string;
-  energy_distribution: EnergyDistribution;
-  numeric_value_count: number;
-};
-
-type Product = RawProduct & {
-  nutrition: NutritionRecord;
-  diseaseId: DiseaseId;
-  ingredientText: string;
-  featureIds: string[];
-  featureLabels: string[];
-  status: "有效" | "展延申請中" | "日期待確認";
-};
-
-type DiseaseId =
-  | "all"
-  | "diabetes"
-  | "ckd"
-  | "dialysis"
-  | "oncology"
-  | "lung"
-  | "pediatric"
-  | "tube"
-  | "general";
-
-type DiseaseDefinition = {
-  id: DiseaseId;
-  label: string;
-  shortLabel: string;
-  match: (tags: string[]) => boolean;
-};
-
-type FeatureDefinition = {
-  id: string;
-  label: string;
-  match: (text: string) => boolean;
-};
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Dialog } from "./components/Dialog";
+import { buildSearchIndex, caloriesFromPercentage, diseases, featureDefinitions, productStatus, taipeiDate, valuesForBasis, type Product, type ProductSummary, type NutritionRecord, type NutrientValues, type NutrientKey, type EnergyDistribution, type HighlightedNutrient, type DiseaseId } from "./lib/nutrition-model";
 
 const nutrientRows: Array<{ key: NutrientKey; label: string; unit: string }> = [
   { key: "protein_g", label: "Protein 蛋白質", unit: "g" },
@@ -141,77 +14,6 @@ const nutrientRows: Array<{ key: NutrientKey; label: string; unit: string }> = [
   { key: "phosphorus_mg", label: "P 磷", unit: "mg" },
   { key: "fiber_g", label: "Fiber 膳食纖維", unit: "g" },
 ];
-
-const diseases: DiseaseDefinition[] = [
-  { id: "all", label: "全部產品", shortLabel: "全部", match: () => true },
-  { id: "diabetes", label: "糖尿病／血糖管理", shortLabel: "糖尿病", match: (tags) => tags.some((tag) => tag.includes("糖尿病")) },
-  { id: "ckd", label: "慢性腎臟病（未透析）", shortLabel: "未透析腎臟病", match: (tags) => tags.some((tag) => tag.includes("未透析")) },
-  { id: "dialysis", label: "透析／洗腎", shortLabel: "透析／洗腎", match: (tags) => tags.some((tag) => tag.includes("透析") || tag.includes("洗腎")) },
-  { id: "oncology", label: "癌症／腫瘤照護", shortLabel: "癌症／腫瘤", match: (tags) => tags.some((tag) => tag.includes("癌症") || tag.includes("腫瘤")) },
-  { id: "lung", label: "肺部／呼吸照護", shortLabel: "肺部照護", match: (tags) => tags.some((tag) => tag.includes("肺部") || tag.includes("呼吸")) },
-  { id: "pediatric", label: "兒童特殊營養", shortLabel: "兒童營養", match: (tags) => tags.some((tag) => tag.includes("兒童")) },
-  { id: "tube", label: "管灌營養", shortLabel: "管灌營養", match: (tags) => tags.some((tag) => tag.includes("管灌")) },
-  { id: "general", label: "一般均衡／其他需求", shortLabel: "一般均衡／其他", match: () => false },
-];
-
-const diseasePriority = diseases.filter((item) => item.id !== "all" && item.id !== "general");
-
-const featureDefinitions: FeatureDefinition[] = [
-  { id: "high-protein", label: "蛋白質強化", match: (text) => /蛋白質強化|高蛋白|優蛋白|雙蛋白|乳清蛋白|精緻蛋白/.test(text) },
-  { id: "fiber", label: "高纖／含纖", match: (text) => /高纖|含纖|纖維|優纖|雙纖|纖穀/.test(text) },
-  { id: "low-sugar", label: "低糖／減糖／無糖", match: (text) => /低糖|減糖|少甜|無糖/.test(text) },
-  { id: "low-protein", label: "低蛋白", match: (text) => /低蛋白/.test(text) },
-  { id: "low-residue", label: "低渣", match: (text) => /低渣/.test(text) },
-  { id: "dense", label: "高熱量／濃縮", match: (text) => /高熱量|高營養密度|濃縮|雙卡|1\.5/.test(text) },
-  { id: "peptide", label: "胜肽／胺基酸", match: (text) => /胜肽|胺基酸|麩醯胺酸/.test(text) },
-  { id: "plant", label: "植物蛋白", match: (text) => /植物蛋白/.test(text) },
-  { id: "complete", label: "營養完整配方", match: (text) => /營養均衡完整|營養調整完整/.test(text) },
-  { id: "supplement", label: "營養補充配方", match: (text) => /營養調整補充/.test(text) },
-];
-
-const nutritionRecords = (rawNutritionDataset.records as NutritionRecord[]);
-const nutritionByPermit = new Map(nutritionRecords.map((record) => [record.permit_no, record]));
-const datasetCheckedAt = rawNutritionDataset.checked_at.replaceAll("-", ".");
-
-function deriveDisease(tags: string[]): DiseaseId {
-  return diseasePriority.find((definition) => definition.match(tags))?.id ?? "general";
-}
-
-function productStatus(expiry: string): Product["status"] {
-  if (expiry.includes("展延")) return "展延申請中";
-  if (/^20\d{2}\/\d{2}\/\d{2}$/.test(expiry.trim())) return "有效";
-  return "日期待確認";
-}
-
-function humanFeatureLabels(record: NutritionRecord) {
-  const parts = record.features.split("；").map((part) => part.trim()).filter(Boolean);
-  return parts.filter((part) => !part.startsWith("TFDA 分類") && !part.startsWith("每份")).slice(0, 4);
-}
-
-const products: Product[] = (rawProducts as RawProduct[]).map((raw) => {
-  const nutrition = nutritionByPermit.get(raw.permit_no);
-  if (!nutrition) {
-    throw new Error(`產品 ${raw.permit_no} 缺少營養資料，請先同步資料後再建置網站。`);
-  }
-  const matchText = `${raw.name_zh} ${nutrition.features} ${nutrition.coverage} ${raw.category}`;
-  return {
-    ...raw,
-    nutrition,
-    diseaseId: deriveDisease(nutrition.disease_tags || []),
-    ingredientText: raw.ingredients_zh_tw?.trim() || raw.ingredients_official?.trim() || "官方頁面未列成分",
-    featureIds: featureDefinitions.filter((definition) => definition.match(matchText)).map((definition) => definition.id),
-    featureLabels: humanFeatureLabels(nutrition),
-    status: productStatus(raw.expiry),
-  };
-});
-
-// 只顯示實際有產品的分類，避免出現「0 項」的空白選項。
-const visibleDiseases = diseases.filter((definition) =>
-  definition.id === "all" || products.some((product) => product.diseaseId === definition.id),
-);
-
-const categoryOptions = Array.from(new Set(products.map((product) => product.category))).sort();
-const dosageOptions = Array.from(new Set(products.map((product) => product.dosage_form || "未標示"))).sort();
 
 function shortCategory(category: string) {
   return category
@@ -241,13 +43,13 @@ function osmolalityValue(record: NutritionRecord) {
     : record.osmolality_status || "標籤未列示";
 }
 
-function populationTags(record: NutritionRecord) {
+function populationTags(record: Pick<NutritionRecord, "applicable_population" | "applicable_population_tags">) {
   return record.applicable_population_tags?.length
     ? record.applicable_population_tags
     : record.applicable_population.split("；").map((tag) => tag.trim()).filter(Boolean);
 }
 
-function PopulationTagList({ record, compact = false }: { record: NutritionRecord; compact?: boolean }) {
+function PopulationTagList({ record, compact = false }: { record: Pick<NutritionRecord, "applicable_population" | "applicable_population_tags">; compact?: boolean }) {
   return <span className={`population-tags ${compact ? "compact" : ""}`}>{populationTags(record).map((tag) => <span key={tag}>{tag}</span>)}</span>;
 }
 
@@ -263,13 +65,13 @@ function OtherNutrients({ record, compact = false }: { record: NutritionRecord; 
   return <span className={`other-nutrient-list ${compact ? "compact" : ""}`}>{nutrients.map((nutrient) => <span key={nutrient.name}>{otherNutrientValue(nutrient)}</span>)}</span>;
 }
 
-function EnergyBar({ distribution, perServing, compact = false }: { distribution: EnergyDistribution; perServing: NutrientValues; compact?: boolean }) {
+export function EnergyBar({ distribution, values, compact = false }: { distribution: EnergyDistribution; values?: NutrientValues | null; compact?: boolean }) {
   const available = distribution?.protein_pct != null && distribution.fat_pct != null && distribution.carbohydrate_pct != null;
   if (!available) {
     return <div className={`energy-empty ${compact ? "compact" : ""}`}>核心營養素不足，未計算</div>;
   }
-  const totalKcal = typeof perServing.energy_kcal === "number" ? perServing.energy_kcal : null;
-  const caloriesFromLabelPercentage = (percentage: number) => totalKcal == null ? null : totalKcal * percentage / 100;
+  const totalKcal = values?.energy_kcal;
+  const caloriesFromLabelPercentage = (percentage: number) => caloriesFromPercentage(totalKcal, percentage);
   const proteinKcal = caloriesFromLabelPercentage(distribution.protein_pct!);
   const fatKcal = caloriesFromLabelPercentage(distribution.fat_pct!);
   const carbohydrateKcal = caloriesFromLabelPercentage(distribution.carbohydrate_pct!);
@@ -292,11 +94,21 @@ function EnergyBar({ distribution, perServing, compact = false }: { distribution
   );
 }
 
-function StatusBadge({ product }: { product: Product }) {
-  return <span className={`status-badge ${product.status === "展延申請中" ? "pending" : ""}`}><i />{product.status}</span>;
+function StatusBadge({ product, today }: { product: ProductSummary; today: string }) {
+  const status = productStatus(product.expiry, today);
+  return <span className={`status-badge ${status !== "有效" ? "pending" : ""}`}><i />{status}</span>;
 }
 
-export default function NutritionExplorer() {
+export default function NutritionExplorer({ products, datasetCheckedAt, initialDate }: { products: ProductSummary[]; datasetCheckedAt: string; initialDate: string }) {
+  const [today, setToday] = useState(initialDate);
+  const searchIndex = useMemo(() => buildSearchIndex(products), [products]);
+  const productsByPermit = useMemo(() => new Map(products.map(product => [product.permit_no, product])), [products]);
+  const diseaseCounts = useMemo(() => new Map(diseases.map(definition => [definition.id,
+    definition.id === "all" ? products.length : products.filter(product => product.diseaseId === definition.id).length
+  ])), [products]);
+  const visibleDiseases = diseases.filter(definition => (diseaseCounts.get(definition.id) || 0) > 0);
+  const categoryOptions = useMemo(() => Array.from(new Set(products.map(product => product.category))).sort(), [products]);
+  const dosageOptions = useMemo(() => Array.from(new Set(products.map(product => product.dosage_form || "未標示"))).sort(), [products]);
   const [disease, setDisease] = useState<DiseaseId>("all");
   const [featureFilters, setFeatureFilters] = useState<string[]>([]);
   const [query, setQuery] = useState("");
@@ -307,16 +119,52 @@ export default function NutritionExplorer() {
   const [sort, setSort] = useState("item");
   const [visibleCount, setVisibleCount] = useState(18);
   const [advancedOpen, setAdvancedOpen] = useState(false);
-  const [detailProduct, setDetailProduct] = useState<Product | null>(null);
+  const [detailId, setDetailId] = useState<string | null>(null);
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [compareOpen, setCompareOpen] = useState(false);
   const [compareBasis, setCompareBasis] = useState<"per_serving" | "per_100">("per_serving");
   const [notice, setNotice] = useState("");
+  const cache = useRef(new Map<string, Product>());
+  const [details, setDetails] = useState<Record<string, Product>>({});
+  const [loadError, setLoadError] = useState("");
+  const [retry, setRetry] = useState(0);
+  const detailProduct = detailId ? details[detailId] : undefined;
+  const requestedPermits = JSON.stringify(compareOpen && compareIds.length >= 2 ? compareIds : detailId ? [detailId] : []);
+
+  useEffect(() => {
+    const update = () => setToday(taipeiDate());
+    update();
+    const timer = window.setInterval(update, 60_000);
+    window.addEventListener("focus", update);
+    return () => { window.clearInterval(timer); window.removeEventListener("focus", update); };
+  }, []);
+
+  useEffect(() => {
+    const permits = JSON.parse(requestedPermits) as string[];
+    const controller = new AbortController();
+    setLoadError("");
+    void Promise.all(permits.map(async permit => {
+      const cached = cache.current.get(permit);
+      if (cached) return cached;
+      const response = await fetch(`/api/products/${encodeURIComponent(permit)}`, { signal: controller.signal });
+      if (!response.ok) throw new Error("產品資料暫時無法載入，請重試。");
+      const product = await response.json() as Product;
+      if (product.permit_no !== permit || !product.nutrition?.per_serving) throw new Error("產品資料格式不正確，請重試。");
+      return product;
+    })).then(loaded => {
+      if (controller.signal.aborted) return;
+      for (const product of loaded) cache.current.set(product.permit_no, product);
+      if (loaded.length) setDetails(current => ({ ...current, ...Object.fromEntries(loaded.map(product => [product.permit_no, product])) }));
+    }).catch(() => {
+      if (!controller.signal.aborted) setLoadError("產品資料暫時無法載入，請重試。");
+    });
+    return () => controller.abort();
+  }, [requestedPermits, retry]);
 
   const filteredProducts = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase("zh-TW");
     const result = products.filter((product) => {
-      const searchable = `${product.name_zh} ${product.name_en} ${product.company} ${product.permit_no} ${product.nutrition.features} ${product.nutrition.applicable_population}`.toLocaleLowerCase("zh-TW");
+      const searchable = searchIndex.get(product.permit_no) || "";
       const matchesDisease = disease === "all" || product.diseaseId === disease;
       const matchesFeatures = featureFilters.every((id) => product.featureIds.includes(id));
       const matchesQuery = !normalizedQuery || searchable.includes(normalizedQuery);
@@ -333,28 +181,13 @@ export default function NutritionExplorer() {
       if (sort === "energy") return (a.nutrition.per_serving.energy_kcal ?? Number.POSITIVE_INFINITY) - (b.nutrition.per_serving.energy_kcal ?? Number.POSITIVE_INFINITY);
       return a.item - b.item;
     });
-  }, [category, disease, distributionOnly, dosage, electrolytesOnly, featureFilters, query, sort]);
+  }, [products, searchIndex, category, disease, distributionOnly, dosage, electrolytesOnly, featureFilters, query, sort]);
 
-  const comparedProducts = compareIds.map((permit) => products.find((product) => product.permit_no === permit)).filter(Boolean) as Product[];
+  const comparedSummaries = compareIds.map(permit => productsByPermit.get(permit)).filter((product): product is ProductSummary => Boolean(product));
+  const comparedProducts = compareIds.map(permit => details[permit]).filter((product): product is Product => Boolean(product));
+  const comparisonReady = compareIds.length >= 2 && comparedProducts.length === compareIds.length;
   const activeAdvancedCount = featureFilters.length + (dosage !== "all" ? 1 : 0) + (category !== "all" ? 1 : 0) + (distributionOnly ? 1 : 0) + (electrolytesOnly ? 1 : 0);
 
-  useEffect(() => {
-    const overlayOpen = Boolean(detailProduct || compareOpen || advancedOpen);
-    if (!overlayOpen) return;
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        setDetailProduct(null);
-        setCompareOpen(false);
-        setAdvancedOpen(false);
-      }
-    };
-    document.body.classList.add("modal-open");
-    window.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.body.classList.remove("modal-open");
-      window.removeEventListener("keydown", onKeyDown);
-    };
-  }, [advancedOpen, compareOpen, detailProduct]);
 
   function chooseDisease(id: DiseaseId) {
     setDisease(id);
@@ -366,16 +199,15 @@ export default function NutritionExplorer() {
     setVisibleCount(18);
   }
 
-  function toggleCompare(product: Product) {
+  function toggleCompare(product: ProductSummary) {
+    if (!compareIds.includes(product.permit_no) && compareIds.length >= 4) {
+      setNotice("一次最多比較 4 項產品");
+      return;
+    }
     setNotice("");
-    setCompareIds((current) => {
-      if (current.includes(product.permit_no)) return current.filter((permit) => permit !== product.permit_no);
-      if (current.length >= 4) {
-        setNotice("一次最多比較 4 項產品");
-        return current;
-      }
-      return [...current, product.permit_no];
-    });
+    setCompareIds(current => current.includes(product.permit_no)
+      ? current.filter(permit => permit !== product.permit_no)
+      : [...current, product.permit_no]);
   }
 
   function clearAllFilters() {
@@ -420,7 +252,7 @@ export default function NutritionExplorer() {
         </div>
         <div className="disease-tabs" role="radiogroup" aria-label="疾病與需求分類">
           {visibleDiseases.map((definition) => {
-            const count = definition.id === "all" ? products.length : products.filter((product) => product.diseaseId === definition.id).length;
+            const count = diseaseCounts.get(definition.id) || 0;
             return (
               <button key={definition.id} type="button" role="radio" aria-checked={disease === definition.id} className={disease === definition.id ? "selected" : ""} onClick={() => chooseDisease(definition.id)}>
                 <span>{definition.shortLabel}</span><small>{count}</small>
@@ -463,7 +295,7 @@ export default function NutritionExplorer() {
               const compared = compareIds.includes(product.permit_no);
               return (
                 <article className="product-card" key={product.permit_no}>
-                  <div className="card-topline"><StatusBadge product={product} /><button className={`compare-toggle ${compared ? "active" : ""}`} type="button" aria-pressed={compared} onClick={() => toggleCompare(product)}>{compared ? "✓ 已加入" : "＋ 加入比較"}</button></div>
+                  <div className="card-topline"><StatusBadge product={product} today={today} /><button className={`compare-toggle ${compared ? "active" : ""}`} type="button" aria-pressed={compared} onClick={() => toggleCompare(product)}>{compared ? "✓ 已加入" : "＋ 加入比較"}</button></div>
                   <p className="product-company">{product.company || "申請廠商未標示"}</p>
                   <h3>{product.name_zh}</h3>
                   <div className="tag-list"><span className="disease-tag">{diseaseLabel(product.diseaseId)}</span>{product.featureLabels.slice(0, 2).map((label) => <span key={label}>{label}</span>)}</div>
@@ -473,9 +305,9 @@ export default function NutritionExplorer() {
                     <div><strong>{displayNumber(values.protein_g)}</strong><span>g</span><small>蛋白質</small></div>
                     <div><strong>{displayNumber(values.fiber_g)}</strong><span>{typeof values.fiber_g === "number" ? "g" : ""}</span><small>膳食纖維</small></div>
                   </div>
-                  <EnergyBar distribution={product.nutrition.energy_distribution} perServing={product.nutrition.per_serving} compact />
+                  <EnergyBar distribution={product.nutrition.energy_distribution} values={product.nutrition.per_serving} compact />
                   <div className="card-meta"><span>每份 {product.nutrition.serving.amount || "—"} {product.nutrition.serving.amount ? product.nutrition.serving.unit : ""}</span></div>
-                  <button className="detail-button" type="button" onClick={() => setDetailProduct(product)}>查看主要營養資料 <span>→</span></button>
+                  <button className="detail-button" type="button" onClick={() => setDetailId(product.permit_no)}>查看主要營養資料 <span>→</span></button>
                 </article>
               );
             })}
@@ -490,45 +322,47 @@ export default function NutritionExplorer() {
       <footer><div className="brand footer-brand"><span className="brand-mark">十</span><span>營養配方指南</span></div><p>產品資料優先依據 TFDA 核准標示｜資料校對：{datasetCheckedAt}</p><p>本網站僅供資料查詢與比較，不取代醫師或營養師的個別建議。</p></footer>
 
       {advancedOpen ? (
-        <div className="drawer-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setAdvancedOpen(false); }}>
-          <aside className="filter-drawer" role="dialog" aria-modal="true" aria-label="進階篩選">
+        <Dialog className="drawer-backdrop" label="進階篩選" onClose={() => setAdvancedOpen(false)}>
+          <aside className="filter-drawer">
             <div className="drawer-header"><div><p className="eyebrow">進階條件</p><h2>縮小產品範圍</h2></div><button type="button" onClick={() => setAdvancedOpen(false)} aria-label="關閉">×</button></div>
             <div className="drawer-section"><h3>產品特色</h3><div className="drawer-features">{featureDefinitions.map((definition) => <label key={definition.id}><input type="checkbox" checked={featureFilters.includes(definition.id)} onChange={() => toggleFeature(definition.id)} /><span>{definition.label}</span></label>)}</div></div>
             <div className="drawer-section two-columns"><label>劑型<select value={dosage} onChange={(event) => { setDosage(event.target.value); setVisibleCount(18); }}><option value="all">全部劑型</option>{dosageOptions.map((option) => <option key={option} value={option}>{option}</option>)}</select></label><label>TFDA 配方類型<select value={category} onChange={(event) => { setCategory(event.target.value); setVisibleCount(18); }}><option value="all">全部類型</option>{categoryOptions.map((option) => <option key={option} value={option}>{shortCategory(option)}</option>)}</select></label></div>
             <div className="drawer-section"><h3>資料完整度</h3><label className="switch-row"><input type="checkbox" checked={distributionOnly} onChange={(event) => setDistributionOnly(event.target.checked)} /><span><b>只顯示有熱量分布</b><small>蛋白質、脂肪與碳水化合物均有數值</small></span></label><label className="switch-row"><input type="checkbox" checked={electrolytesOnly} onChange={(event) => setElectrolytesOnly(event.target.checked)} /><span><b>只顯示鈉、鉀、磷齊全</b><small>適合需要進一步比較電解質的情境</small></span></label></div>
             <div className="drawer-actions"><button type="button" onClick={() => { setFeatureFilters([]); setDosage("all"); setCategory("all"); setDistributionOnly(false); setElectrolytesOnly(false); }}>清除進階條件</button><button className="primary" type="button" onClick={() => setAdvancedOpen(false)}>查看 {filteredProducts.length} 項結果</button></div>
           </aside>
-        </div>
+        </Dialog>
       ) : null}
 
       {compareIds.length ? (
-        <div className="compare-bar" role="status"><div><span className="compare-symbol">⇄</span><p><strong>已選 {compareIds.length} 項產品</strong><small>最多比較 4 項</small></p><div className="compare-dots">{comparedProducts.map((product) => <button type="button" key={product.permit_no} onClick={() => toggleCompare(product)} title={`移除 ${product.name_zh}`}>{product.name_zh.slice(0, 1)}<i>×</i></button>)}</div></div><div>{notice ? <span className="compare-notice">{notice}</span> : null}<button className="quiet" type="button" onClick={() => setCompareIds([])}>清空</button><button className="primary" type="button" disabled={compareIds.length < 2} onClick={() => setCompareOpen(true)}>開始比較{compareIds.length < 2 ? "（再選 1 項）" : ""}</button></div></div>
+        <div className="compare-bar" role="status"><div><span className="compare-symbol">⇄</span><p><strong>已選 {compareIds.length} 項產品</strong><small>最多比較 4 項</small></p><div className="compare-dots">{comparedSummaries.map((product) => <button type="button" key={product.permit_no} onClick={() => toggleCompare(product)} title={`移除 ${product.name_zh}`}>{product.name_zh.slice(0, 1)}<i>×</i></button>)}</div></div><div>{notice ? <span className="compare-notice">{notice}</span> : null}<button className="quiet" type="button" onClick={() => setCompareIds([])}>清空</button><button className="primary" type="button" disabled={compareIds.length < 2} onClick={() => setCompareOpen(true)}>開始比較{compareIds.length < 2 ? "（再選 1 項）" : ""}</button></div></div>
       ) : null}
 
-      {detailProduct ? (
-        <div className="modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setDetailProduct(null); }}>
-          <section className="detail-modal" role="dialog" aria-modal="true" aria-label={detailProduct.name_zh}>
-            <button className="modal-close" type="button" onClick={() => setDetailProduct(null)} aria-label="關閉">×</button>
+      {detailId ? (
+        <Dialog className="modal-backdrop" label={productsByPermit.get(detailId)?.name_zh || "產品資料"} onClose={() => setDetailId(null)}>
+          <section className="detail-modal">
+            <button className="modal-close" type="button" onClick={() => setDetailId(null)} aria-label="關閉">×</button>
+            {detailProduct ? <>
             <div className="detail-hero"><p className="eyebrow">產品完整資料</p><h2>{detailProduct.name_zh}</h2><p>{detailProduct.company}</p><div className="tag-list"><span className="disease-tag">{diseaseLabel(detailProduct.diseaseId)}</span>{detailProduct.featureLabels.map((label) => <span key={label}>{label}</span>)}</div></div>
             <div className="detail-layout">
               <div className="detail-main">
                 <section className="detail-summary"><div><span>適用對象</span><p><PopulationTagList record={detailProduct.nutrition} /></p>{detailProduct.nutrition.applicable_population_verification && <small className="population-verification">{detailProduct.nutrition.applicable_population_verification}</small>}</div><div><span>產品特色</span><p>{detailProduct.nutrition.features}</p></div></section>
-                <section><div className="section-title"><h3>三大營養素熱量分布</h3><span>百分比依標籤；熱量依每份總熱量換算</span></div><EnergyBar distribution={detailProduct.nutrition.energy_distribution} perServing={detailProduct.nutrition.per_serving} /><p className="source-note">{detailProduct.nutrition.energy_distribution.method}</p></section>
+                <section><div className="section-title"><h3>三大營養素熱量分布</h3><span>百分比依標籤；熱量依每份總熱量換算</span></div><EnergyBar distribution={detailProduct.nutrition.energy_distribution} values={detailProduct.nutrition.per_serving} /><p className="source-note">{detailProduct.nutrition.energy_distribution.method}</p></section>
                 <section><div className="section-title"><h3>主要營養數值</h3><span>空白不等於零</span></div><div className="nutrient-table-wrap"><table className="nutrient-table"><thead><tr><th>營養素</th><th>每份（{detailProduct.nutrition.serving.amount || "—"} {detailProduct.nutrition.serving.amount ? detailProduct.nutrition.serving.unit : ""}）</th><th>每 100 {detailProduct.nutrition.per_100_unit || "單位"}</th></tr></thead><tbody><tr><th>滲透壓</th><td colSpan={2} className={detailProduct.nutrition.osmolality ? "" : "missing-value"}>{osmolalityValue(detailProduct.nutrition)}</td></tr>{nutrientRows.map((row) => <tr key={row.key}><th>{row.label}</th><td className={typeof detailProduct.nutrition.per_serving[row.key] === "number" ? "" : "missing-value"}>{nutrientValue(detailProduct.nutrition.per_serving, row.key, row.unit)}</td><td className={typeof detailProduct.nutrition.per_100?.[row.key] === "number" ? "" : "missing-value"}>{nutrientValue(detailProduct.nutrition.per_100, row.key, row.unit)}</td></tr>)}<tr><th>其他營養素</th><td colSpan={2}><OtherNutrients record={detailProduct.nutrition} /></td></tr></tbody></table></div><p className="source-note">主要營養數值來源：{detailProduct.nutrition.source.title}。TFDA 核准標示為第一順位；只有 TFDA 未列的欄位才採正式補充來源。滲透壓為固定值，不隨「每份／每 100 g 或 mL」換算。</p></section>
                 <section><div className="section-title"><h3>完整成分（繁體中文）</h3><span>{detailProduct.translation_status.includes("machine") ? "由 TFDA 官方原文翻譯整理" : "TFDA 公開內容"}</span></div><p className="ingredient-copy">{detailProduct.ingredientText}</p><p className="source-note">完整成分來源：TFDA 特定疾病配方食品產品詳細頁的「成分」欄；若官方原文不是繁體中文，網站提供繁中整理並保留原文。</p>{detailProduct.ingredients_official && detailProduct.ingredients_official !== detailProduct.ingredientText ? <details><summary>查看官方成分原文</summary><p className="ingredient-copy official">{detailProduct.ingredients_official}</p></details> : null}</section>
               </div>
               <aside className="detail-meta"><h3>資料來源</h3><dl><div><dt>許可證字號</dt><dd>{detailProduct.permit_no}</dd></div><div><dt>TFDA 配方類型</dt><dd>{shortCategory(detailProduct.category)}</dd></div><div><dt>營養數值來源</dt><dd>{detailProduct.nutrition.source.title}</dd></div><div><dt>適用對象來源</dt><dd>{detailProduct.nutrition.applicable_population_source?.title || "TFDA 核准標籤"}</dd></div><div><dt>完整成分來源</dt><dd>TFDA 產品詳細頁「成分」欄</dd></div><div><dt>劑型</dt><dd>{detailProduct.dosage_form || "未標示"}</dd></div><div><dt>包裝規格</dt><dd>{detailProduct.package_spec || "未標示"}</dd></div><div><dt>有效期限</dt><dd>{detailProduct.expiry}</dd></div></dl><a className="official-link" href={detailProduct.nutrition.source.url || detailProduct.detail_url} target="_blank" rel="noreferrer">查看營養數值來源 ↗</a><a className="official-link secondary" href={detailProduct.detail_url} target="_blank" rel="noreferrer">前往 TFDA 產品頁 ↗</a><button className={`modal-compare ${compareIds.includes(detailProduct.permit_no) ? "active" : ""}`} type="button" onClick={() => toggleCompare(detailProduct)}>{compareIds.includes(detailProduct.permit_no) ? "✓ 已加入比較" : "＋ 加入產品比較"}</button></aside>
             </div>
+            </> : <LoadingDetails error={loadError} onRetry={() => setRetry(value => value + 1)} />}
           </section>
-        </div>
+        </Dialog>
       ) : null}
 
       {compareOpen ? (
-        <div className="modal-backdrop compare-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setCompareOpen(false); }}>
-          <section className="compare-modal" role="dialog" aria-modal="true" aria-label="產品比較">
+        <Dialog className="modal-backdrop compare-backdrop" label="產品比較" onClose={() => setCompareOpen(false)}>
+          <section className="compare-modal">
             <button className="modal-close" type="button" onClick={() => setCompareOpen(false)} aria-label="關閉">×</button>
             <div className="compare-header"><p className="eyebrow">產品比較</p><h2>並排查看營養數值</h2><div className="basis-toggle" role="group" aria-label="比較基準"><button type="button" className={compareBasis === "per_serving" ? "selected" : ""} onClick={() => setCompareBasis("per_serving")}>每份</button><button type="button" className={compareBasis === "per_100" ? "selected" : ""} onClick={() => setCompareBasis("per_100")}>每 100 g／mL</button></div></div>
-            {comparedProducts.length >= 2 ? (
+            {comparisonReady ? (
               <>
                 <div className="comparison-warning"><b>請先確認比較基準。</b>粉劑與液劑、不同份量不可只用單一數字判定優劣；空白不等於零。</div>
                 <div className="compare-scroll"><table>
@@ -538,9 +372,9 @@ export default function NutritionExplorer() {
                     <tr><th>適用對象</th>{comparedProducts.map((product) => <td key={product.permit_no}><PopulationTagList record={product.nutrition} compact /></td>)}</tr>
                     <tr><th>產品特色</th>{comparedProducts.map((product) => <td key={product.permit_no}>{product.nutrition.features}</td>)}</tr>
                     <tr><th>比較基準</th>{comparedProducts.map((product) => <td key={product.permit_no}><b>{compareBasis === "per_serving" ? `每份 ${product.nutrition.serving.amount || "—"} ${product.nutrition.serving.amount ? product.nutrition.serving.unit : ""}` : `每 100 ${product.nutrition.per_100_unit || "單位"}`}</b></td>)}</tr>
-                    <tr><th>熱量分布</th>{comparedProducts.map((product) => <td key={product.permit_no}><EnergyBar distribution={product.nutrition.energy_distribution} perServing={product.nutrition.per_serving} compact /></td>)}</tr>
+                    <tr><th>熱量分布</th>{comparedProducts.map((product) => <td key={product.permit_no}><EnergyBar distribution={product.nutrition.energy_distribution} values={valuesForBasis(product.nutrition, compareBasis)} compact /></td>)}</tr>
                     <tr className="numeric-row"><th>滲透壓</th>{comparedProducts.map((product) => <td className={product.nutrition.osmolality ? "" : "missing-value"} key={product.permit_no}>{osmolalityValue(product.nutrition)}</td>)}</tr>
-                    {nutrientRows.map((row) => <tr className="numeric-row" key={row.key}><th>{row.label}</th>{comparedProducts.map((product) => { const values = compareBasis === "per_serving" ? product.nutrition.per_serving : product.nutrition.per_100; return <td className={typeof values?.[row.key] === "number" ? "" : "missing-value"} key={product.permit_no}>{nutrientValue(values, row.key, row.unit)}</td>; })}</tr>)}
+                    {nutrientRows.map((row) => <tr className="numeric-row" key={row.key}><th>{row.label}</th>{comparedProducts.map((product) => { const values = valuesForBasis(product.nutrition, compareBasis); return <td className={typeof values?.[row.key] === "number" ? "" : "missing-value"} key={product.permit_no}>{nutrientValue(values, row.key, row.unit)}</td>; })}</tr>)}
                     <tr><th>其他營養素</th>{comparedProducts.map((product) => <td key={product.permit_no}><OtherNutrients record={product.nutrition} compact /></td>)}</tr>
                     <tr><th>營養數值來源</th>{comparedProducts.map((product) => <td key={product.permit_no}><a href={product.nutrition.source.url || product.detail_url} target="_blank" rel="noreferrer">{product.nutrition.source.title} ↗</a></td>)}</tr>
                     <tr><th>完整成分</th>{comparedProducts.map((product) => <td key={product.permit_no}><details><summary>展開成分</summary><p className="compare-ingredients">{product.ingredientText}</p></details></td>)}</tr>
@@ -548,10 +382,17 @@ export default function NutritionExplorer() {
                   </tbody>
                 </table></div>
               </>
-            ) : <div className="empty-state compare-empty"><strong>⇄</strong><h3>至少選擇 2 項產品</h3><p>回到產品列表點選「加入比較」。</p><button type="button" onClick={() => setCompareOpen(false)}>返回產品列表</button></div>}
+            ) : compareIds.length >= 2 ? <LoadingDetails error={loadError} onRetry={() => setRetry(value => value + 1)} /> : <div className="empty-state compare-empty"><strong>⇄</strong><h3>至少選擇 2 項產品</h3><p>回到產品列表點選「加入比較」。</p><button type="button" onClick={() => setCompareOpen(false)}>返回產品列表</button></div>}
           </section>
-        </div>
+        </Dialog>
       ) : null}
     </main>
   );
+}
+
+function LoadingDetails({ error, onRetry }: { error: string; onRetry: () => void }) {
+  return <div className="details-loading" role={error ? "alert" : "status"}>
+    <p>{error || "正在載入產品資料…"}</p>
+    {error ? <button type="button" onClick={onRetry}>重新載入</button> : null}
+  </div>;
 }

@@ -1,14 +1,14 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import test from "node:test";
 
-async function render() {
-  const workerUrl = new URL("../dist/server/index.js", import.meta.url);
-  workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}`);
-  const { default: worker } = await import(workerUrl.href);
+const workerPromise = import(new URL("../dist/server/index.js", import.meta.url).href);
+
+async function render(path = "/") {
+  const { default: worker } = await workerPromise;
 
   return worker.fetch(
-    new Request("http://localhost/", { headers: { accept: "text/html" } }),
+    new Request(`http://localhost${path}`, { headers: { accept: "text/html" } }),
     { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
     { waitUntil() {}, passThroughOnException() {} },
   );
@@ -26,6 +26,38 @@ test("server-renders the complete nutrition product explorer", async () => {
   assert.match(html, /og\.png/);
   assert.doesNotMatch(html, /Your site is taking shape|codex-preview/);
   assert.doesNotMatch(html, /OCR|無法辨識/i);
+});
+
+test("on-demand detail endpoint preserves all 367 products' nutrition and ingredients", async () => {
+  const products = JSON.parse((await readFile(new URL("../app/data/products.json", import.meta.url), "utf8")).replace(/^\uFEFF/, ""));
+  const dataset = JSON.parse((await readFile(new URL("../app/data/nutrition_dataset.json", import.meta.url), "utf8")).replace(/^\uFEFF/, ""));
+  const byPermit = new Map(dataset.records.map(record => [record.permit_no, record]));
+  for (const product of products) {
+    const response = await render(`/api/products/${product.permit_no}`);
+    assert.equal(response.status, 200, product.permit_no);
+    const detail = await response.json();
+    const nutrition = byPermit.get(product.permit_no);
+    for (const key of ["serving", "per_serving", "per_100", "per_100_unit", "energy_distribution", "osmolality", "osmolality_status", "highlighted_nutrients", "applicable_population", "applicable_population_tags", "source", "features"]) {
+      assert.deepEqual(detail.nutrition[key], nutrition[key], `${product.permit_no}: ${key}`);
+    }
+    assert.equal(detail.ingredients_official, product.ingredients_official);
+    assert.equal(detail.ingredients_zh_tw, product.ingredients_zh_tw);
+    assert.equal(detail.ingredientText, product.ingredients_zh_tw?.trim() || product.ingredients_official?.trim() || "官方頁面未列成分");
+    assert.equal(detail.item, Number(product.item));
+    assert.equal(Object.hasOwn(detail.nutrition, "tfda_label_override"), false);
+  }
+  assert.equal((await render("/api/products/0000000000")).status, 404);
+  assert.equal((await render("/api/products/not-a-permit")).status, 404);
+});
+
+test("initial page and explorer bundle omit full ingredient and audit records", async () => {
+  const html = await (await render()).text();
+  assert.doesNotMatch(html, /ingredients_official|ingredients_zh_tw|tfda_label_override|electrolyte_sources/);
+  const assets = new URL("../dist/client/assets/", import.meta.url);
+  const explorer = (await readdir(assets)).find(name => /^NutritionExplorer.*\.js$/.test(name));
+  assert.ok(explorer);
+  const script = await readFile(new URL(explorer, assets));
+  assert.ok(script.byteLength < 100_000, `Explorer bundle unexpectedly grew to ${script.byteLength} bytes`);
 });
 
 test("ships nutrient values for all 367 products", async () => {
@@ -204,7 +236,7 @@ test("uses the requested main nutrient fields and isolates label-emphasized nutr
     assert.doesNotMatch(rows, new RegExp(`key: "${key}"`));
   }
   assert.doesNotMatch(source, /來源與品管|資料與判讀原則|367 項均有定量紀錄|method-section/);
-  assert.match(source, /totalKcal \* percentage \/ 100/);
+  assert.match(source, /valuesForBasis\(product.nutrition, compareBasis\)/);
   assert.match(source, /百分比依標籤；熱量依每份總熱量換算/);
   assert.doesNotMatch(source, /4-9-4/);
   assert.match(source, /<th>滲透壓<\/th>/);
